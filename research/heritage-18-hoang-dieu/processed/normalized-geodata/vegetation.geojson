@@ -1,0 +1,1469 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-node-13797643678",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8376557,
+          21.0382257
+        ]
+      },
+      "properties": {
+        "id": "osm-node-13797643678",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 13797643678,
+        "osm_type": "node",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-node-13797643679",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8376085,
+          21.0381741
+        ]
+      },
+      "properties": {
+        "id": "osm-node-13797643679",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 13797643679,
+        "osm_type": "node",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-node-13797643680",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8376771,
+          21.0381642
+        ]
+      },
+      "properties": {
+        "id": "osm-node-13797643680",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 13797643680,
+        "osm_type": "node",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-node-13797759055",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8391753,
+          21.0369242
+        ]
+      },
+      "properties": {
+        "id": "osm-node-13797759055",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 13797759055,
+        "osm_type": "node",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:50:17Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-node-6539667041",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8385234,
+          21.0371326
+        ]
+      },
+      "properties": {
+        "id": "osm-node-6539667041",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 6539667041,
+        "osm_type": "node",
+        "osm_version": 1,
+        "osm_timestamp": "2019-06-11T13:28:55Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-node-6539667090",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8386949,
+          21.0368894
+        ]
+      },
+      "properties": {
+        "id": "osm-node-6539667090",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 6539667090,
+        "osm_type": "node",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T04:59:25Z",
+        "tags": {
+          "natural": "tree"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162175503",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8386201,
+              21.036634
+            ],
+            [
+              105.8384098,
+              21.0366662
+            ],
+            [
+              105.8383904,
+              21.0366586
+            ],
+            [
+              105.8383779,
+              21.036647
+            ],
+            [
+              105.8383712,
+              21.036632
+            ],
+            [
+              105.8383257,
+              21.0363985
+            ],
+            [
+              105.8384137,
+              21.0363833
+            ],
+            [
+              105.8386715,
+              21.0364517
+            ],
+            [
+              105.8386953,
+              21.0365968
+            ],
+            [
+              105.8386152,
+              21.0366088
+            ],
+            [
+              105.8386201,
+              21.036634
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162175503",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162175503,
+        "osm_type": "way",
+        "osm_version": 6,
+        "osm_timestamp": "2026-11-01T09:36:43Z",
+        "tags": {
+          "natural": "wood"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 876.3,
+        "perimeter_m": 118.9,
+        "axes_bbox_m": [
+          38.3,
+          31.3
+        ],
+        "oriented_bbox_m": [
+          34.5,
+          30.8
+        ],
+        "long_axis_bearing_grid_deg": 99.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162179961",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8384,
+              21.0381388
+            ],
+            [
+              105.8383967,
+              21.0381577
+            ],
+            [
+              105.8383769,
+              21.0381697
+            ],
+            [
+              105.8380749,
+              21.0382256
+            ],
+            [
+              105.8380547,
+              21.0381325
+            ],
+            [
+              105.8381307,
+              21.038118
+            ],
+            [
+              105.8380894,
+              21.0379281
+            ],
+            [
+              105.8381417,
+              21.0379171
+            ],
+            [
+              105.8381199,
+              21.0378178
+            ],
+            [
+              105.8381816,
+              21.0378054
+            ],
+            [
+              105.8381586,
+              21.0377038
+            ],
+            [
+              105.8383051,
+              21.0376764
+            ],
+            [
+              105.8384,
+              21.0381388
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162179961",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162179961,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 1377.6,
+        "perimeter_m": 179.1,
+        "axes_bbox_m": [
+          35.9,
+          60.7
+        ],
+        "oriented_bbox_m": [
+          55.2,
+          35.1
+        ],
+        "long_axis_bearing_grid_deg": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162179962",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8383017,
+              21.0376598
+            ],
+            [
+              105.8381338,
+              21.0376908
+            ],
+            [
+              105.8381558,
+              21.0377903
+            ],
+            [
+              105.8380976,
+              21.0378015
+            ],
+            [
+              105.83812,
+              21.037903
+            ],
+            [
+              105.8380577,
+              21.0379152
+            ],
+            [
+              105.838078,
+              21.0380072
+            ],
+            [
+              105.8380994,
+              21.0381079
+            ],
+            [
+              105.8380214,
+              21.0381229
+            ],
+            [
+              105.838045,
+              21.0382299
+            ],
+            [
+              105.8378267,
+              21.0382718
+            ],
+            [
+              105.8377201,
+              21.0377037
+            ],
+            [
+              105.8382897,
+              21.037601
+            ],
+            [
+              105.8383017,
+              21.0376598
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162179962",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162179962,
+        "osm_type": "way",
+        "osm_version": 5,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2268.8,
+        "perimeter_m": 249.3,
+        "axes_bbox_m": [
+          60.5,
+          74.0
+        ],
+        "oriented_bbox_m": [
+          64.8,
+          60.4
+        ],
+        "long_axis_bearing_grid_deg": 9.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162179965",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8375865,
+              21.0386841
+            ],
+            [
+              105.8384759,
+              21.0385401
+            ],
+            [
+              105.8384274,
+              21.0382602
+            ],
+            [
+              105.8384198,
+              21.0382348
+            ],
+            [
+              105.8384033,
+              21.0382199
+            ],
+            [
+              105.8383774,
+              21.0382155
+            ],
+            [
+              105.8380805,
+              21.0382719
+            ],
+            [
+              105.8381164,
+              21.0384541
+            ],
+            [
+              105.8375646,
+              21.0385507
+            ],
+            [
+              105.8375865,
+              21.0386841
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162179965",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162179965,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2193.3,
+        "perimeter_m": 258.5,
+        "axes_bbox_m": [
+          94.7,
+          51.4
+        ],
+        "oriented_bbox_m": [
+          94.1,
+          37.1
+        ],
+        "long_axis_bearing_grid_deg": 99.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162179966",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.837558,
+              21.0383657
+            ],
+            [
+              105.8375893,
+              21.038521
+            ],
+            [
+              105.838076,
+              21.0384357
+            ],
+            [
+              105.8380447,
+              21.0382803
+            ],
+            [
+              105.837558,
+              21.0383657
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162179966",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162179966,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 900.3,
+        "perimeter_m": 137.9,
+        "axes_bbox_m": [
+          53.8,
+          26.4
+        ],
+        "oriented_bbox_m": [
+          51.5,
+          17.5
+        ],
+        "long_axis_bearing_grid_deg": 100.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162179967",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8384415,
+              21.0375415
+            ],
+            [
+              105.8384182,
+              21.0375459
+            ],
+            [
+              105.838437,
+              21.0376684
+            ],
+            [
+              105.8384249,
+              21.0376703
+            ],
+            [
+              105.8384309,
+              21.0377156
+            ],
+            [
+              105.8384417,
+              21.0377128
+            ],
+            [
+              105.8384614,
+              21.0378735
+            ],
+            [
+              105.8384775,
+              21.0378745
+            ],
+            [
+              105.838484,
+              21.0379196
+            ],
+            [
+              105.838518,
+              21.0379229
+            ],
+            [
+              105.8385419,
+              21.0380429
+            ],
+            [
+              105.8385596,
+              21.0380409
+            ],
+            [
+              105.8385679,
+              21.0381012
+            ],
+            [
+              105.8387146,
+              21.0380837
+            ],
+            [
+              105.8387675,
+              21.0384706
+            ],
+            [
+              105.8387693,
+              21.0384927
+            ],
+            [
+              105.838514,
+              21.0385339
+            ],
+            [
+              105.8383124,
+              21.0374909
+            ],
+            [
+              105.8383629,
+              21.0374834
+            ],
+            [
+              105.8383264,
+              21.0372533
+            ],
+            [
+              105.8382697,
+              21.0372639
+            ],
+            [
+              105.8382078,
+              21.0369431
+            ],
+            [
+              105.8382983,
+              21.0369292
+            ],
+            [
+              105.8382883,
+              21.0368772
+            ],
+            [
+              105.8383467,
+              21.0368669
+            ],
+            [
+              105.8383346,
+              21.0368101
+            ],
+            [
+              105.8383398,
+              21.036768
+            ],
+            [
+              105.8383697,
+              21.0367272
+            ],
+            [
+              105.838405,
+              21.0367074
+            ],
+            [
+              105.8384403,
+              21.0367001
+            ],
+            [
+              105.8386267,
+              21.0366709
+            ],
+            [
+              105.8386916,
+              21.0370916
+            ],
+            [
+              105.838545,
+              21.0371117
+            ],
+            [
+              105.8385379,
+              21.0370728
+            ],
+            [
+              105.8383439,
+              21.0371008
+            ],
+            [
+              105.8383616,
+              21.0372067
+            ],
+            [
+              105.8383981,
+              21.0372015
+            ],
+            [
+              105.8384415,
+              21.0375415
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162179967",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1162179967,
+        "osm_type": "way",
+        "osm_version": 6,
+        "osm_timestamp": "2026-05-05T04:50:17Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 4158.0,
+        "perimeter_m": 558.9,
+        "axes_bbox_m": [
+          57.4,
+          206.1
+        ],
+        "oriented_bbox_m": [
+          202.4,
+          47.4
+        ],
+        "long_axis_bearing_grid_deg": 7.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1302727657",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8377215,
+              21.0381133
+            ],
+            [
+              105.8376879,
+              21.0380935
+            ],
+            [
+              105.837649,
+              21.0380855
+            ],
+            [
+              105.8376095,
+              21.0380905
+            ],
+            [
+              105.8375743,
+              21.0381076
+            ],
+            [
+              105.8375474,
+              21.038135
+            ],
+            [
+              105.8375321,
+              21.0381693
+            ],
+            [
+              105.8375303,
+              21.0382064
+            ],
+            [
+              105.8375405,
+              21.0382387
+            ],
+            [
+              105.8375609,
+              21.0382664
+            ],
+            [
+              105.8375894,
+              21.0382869
+            ],
+            [
+              105.8376234,
+              21.0382981
+            ],
+            [
+              105.8376594,
+              21.038299
+            ],
+            [
+              105.837694,
+              21.0382893
+            ],
+            [
+              105.8377236,
+              21.0382702
+            ],
+            [
+              105.8377454,
+              21.0382434
+            ],
+            [
+              105.8377573,
+              21.0382117
+            ],
+            [
+              105.8377581,
+              21.038178
+            ],
+            [
+              105.8377459,
+              21.0381427
+            ],
+            [
+              105.8377215,
+              21.0381133
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1302727657",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1302727657,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 437.0,
+        "perimeter_m": 74.4,
+        "axes_bbox_m": [
+          23.7,
+          23.6
+        ],
+        "oriented_bbox_m": [
+          23.6,
+          23.6
+        ],
+        "long_axis_bearing_grid_deg": 16.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134047",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8388704,
+              21.0372554
+            ],
+            [
+              105.8388623,
+              21.0371835
+            ],
+            [
+              105.8389525,
+              21.037171
+            ],
+            [
+              105.8389791,
+              21.0371675
+            ],
+            [
+              105.8389944,
+              21.0372919
+            ],
+            [
+              105.8390406,
+              21.0372866
+            ],
+            [
+              105.8390583,
+              21.0374176
+            ],
+            [
+              105.8388923,
+              21.0374283
+            ],
+            [
+              105.8388704,
+              21.0372554
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134047",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1498134047,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T04:58:42Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 412.6,
+        "perimeter_m": 90.1,
+        "axes_bbox_m": [
+          20.2,
+          28.8
+        ],
+        "oriented_bbox_m": [
+          28.5,
+          17.3
+        ],
+        "long_axis_bearing_grid_deg": 6.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509392982",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8375865,
+              21.0386841
+            ],
+            [
+              105.8371278,
+              21.0387575
+            ],
+            [
+              105.8370638,
+              21.0384446
+            ],
+            [
+              105.8375306,
+              21.0383694
+            ],
+            [
+              105.8375646,
+              21.0385507
+            ],
+            [
+              105.8375865,
+              21.0386841
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509392982",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1509392982,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "leisure": "garden"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 1724.6,
+        "perimeter_m": 168.1,
+        "axes_bbox_m": [
+          54.2,
+          42.7
+        ],
+        "oriented_bbox_m": [
+          49.3,
+          35.3
+        ],
+        "long_axis_bearing_grid_deg": 99.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395636",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8391549,
+              21.0368318
+            ],
+            [
+              105.8390779,
+              21.0368392
+            ],
+            [
+              105.8388996,
+              21.036859
+            ],
+            [
+              105.8389095,
+              21.0369365
+            ],
+            [
+              105.8388371,
+              21.0369445
+            ],
+            [
+              105.8387995,
+              21.0366611
+            ],
+            [
+              105.839148,
+              21.0366157
+            ],
+            [
+              105.8392558,
+              21.0366017
+            ],
+            [
+              105.8392588,
+              21.0366367
+            ],
+            [
+              105.8391307,
+              21.0366518
+            ],
+            [
+              105.8391549,
+              21.0368318
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395636",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1509395636,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T04:58:42Z",
+        "tags": {
+          "leisure": "garden"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 917.1,
+        "perimeter_m": 159.8,
+        "axes_bbox_m": [
+          47.7,
+          37.7
+        ],
+        "oriented_bbox_m": [
+          48.3,
+          31.8
+        ],
+        "long_axis_bearing_grid_deg": 97.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396299",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8388623,
+              21.0371835
+            ],
+            [
+              105.8388371,
+              21.0369445
+            ],
+            [
+              105.8389095,
+              21.0369365
+            ],
+            [
+              105.8389218,
+              21.0369352
+            ],
+            [
+              105.8389525,
+              21.037171
+            ],
+            [
+              105.8388623,
+              21.0371835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396299",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1509396299,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-11-01T09:36:43Z",
+        "tags": {
+          "natural": "wood"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 242.3,
+        "perimeter_m": 71.2,
+        "axes_bbox_m": [
+          11.9,
+          27.4
+        ],
+        "oriented_bbox_m": [
+          26.6,
+          9.5
+        ],
+        "long_axis_bearing_grid_deg": 6.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1582902344",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8370535,
+              21.0383938
+            ],
+            [
+              105.8375182,
+              21.0383188
+            ],
+            [
+              105.8374721,
+              21.0380784
+            ],
+            [
+              105.837142,
+              21.038134
+            ],
+            [
+              105.8370619,
+              21.0377506
+            ],
+            [
+              105.8369231,
+              21.0377766
+            ],
+            [
+              105.8370535,
+              21.0383938
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1582902344",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 1582902344,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-11-21T20:14:46Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 1954.1,
+        "perimeter_m": 238.5,
+        "axes_bbox_m": [
+          61.5,
+          71.2
+        ],
+        "oriented_bbox_m": [
+          70.9,
+          49.5
+        ],
+        "long_axis_bearing_grid_deg": 10.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389286",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8379955,
+              21.0368134
+            ],
+            [
+              105.8380653,
+              21.0368017
+            ],
+            [
+              105.8380978,
+              21.036972
+            ],
+            [
+              105.8381586,
+              21.0369619
+            ],
+            [
+              105.8382827,
+              21.0375671
+            ],
+            [
+              105.8376151,
+              21.0376914
+            ],
+            [
+              105.8376062,
+              21.0376488
+            ],
+            [
+              105.8379196,
+              21.0375901
+            ],
+            [
+              105.8379308,
+              21.0375451
+            ],
+            [
+              105.8381318,
+              21.0375094
+            ],
+            [
+              105.8379955,
+              21.0368134
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389286",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 696389286,
+        "osm_type": "way",
+        "osm_version": 7,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 1470.8,
+        "perimeter_m": 314.6,
+        "axes_bbox_m": [
+          70.3,
+          98.2
+        ],
+        "oriented_bbox_m": [
+          88.0,
+          70.7
+        ],
+        "long_axis_bearing_grid_deg": 10.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389288",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8379842,
+              21.0367561
+            ],
+            [
+              105.8380511,
+              21.0367449
+            ],
+            [
+              105.8380475,
+              21.0367259
+            ],
+            [
+              105.8382818,
+              21.0366868
+            ],
+            [
+              105.8383094,
+              21.0366711
+            ],
+            [
+              105.8383245,
+              21.036647
+            ],
+            [
+              105.8383336,
+              21.0366203
+            ],
+            [
+              105.8382945,
+              21.0364039
+            ],
+            [
+              105.8378955,
+              21.0364745
+            ],
+            [
+              105.8379333,
+              21.036496
+            ],
+            [
+              105.8379842,
+              21.0367561
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389288",
+        "name": null,
+        "category": "Vegetation",
+        "source_id": "GEO-01",
+        "osm_id": 696389288,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "landuse": "grass"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 1178.4,
+        "perimeter_m": 143.8,
+        "axes_bbox_m": [
+          45.4,
+          38.8
+        ],
+        "oriented_bbox_m": [
+          42.2,
+          32.4
+        ],
+        "long_axis_bearing_grid_deg": 100.4
+      }
+    }
+  ]
+}

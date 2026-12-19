@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thống kê demo",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "is_mock": {
+      "const": true
+    },
+    "data_type": {
+      "const": "SYNTHETIC"
+    },
+    "event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "target_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "props": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "id",
+    "is_mock",
+    "data_type",
+    "event_type",
+    "at",
+    "target_id",
+    "props"
+  ]
+}

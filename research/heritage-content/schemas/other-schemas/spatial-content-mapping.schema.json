@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ánh xạ POI",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "relic_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "poi_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "marker_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "east_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "north_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "VERIFIED",
+        "CORROBORATED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "x": {
+      "type": "null"
+    },
+    "y": {
+      "type": "null"
+    },
+    "z": {
+      "type": "null"
+    },
+    "mesh": {
+      "type": "null"
+    },
+    "camera": {
+      "type": "null"
+    },
+    "height_m": {
+      "type": "null"
+    },
+    "mapping_3d_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "relic_id",
+    "poi_id",
+    "marker_id",
+    "east_m",
+    "north_m",
+    "confidence",
+    "source_ids",
+    "x",
+    "y",
+    "z",
+    "mesh",
+    "camera",
+    "height_m",
+    "mapping_3d_note"
+  ]
+}

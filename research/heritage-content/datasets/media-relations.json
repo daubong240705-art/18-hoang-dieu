@@ -1,0 +1,245 @@
+[
+  {
+    "id": "MR-0001",
+    "media_id": "MED-0001",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "COVER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-0002",
+    "media_id": "MED-0001",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "COVER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-0003",
+    "media_id": "MED-0008",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Khung mái che cùng nền móng gạch và các ô chân cột, góc chụp năm 2018; chưa xác định chính xác khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-0004",
+    "media_id": "MED-0008",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Khung mái che cùng nền móng gạch và các ô chân cột, góc chụp năm 2018; chưa xác định chính xác khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-0005",
+    "media_id": "MED-0010",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Những ô móng cột, lớp đất và rãnh tại khu khảo cổ, dưới mái che năm 2018.",
+    "sort_order": 2
+  },
+  {
+    "id": "MR-0006",
+    "media_id": "MED-0010",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Những ô móng cột, lớp đất và rãnh tại khu khảo cổ, dưới mái che năm 2018.",
+    "sort_order": 2
+  },
+  {
+    "id": "MR-0007",
+    "media_id": "MED-0053",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Tường gạch và các chân tảng đá bày ngoài trời, nhà Quốc hội ở phía sau. Chưa xác định tầng niên đại của từng hiện vật.",
+    "sort_order": 3
+  },
+  {
+    "id": "MR-0008",
+    "media_id": "MED-0053",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Tường gạch và các chân tảng đá bày ngoài trời, nhà Quốc hội ở phía sau. Chưa xác định tầng niên đại của từng hiện vật.",
+    "sort_order": 3
+  },
+  {
+    "id": "MR-0009",
+    "media_id": "MED-0054",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Toàn cảnh nền gạch và dấu tích khảo cổ dưới mái che năm 2010; ảnh tư liệu lịch sử.",
+    "sort_order": 4
+  },
+  {
+    "id": "MR-0010",
+    "media_id": "MED-0054",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Toàn cảnh nền gạch và dấu tích khảo cổ dưới mái che năm 2010; ảnh tư liệu lịch sử.",
+    "sort_order": 4
+  },
+  {
+    "id": "MR-ART-0001",
+    "media_id": "MED-0001",
+    "entity_id": "ART-0001",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-ART-0010",
+    "media_id": "MED-0001",
+    "entity_id": "ART-0010",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-ART-0012",
+    "media_id": "MED-0001",
+    "entity_id": "ART-0012",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MAP-BASE-01",
+    "media_id": "MAP-BASE-01",
+    "entity_id": "MAP-CONFIG-01",
+    "entity_type": "MAP_CONFIG",
+    "role": "MAP_BASE",
+    "caption": "Sơ đồ mặt bằng dựng từ footprint và ranh đại diện OSM; không phải bản đồ địa chính.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-BN-0001",
+    "media_id": "MED-0001",
+    "entity_id": "BN-0001",
+    "entity_type": "BANNER",
+    "role": "BANNER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-BN-0002",
+    "media_id": "MAP-BASE-01",
+    "entity_id": "BN-0002",
+    "entity_type": "BANNER",
+    "role": "BANNER",
+    "caption": "Sơ đồ mặt bằng dựng từ footprint và ranh đại diện OSM; không phải bản đồ địa chính.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-BN-0004",
+    "media_id": "MED-0001",
+    "entity_id": "BN-0004",
+    "entity_type": "BANNER",
+    "role": "BANNER",
+    "caption": "Dấu tích gạch và đất dưới hệ mái che tại khu khảo cổ, ảnh chụp tháng 12/2018; chưa xác định mái khu A hay B.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MED-0007-SITE-0001",
+    "media_id": "MED-0007",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Mái che và lối đi trên cao bên các nền móng ở khu khảo cổ, ảnh năm 2011; chưa xác định hố cụ thể.",
+    "sort_order": 5
+  },
+  {
+    "id": "MR-MED-0007-DT-0001",
+    "media_id": "MED-0007",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Mái che và lối đi trên cao bên các nền móng ở khu khảo cổ, ảnh năm 2011; chưa xác định hố cụ thể.",
+    "sort_order": 5
+  },
+  {
+    "id": "MR-MED-0007-ART-0011",
+    "media_id": "MED-0007",
+    "entity_id": "ART-0011",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Mái che và lối đi trên cao bên các nền móng ở khu khảo cổ, ảnh năm 2011; chưa xác định hố cụ thể.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MED-0009-SITE-0001",
+    "media_id": "MED-0009",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Các ô vuông lấp sỏi, nền gạch và hàng cột trắng trong khu mái che 18 Hoàng Diệu năm 2018; chưa định danh hố hay từng cấu kiện.",
+    "sort_order": 6
+  },
+  {
+    "id": "MR-MED-0009-DT-0001",
+    "media_id": "MED-0009",
+    "entity_id": "DT-0001",
+    "entity_type": "RELIC",
+    "role": "GALLERY",
+    "caption": "Các ô vuông lấp sỏi, nền gạch và hàng cột trắng trong khu mái che 18 Hoàng Diệu năm 2018; chưa định danh hố hay từng cấu kiện.",
+    "sort_order": 6
+  },
+  {
+    "id": "MR-MED-0009-ART-0004",
+    "media_id": "MED-0009",
+    "entity_id": "ART-0004",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Các ô vuông lấp sỏi, nền gạch và hàng cột trắng trong khu mái che 18 Hoàng Diệu năm 2018; chưa định danh hố hay từng cấu kiện.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MED-0031-SITE-0001",
+    "media_id": "MED-0031",
+    "entity_id": "SITE-0001",
+    "entity_type": "SITE",
+    "role": "GALLERY",
+    "caption": "Tủ trưng bày lá đề và các cấu kiện trang trí kiến trúc tại khu khảo cổ, ảnh tháng 10/2020 theo hồ sơ Commons; chưa đối chiếu mã kiểm kê từng tiêu bản.",
+    "sort_order": 7
+  },
+  {
+    "id": "MR-MED-0031-ART-0006",
+    "media_id": "MED-0031",
+    "entity_id": "ART-0006",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Tủ trưng bày lá đề và các cấu kiện trang trí kiến trúc tại khu khảo cổ, ảnh tháng 10/2020 theo hồ sơ Commons; chưa đối chiếu mã kiểm kê từng tiêu bản.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MED-0031-BN-0003",
+    "media_id": "MED-0031",
+    "entity_id": "BN-0003",
+    "entity_type": "BANNER",
+    "role": "BANNER",
+    "caption": "Tủ trưng bày lá đề và các cấu kiện trang trí kiến trúc tại khu khảo cổ, ảnh tháng 10/2020 theo hồ sơ Commons; chưa đối chiếu mã kiểm kê từng tiêu bản.",
+    "sort_order": 1
+  },
+  {
+    "id": "MR-MED-0032-ART-0005",
+    "media_id": "MED-0032",
+    "entity_id": "ART-0005",
+    "entity_type": "ARTICLE",
+    "role": "COVER",
+    "caption": "Giếng và dấu tích gạch trong đợt khai quật ở Ba Đình năm 2003 theo mô tả ảnh; chưa xác định hố khai quật hoặc niên đại của giếng.",
+    "sort_order": 1
+  }
+]

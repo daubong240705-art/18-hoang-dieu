@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Banner",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cta_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "desktop_media_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mobile_media_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "rights": {
+      "enum": [
+        "PERMISSION_REQUIRED",
+        "REFERENCE_ONLY",
+        "REUSABLE",
+        "UNKNOWN"
+      ]
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "PENDING_REVIEW",
+        "PUBLISHED",
+        "ARCHIVED"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "description",
+    "cta_url",
+    "desktop_media_id",
+    "mobile_media_id",
+    "enabled",
+    "rights",
+    "status"
+  ]
+}

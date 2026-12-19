@@ -1,0 +1,5745 @@
+{
+  "crs": "EPSG:32648 offset, XY east/grid north, meters",
+  "vertical_known": false,
+  "origin": {
+    "method": "UTM polygon area centroid",
+    "crs": "EPSG:32648",
+    "easting_m": 587113.5473902894,
+    "northing_m": 2326544.6181093706,
+    "longitude": 105.8383921414358,
+    "latitude": 21.037662039327994,
+    "vertical_reference": null,
+    "grid_convergence_deg": 0.3009863462191327
+  },
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "objects": [
+    {
+      "id": "osm-way-1559808651",
+      "name": "Khu khảo cổ học 18 Hoàng Diệu",
+      "category": "Terrain",
+      "source_id": "GEO-01",
+      "osm_id": 1559808651,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-11-21T20:14:46Z",
+      "tags": {
+        "addr:city": "Hà Nội",
+        "addr:district": "Phường Ba Đình",
+        "addr:housenumber": "18",
+        "addr:province": "Thành phố Hà Nội",
+        "addr:street": "Đường Hoàng Diệu",
+        "archaeological_site": "fortification",
+        "description": "Sẽ quy hoạch thành không gian xanh",
+        "designation": "Hanoi",
+        "historic:civilization": "vietnamese",
+        "leisure": "park",
+        "name": "Khu khảo cổ học 18 Hoàng Diệu",
+        "name:de": "Archäologische Stätte von Thang Long",
+        "name:en": "Archeological site of Thang Long Imperial Citadel",
+        "name:es": "Ciudadela Imperial de Thang Long",
+        "name:zh": "升龙皇城考古学依稀",
+        "name:zh-Hant": "昇龍皇城"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 44835.8,
+      "perimeter_m": 983.1,
+      "axes_bbox_m": [
+        271.2,
+        264.6
+      ],
+      "oriented_bbox_m": [
+        264.4,
+        236.4
+      ],
+      "long_axis_bearing_grid_deg": 99.5,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90.61660567624494,
+              -135.89218705845997
+            ],
+            [
+              92.68077114026528,
+              -121.34837252972648
+            ],
+            [
+              93.25135874759872,
+              -117.21681590890512
+            ],
+            [
+              118.46875609108247,
+              78.8617682037875
+            ],
+            [
+              38.7077313340269,
+              92.14519298635423
+            ],
+            [
+              12.15543044183869,
+              96.56588870566338
+            ],
+            [
+              8.1928375774296,
+              97.2313167899847
+            ],
+            [
+              -84.30873852630612,
+              112.6842315881513
+            ],
+            [
+              -132.01501059613656,
+              120.55820411583409
+            ],
+            [
+              -138.48361424985342,
+              85.89090130943805
+            ],
+            [
+              -139.52440100349486,
+              80.26263860054314
+            ],
+            [
+              -152.7160868596984,
+              11.878606685902923
+            ],
+            [
+              -138.27815668703988,
+              9.076513818465173
+            ],
+            [
+              -81.66029046790209,
+              -1.8941775066778064
+            ],
+            [
+              -49.06046217819676,
+              -8.22026796080172
+            ],
+            [
+              -47.870507822488435,
+              -13.194851003121585
+            ],
+            [
+              -26.963624259340577,
+              -17.036528923548758
+            ],
+            [
+              -40.72222967655398,
+              -94.14562300266698
+            ],
+            [
+              -41.863131912308745,
+              -100.49387056473643
+            ],
+            [
+              -47.001092261401936,
+              -129.31004462763667
+            ],
+            [
+              -50.916466664290056,
+              -131.7103301482275
+            ],
+            [
+              -9.414595096022822,
+              -139.30676896031946
+            ],
+            [
+              -6.169404304819182,
+              -139.88742345757782
+            ],
+            [
+              2.9836813991423696,
+              -141.52175793331116
+            ],
+            [
+              29.732393868733197,
+              -133.8103601639159
+            ],
+            [
+              81.50902066577692,
+              -142.91323988651857
+            ],
+            [
+              89.31920997530688,
+              -144.08971016202122
+            ],
+            [
+              90.61660567624494,
+              -135.89218705845997
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83867300541645,
+        "latitude": 21.037563912336662,
+        "east_m": 29.242,
+        "north_m": -10.708,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389287",
+      "name": "Di tích nhà bát giác",
+      "category": "Archaeological Remains",
+      "source_id": "GEO-01",
+      "osm_id": 696389287,
+      "osm_type": "way",
+      "osm_version": 10,
+      "osm_timestamp": "2026-05-08T19:19:45Z",
+      "tags": {
+        "archaeological_site": "shelter",
+        "historic": "archaeological_site",
+        "historic:civilization": "vietnamese",
+        "name": "Di tích nhà bát giác",
+        "ruins": "yes"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 374.3,
+      "perimeter_m": 70.4,
+      "axes_bbox_m": [
+        22.0,
+        21.9
+      ],
+      "oriented_bbox_m": [
+        21.3,
+        21.2
+      ],
+      "long_axis_bearing_grid_deg": 95.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -31.089594117132947,
+              -107.95282044447958
+            ],
+            [
+              -37.887360774562694,
+              -113.55597624601796
+            ],
+            [
+              -38.703975458978675,
+              -122.29331964394078
+            ],
+            [
+              -33.067503185826354,
+              -129.0487213707529
+            ],
+            [
+              -24.272028154111467,
+              -129.86587846279144
+            ],
+            [
+              -17.47425892530009,
+              -124.26271725120023
+            ],
+            [
+              -16.657655237591825,
+              -115.52537243068218
+            ],
+            [
+              -22.294188209692948,
+              -108.75890790345147
+            ],
+            [
+              -31.089594117132947,
+              -107.95282044447958
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83811975000059,
+        "latitude": 21.036589050033868,
+        "east_m": -27.681,
+        "north_m": -118.909,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797737568",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 13797737568,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "entrance": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          61.599554883665405,
+          -69.88823322067037
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83898140000001,
+        "latitude": 21.037027699999992,
+        "east_m": 61.6,
+        "north_m": -69.888,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797763740",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 13797763740,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T05:01:25Z",
+      "tags": {
+        "entrance": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          76.67396373883821,
+          -132.45677778497338
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391233,
+        "latitude": 21.0364617,
+        "east_m": 76.674,
+        "north_m": -132.457,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797763746",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 13797763746,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T05:01:25Z",
+      "tags": {
+        "entrance": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          75.33808904443868,
+          -123.45403029816225
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391109,
+        "latitude": 21.036543099999996,
+        "east_m": 75.338,
+        "north_m": -123.454,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6638972473",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 6638972473,
+      "osm_type": "node",
+      "osm_version": 5,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "barrier": "gate"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          92.68077114026528,
+          -121.34837252972648
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8392779,
+        "latitude": 21.0365613,
+        "east_m": 92.681,
+        "north_m": -121.348,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162175499",
+      "name": "Khu D",
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1162175499,
+      "osm_type": "way",
+      "osm_version": 5,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "building": "yes",
+        "name": "Khu D"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2521.8,
+      "perimeter_m": 202.7,
+      "axes_bbox_m": [
+        64.7,
+        53.4
+      ],
+      "oriented_bbox_m": [
+        57.7,
+        44.3
+      ],
+      "long_axis_bearing_grid_deg": 100.8,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -130.17748455971014,
+              51.555673878174275
+            ],
+            [
+              -95.8442741446197,
+              45.581712606363
+            ],
+            [
+              -73.54478302062489,
+              41.691944524645805
+            ],
+            [
+              -80.76022874424234,
+              2.825732374563813
+            ],
+            [
+              -81.66029046790209,
+              -1.8941775066778064
+            ],
+            [
+              -138.27815668703988,
+              9.076513818465173
+            ],
+            [
+              -130.17748455971014,
+              51.555673878174275
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83737459590839,
+        "latitude": 21.037896398346643,
+        "east_m": -105.87,
+        "north_m": 25.384,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134044",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1498134044,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2.3,
+      "perimeter_m": 6.1,
+      "axes_bbox_m": [
+        1.7,
+        1.7
+      ],
+      "oriented_bbox_m": [
+        1.6,
+        1.5
+      ],
+      "long_axis_bearing_grid_deg": 98.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              67.10321534355171,
+              41.523172731045634
+            ],
+            [
+              66.89285831537563,
+              40.02781709516421
+            ],
+            [
+              68.42156905808952,
+              39.80341534037143
+            ],
+            [
+              68.642317031743,
+              41.29882563138381
+            ],
+            [
+              67.10321534355171,
+              41.523172731045634
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83904632876776,
+        "latitude": 21.038026200105016,
+        "east_m": 67.765,
+        "north_m": 40.663,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134045",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1498134045,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2.3,
+      "perimeter_m": 6.1,
+      "axes_bbox_m": [
+        1.7,
+        1.7
+      ],
+      "oriented_bbox_m": [
+        1.6,
+        1.5
+      ],
+      "long_axis_bearing_grid_deg": 98.0,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              64.37942714104429,
+              21.99505890905857
+            ],
+            [
+              64.16906953940634,
+              20.499703356064856
+            ],
+            [
+              65.69772383279633,
+              20.286369502544403
+            ],
+            [
+              65.91853058058769,
+              21.77071149740368
+            ],
+            [
+              64.37942714104429,
+              21.99505890905857
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83901912528205,
+        "latitude": 21.037849900122207,
+        "east_m": 65.041,
+        "north_m": 21.135,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134046",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1498134046,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2.3,
+      "perimeter_m": 6.1,
+      "axes_bbox_m": [
+        1.7,
+        1.7
+      ],
+      "oriented_bbox_m": [
+        1.6,
+        1.5
+      ],
+      "long_axis_bearing_grid_deg": 98.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              61.33079659938812,
+              1.0041944468393922
+            ],
+            [
+              61.12043837062083,
+              -0.4911610153503716
+            ],
+            [
+              62.64915272255894,
+              -0.7155634230002761
+            ],
+            [
+              62.86990192090161,
+              0.7798466896638274
+            ],
+            [
+              61.33079659938812,
+              1.0041944468393922
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83898872876779,
+        "latitude": 21.037660400105008,
+        "east_m": 61.993,
+        "north_m": 0.144,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395628",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1509395628,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 61.1,
+      "perimeter_m": 32.4,
+      "axes_bbox_m": [
+        10.9,
+        7.2
+      ],
+      "oriented_bbox_m": [
+        10.3,
+        6.0
+      ],
+      "long_axis_bearing_grid_deg": 97.1,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.191433414584026,
+              -80.82106619002298
+            ],
+            [
+              42.432710294029675,
+              -86.72457182593644
+            ],
+            [
+              32.252786435652524,
+              -85.44984859321266
+            ],
+            [
+              32.9907889374299,
+              -79.55752096371725
+            ],
+            [
+              43.191433414584026,
+              -80.82106619002298
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8387509135477,
+        "latitude": 21.03690915018827,
+        "east_m": 37.718,
+        "north_m": -83.135,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395629",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1509395629,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 62.6,
+      "perimeter_m": 32.7,
+      "axes_bbox_m": [
+        10.9,
+        7.3
+      ],
+      "oriented_bbox_m": [
+        10.3,
+        6.1
+      ],
+      "long_axis_bearing_grid_deg": 97.1,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              42.432710294029675,
+              -86.72457182593644
+            ],
+            [
+              41.674742740462534,
+              -92.77196407783777
+            ],
+            [
+              31.49487343186047,
+              -91.50830846698955
+            ],
+            [
+              32.252786435652524,
+              -85.44984859321266
+            ],
+            [
+              42.432710294029675,
+              -86.72457182593644
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83874334725397,
+        "latitude": 21.036855150021978,
+        "east_m": 36.964,
+        "north_m": -89.116,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396296",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 1509396296,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 269.6,
+      "perimeter_m": 67.0,
+      "axes_bbox_m": [
+        15.7,
+        21.5
+      ],
+      "oriented_bbox_m": [
+        20.1,
+        13.4
+      ],
+      "long_axis_bearing_grid_deg": 6.9,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.74220207100734,
+              -91.47607253631577
+            ],
+            [
+              93.07240312104113,
+              -93.06625652918592
+            ],
+            [
+              90.65217162761837,
+              -113.01337948115543
+            ],
+            [
+              77.33228793065064,
+              -111.41207017190754
+            ],
+            [
+              79.74220207100734,
+              -91.47607253631577
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83920688010448,
+        "latitude": 21.03673430011689,
+        "east_m": 85.2,
+        "north_m": -102.239,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-185541702",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 185541702,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 329.3,
+      "perimeter_m": 76.4,
+      "axes_bbox_m": [
+        20.8,
+        21.1
+      ],
+      "oriented_bbox_m": [
+        19.6,
+        18.7
+      ],
+      "long_axis_bearing_grid_deg": 6.5,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              58.63627392635681,
+              -69.56068634986877
+            ],
+            [
+              61.599554883665405,
+              -69.88823322067037
+            ],
+            [
+              73.96231195819564,
+              -71.284284170717
+            ],
+            [
+              71.73670097941067,
+              -90.69909208966419
+            ],
+            [
+              53.19774065702222,
+              -88.60498171579093
+            ],
+            [
+              54.18137760122772,
+              -80.02171271201223
+            ],
+            [
+              55.460245962720364,
+              -80.15888121072203
+            ],
+            [
+              57.40461371198762,
+              -80.38109953561798
+            ],
+            [
+              58.63627392635681,
+              -69.56068634986877
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83901548661811,
+        "latitude": 21.036935357294894,
+        "east_m": 65.195,
+        "north_m": -80.09,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389291",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 696389291,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2019-06-11T13:28:55Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 125.7,
+      "perimeter_m": 45.0,
+      "axes_bbox_m": [
+        11.7,
+        13.4
+      ],
+      "oriented_bbox_m": [
+        12.3,
+        10.3
+      ],
+      "long_axis_bearing_grid_deg": 7.2,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.49487343186047,
+              -91.50830846698955
+            ],
+            [
+              29.9688869335223,
+              -103.66955536976457
+            ],
+            [
+              40.138372337212786,
+              -104.9332667728886
+            ],
+            [
+              41.674742740462534,
+              -92.77196407783777
+            ],
+            [
+              31.49487343186047,
+              -91.50830846698955
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83873187761074,
+        "latitude": 21.036772950120557,
+        "east_m": 35.819,
+        "north_m": -98.221,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389292",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 696389292,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2019-06-11T13:28:55Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 148.1,
+      "perimeter_m": 49.4,
+      "axes_bbox_m": [
+        12.0,
+        15.6
+      ],
+      "oriented_bbox_m": [
+        14.4,
+        10.3
+      ],
+      "long_axis_bearing_grid_deg": 7.2,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.796496354276314,
+              -65.25858006533235
+            ],
+            [
+              32.9907889374299,
+              -79.55752096371725
+            ],
+            [
+              43.191433414584026,
+              -80.82106619002298
+            ],
+            [
+              44.997190443449654,
+              -66.53319210046902
+            ],
+            [
+              34.796496354276314,
+              -65.25858006533235
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83876369680353,
+        "latitude": 21.037000250026544,
+        "east_m": 38.994,
+        "north_m": -73.045,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389293",
+      "name": null,
+      "category": "Architecture",
+      "source_id": "GEO-01",
+      "osm_id": 696389293,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:01:25Z",
+      "tags": {
+        "building": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 629.9,
+      "perimeter_m": 115.3,
+      "axes_bbox_m": [
+        44.3,
+        21.9
+      ],
+      "oriented_bbox_m": [
+        42.7,
+        15.0
+      ],
+      "long_axis_bearing_grid_deg": 99.7,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.106371698435396,
+              -116.77562873624265
+            ],
+            [
+              33.87785622244701,
+              -129.71536350343376
+            ],
+            [
+              38.880611593835056,
+              -130.56348597351462
+            ],
+            [
+              38.56814041698817,
+              -132.40250133583322
+            ],
+            [
+              75.5949262274662,
+              -138.70509300846606
+            ],
+            [
+              76.67396373883821,
+              -132.45677778497338
+            ],
+            [
+              78.14626879850402,
+              -123.92628073459491
+            ],
+            [
+              75.33808904443868,
+              -123.45403029816225
+            ],
+            [
+              41.98279665817972,
+              -117.77411804441363
+            ],
+            [
+              36.106371698435396,
+              -116.77562873624265
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83892474480972,
+        "latitude": 21.036513600160337,
+        "east_m": 56.012,
+        "north_m": -126.821,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13273415409",
+      "name": null,
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 13273415409,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2025-11-01T05:34:05Z",
+      "tags": {
+        "amenity": "vending_machine",
+        "check_date": "2025-11-01",
+        "vending": "drinks;water"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          57.43225013022311,
+          -75.75431513180956
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.838941,
+        "latitude": 21.0369749,
+        "east_m": 57.432,
+        "north_m": -75.754,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13273415410",
+      "name": "Za Café",
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 13273415410,
+      "osm_type": "node",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "amenity": "cafe",
+        "check_date": "2025-11-01",
+        "name": "Za Café",
+        "wheelchair": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          69.43592381861527,
+          -87.9108536648564
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8390559,
+        "latitude": 21.0368645,
+        "east_m": 69.436,
+        "north_m": -87.911,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-14282390501",
+      "name": null,
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 14282390501,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-10-14T04:38:13Z",
+      "tags": {
+        "shop": "ticket"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          75.85877075453755,
+          -129.59431841317564
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391156,
+        "latitude": 21.0364876,
+        "east_m": 75.859,
+        "north_m": -129.594,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6539667083",
+      "name": null,
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 6539667083,
+      "osm_type": "node",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "amenity": "toilets",
+        "check_date": "2025-11-01"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          56.719913713866845,
+          -86.52772425208241
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389336,
+        "latitude": 21.0368776,
+        "east_m": 56.72,
+        "north_m": -86.528,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162200226",
+      "name": null,
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 1162200226,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "natural": "water"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1656.1,
+      "perimeter_m": 227.7,
+      "axes_bbox_m": [
+        28.2,
+        98.7
+      ],
+      "oriented_bbox_m": [
+        98.2,
+        17.5
+      ],
+      "long_axis_bearing_grid_deg": 6.7,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              63.96963651990518,
+              74.24737025797367
+            ],
+            [
+              65.39725988078862,
+              75.4613440730609
+            ],
+            [
+              66.43607468809932,
+              75.52214813465253
+            ],
+            [
+              78.07094300060999,
+              74.19975724909455
+            ],
+            [
+              79.21541442838497,
+              73.92906215460971
+            ],
+            [
+              79.95894135336857,
+              72.83718860149384
+            ],
+            [
+              68.72167186241131,
+              -23.208068497478962
+            ],
+            [
+              53.656969380099326,
+              -21.770875291898847
+            ],
+            [
+              53.950492729549296,
+              -18.304887124337256
+            ],
+            [
+              51.76620576705318,
+              -17.906833531800658
+            ],
+            [
+              60.26820856751874,
+              50.92868411773816
+            ],
+            [
+              61.127384901512414,
+              53.53430217457935
+            ],
+            [
+              63.96963651990518,
+              74.24737025797367
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83901554012778,
+        "latitude": 21.037808137962113,
+        "east_m": 64.693,
+        "north_m": 16.511,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395635",
+      "name": null,
+      "category": "Decorative Objects",
+      "source_id": "GEO-01",
+      "osm_id": 1509395635,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "natural": "water"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 20.9,
+      "perimeter_m": 16.3,
+      "axes_bbox_m": [
+        5.2,
+        5.1
+      ],
+      "oriented_bbox_m": [
+        5.2,
+        5.1
+      ],
+      "long_axis_bearing_grid_deg": 52.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              63.26748823351227,
+              -104.50177920563146
+            ],
+            [
+              63.27357382897753,
+              -103.68267713999376
+            ],
+            [
+              63.020054739085026,
+              -102.89814530871809
+            ],
+            [
+              62.528178801061586,
+              -102.2366201216355
+            ],
+            [
+              61.850192793644965,
+              -101.75316948536783
+            ],
+            [
+              61.05918397929054,
+              -101.51382026681677
+            ],
+            [
+              60.21755752223544,
+              -101.52931292215362
+            ],
+            [
+              59.42928325035609,
+              -101.81016943091527
+            ],
+            [
+              58.766924769151956,
+              -102.32280282303691
+            ],
+            [
+              58.313378690043464,
+              -103.02250330895185
+            ],
+            [
+              58.09941127919592,
+              -103.8316295798868
+            ],
+            [
+              58.15567245078273,
+              -104.65040390659124
+            ],
+            [
+              58.46103082294576,
+              -105.4125262806192
+            ],
+            [
+              58.99429682432674,
+              -106.04062847141176
+            ],
+            [
+              59.70316552335862,
+              -106.46857431624085
+            ],
+            [
+              60.504332995042205,
+              -106.66359614953399
+            ],
+            [
+              61.27298878261354,
+              -106.60421301564202
+            ],
+            [
+              61.98852505744435,
+              -106.32373879244551
+            ],
+            [
+              62.58876931644045,
+              -105.85570585448295
+            ],
+            [
+              63.02194024203345,
+              -105.23359195981175
+            ],
+            [
+              63.26748823351227,
+              -104.50177920563146
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83897097276376,
+        "latitude": 21.036718049395947,
+        "east_m": 60.696,
+        "north_m": -104.167,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1304386634",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1304386634,
+      "osm_type": "way",
+      "osm_version": 7,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 470.5,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            90.61660567624494,
+            -135.89218705845997
+          ],
+          [
+            92.68077114026528,
+            -121.34837252972648
+          ],
+          [
+            93.25135874759872,
+            -117.21681590890512
+          ],
+          [
+            118.46875609108247,
+            78.8617682037875
+          ],
+          [
+            38.7077313340269,
+            92.14519298635423
+          ],
+          [
+            12.15543044183869,
+            96.56588870566338
+          ],
+          [
+            8.1928375774296,
+            97.2313167899847
+          ],
+          [
+            -84.30873852630612,
+            112.6842315881513
+          ],
+          [
+            -132.01501059613656,
+            120.55820411583409
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8387693,
+        "latitude": 21.038492699999995,
+        "east_m": 38.708,
+        "north_m": 92.145,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1304390215",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1304390215,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 100.9,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.414595096022822,
+            -139.30676896031946
+          ],
+          [
+            -6.169404304819182,
+            -139.88742345757782
+          ],
+          [
+            2.9836813991423696,
+            -141.52175793331116
+          ],
+          [
+            29.732393868733197,
+            -133.8103601639159
+          ],
+          [
+            81.50902066577692,
+            -142.91323988651857
+          ],
+          [
+            89.31920997530688,
+            -144.08971016202122
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8386715,
+        "latitude": 21.0364517,
+        "east_m": 29.732,
+        "north_m": -133.81,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559808655",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559808655,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T03:51:24Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 132.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -152.7160868596984,
+            11.878606685902923
+          ],
+          [
+            -138.27815668703988,
+            9.076513818465173
+          ],
+          [
+            -81.66029046790209,
+            -1.8941775066778064
+          ],
+          [
+            -49.06046217819676,
+            -8.22026796080172
+          ],
+          [
+            -47.870507822488435,
+            -13.194851003121585
+          ],
+          [
+            -26.963624259340577,
+            -17.036528923548758
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8376062,
+        "latitude": 21.037648799999996,
+        "east_m": -81.66,
+        "north_m": -1.894,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559808663",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559808663,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T03:51:24Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 118.6,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -26.963624259340577,
+            -17.036528923548758
+          ],
+          [
+            -40.72222967655398,
+            -94.14562300266698
+          ],
+          [
+            -41.863131912308745,
+            -100.49387056473643
+          ],
+          [
+            -47.001092261401936,
+            -129.31004462763667
+          ],
+          [
+            -50.916466664290056,
+            -131.7103301482275
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8379955,
+        "latitude": 21.036813399999996,
+        "east_m": -40.722,
+        "north_m": -94.146,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559827039",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559827039,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 69.6,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -139.52440100349486,
+            80.26263860054314
+          ],
+          [
+            -152.7160868596984,
+            11.878606685902923
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8370535,
+        "latitude": 21.0383938,
+        "east_m": -139.524,
+        "north_m": 80.263,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559827040",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559827040,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 5.7,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -138.48361424985342,
+            85.89090130943805
+          ],
+          [
+            -139.52440100349486,
+            80.26263860054314
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8370638,
+        "latitude": 21.038444599999995,
+        "east_m": -138.484,
+        "north_m": 85.891,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559827041",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559827041,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 35.3,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -132.01501059613656,
+            120.55820411583409
+          ],
+          [
+            -138.48361424985342,
+            85.89090130943805
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8371278,
+        "latitude": 21.038757499999992,
+        "east_m": -132.015,
+        "north_m": 120.558,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559827043",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559827043,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 42.2,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -50.916466664290056,
+            -131.7103301482275
+          ],
+          [
+            -9.414595096022822,
+            -139.30676896031946
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8378955,
+        "latitude": 21.0364745,
+        "east_m": -50.916,
+        "north_m": -131.71,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1559827046",
+      "name": null,
+      "category": "Fences and Railings",
+      "source_id": "GEO-01",
+      "osm_id": 1559827046,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-09-17T07:07:31Z",
+      "tags": {
+        "barrier": "wall"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 8.3,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            89.31920997530688,
+            -144.08971016202122
+          ],
+          [
+            90.61660567624494,
+            -135.89218705845997
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8392444,
+        "latitude": 21.036355999999998,
+        "east_m": 89.319,
+        "north_m": -144.09,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-185531402",
+      "name": "Khu A",
+      "category": "Roof Structures",
+      "source_id": "GEO-01",
+      "osm_id": 185531402,
+      "osm_type": "way",
+      "osm_version": 11,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "building": "roof",
+        "layer": "2",
+        "name": "Khu A"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 4846.9,
+      "perimeter_m": 359.8,
+      "axes_bbox_m": [
+        54.8,
+        144.5
+      ],
+      "oriented_bbox_m": [
+        141.5,
+        38.5
+      ],
+      "long_axis_bearing_grid_deg": 6.8,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.27260600193404,
+              81.42745542153716
+            ],
+            [
+              115.63915911712684,
+              77.48545536911115
+            ],
+            [
+              98.95186733233277,
+              -63.02859119651839
+            ],
+            [
+              60.812362433061935,
+              -58.51393796317279
+            ],
+            [
+              61.27921820781194,
+              -54.4161332398653
+            ],
+            [
+              62.79668067279272,
+              -40.63892327155918
+            ],
+            [
+              67.60046684776898,
+              -41.200300690717995
+            ],
+            [
+              69.36346878274344,
+              -26.691276765428483
+            ],
+            [
+              81.54589480126742,
+              75.36915518622845
+            ],
+            [
+              81.68537494190969,
+              76.50994589086622
+            ],
+            [
+              82.27260600193404,
+              81.42745542153716
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83928248518693,
+        "latitude": 21.037877545422937,
+        "east_m": 92.391,
+        "north_m": 24.339,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-185531403",
+      "name": "Khu B",
+      "category": "Roof Structures",
+      "source_id": "GEO-01",
+      "osm_id": 185531403,
+      "osm_type": "way",
+      "osm_version": 10,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "building": "roof",
+        "layer": "2",
+        "name": "Khu B"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 5702.5,
+      "perimeter_m": 395.7,
+      "axes_bbox_m": [
+        63.0,
+        146.6
+      ],
+      "oriented_bbox_m": [
+        147.1,
+        51.2
+      ],
+      "long_axis_bearing_grid_deg": 5.8,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.1989898836473,
+              -13.314600095152855
+            ],
+            [
+              2.775302420835942,
+              -12.840318222530186
+            ],
+            [
+              4.657601256389171,
+              0.7285000840201974
+            ],
+            [
+              3.3991730086272582,
+              0.9321907055564225
+            ],
+            [
+              3.9962986609898508,
+              5.94936461513862
+            ],
+            [
+              5.120165570406243,
+              5.645350496750325
+            ],
+            [
+              7.073766456451267,
+              23.442716635763645
+            ],
+            [
+              8.746150260907598,
+              23.56218812800944
+            ],
+            [
+              9.395344900083728,
+              28.557498986367136
+            ],
+            [
+              12.926394989830442,
+              28.94131209142506
+            ],
+            [
+              15.340078062028624,
+              42.23621185310185
+            ],
+            [
+              17.180461877025664,
+              42.024511547293514
+            ],
+            [
+              18.007852423004806,
+              48.70317358383909
+            ],
+            [
+              33.261736469576135,
+              46.84634126769379
+            ],
+            [
+              38.5335485736141,
+              89.69813544256613
+            ],
+            [
+              63.55111097614281,
+              86.65297719929367
+            ],
+            [
+              62.64404593873769,
+              79.32085043936968
+            ],
+            [
+              62.43496928154491,
+              77.58199416100979
+            ],
+            [
+              50.55469216615893,
+              -18.72120320936665
+            ],
+            [
+              52.852699693408795,
+              -19.00797405280173
+            ],
+            [
+              52.107982006971724,
+              -25.597655100747943
+            ],
+            [
+              50.697542974259704,
+              -37.99073709920049
+            ],
+            [
+              49.93291361187585,
+              -44.74655022844672
+            ],
+            [
+              41.8747832486406,
+              -43.837010762188584
+            ],
+            [
+              41.388304259162396,
+              -48.1562882270664
+            ],
+            [
+              29.0464084999403,
+              -46.77117267344147
+            ],
+            [
+              28.102871901122853,
+              -55.077516469638795
+            ],
+            [
+              27.011162588372827,
+              -54.9614995024167
+            ],
+            [
+              26.782577118719928,
+              -56.943964682519436
+            ],
+            [
+              0.5390030291164294,
+              -53.97159442445263
+            ],
+            [
+              0.8869360151002184,
+              -50.970199536997825
+            ],
+            [
+              5.1989898836473,
+              -13.314600095152855
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83868539026577,
+        "latitude": 21.03779336984663,
+        "east_m": 30.395,
+        "north_m": 14.696,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6539667033",
+      "name": "Chân Tảng Bằng Đá Thời Lý - Trần",
+      "category": "Signage",
+      "source_id": "GEO-01",
+      "osm_id": 6539667033,
+      "osm_type": "node",
+      "osm_version": 2,
+      "osm_timestamp": "2022-06-06T08:21:53Z",
+      "tags": {
+        "board_type": "history",
+        "information": "board",
+        "name": "Chân Tảng Bằng Đá Thời Lý - Trần",
+        "tourism": "information"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          46.084668552619405,
+          -61.889768911059946
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8388325,
+        "latitude": 21.037100700000003,
+        "east_m": 46.085,
+        "north_m": -61.89,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6539667082",
+      "name": null,
+      "category": "Signage",
+      "source_id": "GEO-01",
+      "osm_id": 6539667082,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2019-06-11T13:28:55Z",
+      "tags": {
+        "board_type": "history",
+        "information": "board",
+        "tourism": "information"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          46.54299172630999,
+          -83.84729265468195
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8388358,
+        "latitude": 21.0369023,
+        "east_m": 46.543,
+        "north_m": -83.847,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797643678",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 13797643678,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          -76.85183722875081,
+          61.98530692793429
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83765570000001,
+        "latitude": 21.0382257,
+        "east_m": -76.852,
+        "north_m": 61.985,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797643679",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 13797643679,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          -81.72644383949228,
+          56.24836950097233
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8376085,
+        "latitude": 21.0381741,
+        "east_m": -81.726,
+        "north_m": 56.248,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797643680",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 13797643680,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          -74.5924208110664,
+          55.19003093149513
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8376771,
+        "latitude": 21.0381642,
+        "east_m": -74.592,
+        "north_m": 55.19,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-13797759055",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 13797759055,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          81.80822581471875,
+          -81.23790152044967
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391753,
+        "latitude": 21.0369242,
+        "east_m": 81.808,
+        "north_m": -81.238,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6539667041",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 6539667041,
+      "osm_type": "node",
+      "osm_version": 1,
+      "osm_timestamp": "2019-06-11T13:28:55Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          13.947095418232493,
+          -58.52779302466661
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8385234,
+        "latitude": 21.037132599999996,
+        "east_m": 13.947,
+        "north_m": -58.528,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-node-6539667090",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 6539667090,
+      "osm_type": "node",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T04:59:25Z",
+      "tags": {
+        "natural": "tree"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "local_geometry_xy_m": {
+        "type": "Point",
+        "coordinates": [
+          31.90935476485174,
+          -85.35203669313341
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8386949,
+        "latitude": 21.036889399999996,
+        "east_m": 31.909,
+        "north_m": -85.352,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162175503",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162175503,
+      "osm_type": "way",
+      "osm_version": 6,
+      "osm_timestamp": "2026-11-01T09:36:43Z",
+      "tags": {
+        "natural": "wood"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 876.3,
+      "perimeter_m": 118.9,
+      "axes_bbox_m": [
+        38.3,
+        31.3
+      ],
+      "oriented_bbox_m": [
+        34.5,
+        30.8
+      ],
+      "long_axis_bearing_grid_deg": 99.0,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.285303219337948,
+              -113.66108256392181
+            ],
+            [
+              2.4139403516892344,
+              -110.21192867308855
+            ],
+            [
+              0.4024716265266761,
+              -111.06370201380923
+            ],
+            [
+              -0.889680708758533,
+              -112.35443711141124
+            ],
+            [
+              -1.5771683633793145,
+              -114.01832531113178
+            ],
+            [
+              -6.169404304819182,
+              -139.88742345757782
+            ],
+            [
+              2.9836813991423696,
+              -141.52175793331116
+            ],
+            [
+              29.732393868733197,
+              -133.8103601639159
+            ],
+            [
+              32.12110339268111,
+              -117.73739504721016
+            ],
+            [
+              23.790791150182486,
+              -116.45294629177079
+            ],
+            [
+              24.285303219337948,
+              -113.66108256392181
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83851696183355,
+        "latitude": 21.036525071021607,
+        "east_m": 13.631,
+        "north_m": -125.774,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162179961",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162179961,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1377.6,
+      "perimeter_m": 179.1,
+      "axes_bbox_m": [
+        35.9,
+        60.7
+      ],
+      "oriented_bbox_m": [
+        55.2,
+        35.1
+      ],
+      "long_axis_bearing_grid_deg": 10.6,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5393778259167448,
+              52.773156941868365
+            ],
+            [
+              0.18548297311645,
+              54.86324706301093
+            ],
+            [
+              -1.8789260119665414,
+              56.1806237869896
+            ],
+            [
+              -33.29244195460342,
+              62.20292888721451
+            ],
+            [
+              -35.337325195549056,
+              51.88740422017872
+            ],
+            [
+              -27.431683430215344,
+              50.32398608047515
+            ],
+            [
+              -31.612818303517997,
+              29.282921044155955
+            ],
+            [
+              -26.17188715271186,
+              28.093958034180105
+            ],
+            [
+              -28.379424868384376,
+              17.091330830473453
+            ],
+            [
+              -21.960912928450853,
+              15.752543724607676
+            ],
+            [
+              -24.291806149994954,
+              4.494692411739379
+            ],
+            [
+              -9.052914535161108,
+              1.5419581993483007
+            ],
+            [
+              0.5393778259167448,
+              52.773156941868365
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83824301251116,
+        "latitude": 21.038022394406553,
+        "east_m": -15.706,
+        "north_m": 39.803,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162179962",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162179962,
+      "osm_type": "way",
+      "osm_version": 5,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2268.8,
+      "perimeter_m": 249.3,
+      "axes_bbox_m": [
+        60.5,
+        74.0
+      ],
+      "oriented_bbox_m": [
+        64.8,
+        60.4
+      ],
+      "long_axis_bearing_grid_deg": 9.7,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.396561132976785,
+              -0.29722016025334597
+            ],
+            [
+              -26.86124254146125,
+              3.04229171667248
+            ],
+            [
+              -24.63303759158589,
+              14.067164488136768
+            ],
+            [
+              -30.687164172763005,
+              15.275044025853276
+            ],
+            [
+              -28.418556891847402,
+              26.52149884123355
+            ],
+            [
+              -34.89929434878286,
+              27.83782448247075
+            ],
+            [
+              -32.84337728400715,
+              38.03165311831981
+            ],
+            [
+              -30.678218099288642,
+              49.18901661084965
+            ],
+            [
+              -38.791972044622526,
+              50.806686067488045
+            ],
+            [
+              -36.40186920785345,
+              62.662546433508396
+            ],
+            [
+              -59.10990654153284,
+              67.18102431716397
+            ],
+            [
+              -69.85671982052736,
+              4.244388806633651
+            ],
+            [
+              -10.609309046063572,
+              -6.811876352876425
+            ],
+            [
+              -9.396561132976785,
+              -0.29722016025334597
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83791827233135,
+        "latitude": 21.037961937356926,
+        "east_m": -49.415,
+        "north_m": 32.935,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162179965",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162179965,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 2193.3,
+      "perimeter_m": 258.5,
+      "axes_bbox_m": [
+        94.7,
+        51.4
+      ],
+      "oriented_bbox_m": [
+        94.1,
+        37.1
+      ],
+      "long_axis_bearing_grid_deg": 99.5,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.30873852630612,
+              112.6842315881513
+            ],
+            [
+              8.1928375774296,
+              97.2313167899847
+            ],
+            [
+              3.315939500927925,
+              66.22492060670629
+            ],
+            [
+              2.5409882679814473,
+              63.40944655193016
+            ],
+            [
+              0.8351265625096858,
+              61.75127608561888
+            ],
+            [
+              -1.8536008334485814,
+              61.25013655098155
+            ],
+            [
+              -32.737453804700635,
+              67.33056529983878
+            ],
+            [
+              -29.11297011678107,
+              87.51643226388842
+            ],
+            [
+              -86.50688330444973,
+              97.90729864686728
+            ],
+            [
+              -84.30873852630612,
+              112.6842315881513
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8382716833578,
+        "latitude": 21.038362145823587,
+        "east_m": -12.924,
+        "north_m": 77.423,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162179966",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162179966,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 900.3,
+      "perimeter_m": 137.9,
+      "axes_bbox_m": [
+        53.8,
+        26.4
+      ],
+      "oriented_bbox_m": [
+        51.5,
+        17.5
+      ],
+      "long_axis_bearing_grid_deg": 100.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -87.08522856596392,
+              77.42751484690234
+            ],
+            [
+              -83.92304345429875,
+              94.63351122662425
+            ],
+            [
+              -33.30025859770831,
+              85.45783575670794
+            ],
+            [
+              -36.46233565523289,
+              68.24075987469405
+            ],
+            [
+              -87.08522856596392,
+              77.42751484690234
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.837817002353,
+        "latitude": 21.038400700187577,
+        "east_m": -60.192,
+        "north_m": 81.443,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162179967",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1162179967,
+      "osm_type": "way",
+      "osm_version": 6,
+      "osm_timestamp": "2026-05-05T04:50:17Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 4158.0,
+      "perimeter_m": 558.9,
+      "axes_bbox_m": [
+        57.4,
+        206.1
+      ],
+      "oriented_bbox_m": [
+        202.4,
+        47.4
+      ],
+      "long_axis_bearing_grid_deg": 7.9,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.1989898836473,
+              -13.314600095152855
+            ],
+            [
+              2.775302420835942,
+              -12.840318222530186
+            ],
+            [
+              4.657601256389171,
+              0.7285000840201974
+            ],
+            [
+              3.3991730086272582,
+              0.9321907055564225
+            ],
+            [
+              3.9962986609898508,
+              5.94936461513862
+            ],
+            [
+              5.120165570406243,
+              5.645350496750325
+            ],
+            [
+              7.073766456451267,
+              23.442716635763645
+            ],
+            [
+              8.746150260907598,
+              23.56218812800944
+            ],
+            [
+              9.395344900083728,
+              28.557498986367136
+            ],
+            [
+              12.926394989830442,
+              28.94131209142506
+            ],
+            [
+              15.340078062028624,
+              42.23621185310185
+            ],
+            [
+              17.180461877025664,
+              42.024511547293514
+            ],
+            [
+              18.007852423004806,
+              48.70317358383909
+            ],
+            [
+              33.261736469576135,
+              46.84634126769379
+            ],
+            [
+              38.5335485736141,
+              89.69813544256613
+            ],
+            [
+              38.7077313340269,
+              92.14519298635423
+            ],
+            [
+              12.15543044183869,
+              96.56588870566338
+            ],
+            [
+              -8.18651745270472,
+              -18.985583767760545
+            ],
+            [
+              -2.9346436748746783,
+              -19.788134892936796
+            ],
+            [
+              -6.593623661901802,
+              -45.276004686485976
+            ],
+            [
+              -12.491557520348579,
+              -44.133721565362066
+            ],
+            [
+              -18.73718699195888,
+              -79.6743138753809
+            ],
+            [
+              -9.325112673221156,
+              -81.16340298298746
+            ],
+            [
+              -10.333997947745956,
+              -86.92432873975486
+            ],
+            [
+              -4.259573551709764,
+              -88.03247906593606
+            ],
+            [
+              -5.48388139391318,
+              -94.32582530612126
+            ],
+            [
+              -4.919064792920835,
+              -98.98270235816017
+            ],
+            [
+              -1.78838519169949,
+              -103.48221072508022
+            ],
+            [
+              1.8912094061961398,
+              -105.65444736229256
+            ],
+            [
+              5.563536882051267,
+              -106.44315728032961
+            ],
+            [
+              24.94966059701983,
+              -109.57331028906628
+            ],
+            [
+              31.448840826633386,
+              -62.97392134740949
+            ],
+            [
+              16.203735777642578,
+              -60.82925597811118
+            ],
+            [
+              15.488586098188534,
+              -65.13866524584591
+            ],
+            [
+              -4.686512965359725,
+              -62.14546974655241
+            ],
+            [
+              -2.908851697575301,
+              -50.41457635862753
+            ],
+            [
+              0.8869360151002184,
+              -50.970199536997825
+            ],
+            [
+              5.1989898836473,
+              -13.314600095152855
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83838127897502,
+        "latitude": 21.03760737845318,
+        "east_m": -1.097,
+        "north_m": -6.056,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1302727657",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1302727657,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 437.0,
+      "perimeter_m": 74.4,
+      "axes_bbox_m": [
+        23.7,
+        23.6
+      ],
+      "oriented_bbox_m": [
+        23.6,
+        23.6
+      ],
+      "long_axis_bearing_grid_deg": 16.3,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -69.94921468116809,
+              49.58053026953712
+            ],
+            [
+              -73.42911136208568,
+              47.37069861916825
+            ],
+            [
+              -77.46659089101013,
+              46.46402562223375
+            ],
+            [
+              -81.57396907708608,
+              46.99589337501675
+            ],
+            [
+              -85.2415595863713,
+              48.869360220152885
+            ],
+            [
+              -88.05267339525744,
+              51.88737943209708
+            ],
+            [
+              -89.66243033553474,
+              55.675431087147444
+            ],
+            [
+              -89.87101931963116,
+              59.78075446886942
+            ],
+            [
+              -88.82989273103885,
+              63.36134779918939
+            ],
+            [
+              -86.72620650799945,
+              66.43836613139138
+            ],
+            [
+              -83.77666290150955,
+              68.72289121942595
+            ],
+            [
+              -80.25020936492365,
+              69.98107314389199
+            ],
+            [
+              -76.50995141628664,
+              70.10032124305144
+            ],
+            [
+              -72.9090099807363,
+              69.04557654587552
+            ],
+            [
+              -69.82215968228411,
+              66.94769381731749
+            ],
+            [
+              -67.54133761383127,
+              63.99330500466749
+            ],
+            [
+              -66.28638307284564,
+              60.49117412092164
+            ],
+            [
+              -66.18367435515393,
+              56.76162442518398
+            ],
+            [
+              -67.43087494978681,
+              52.8478923831135
+            ],
+            [
+              -69.94921468116809,
+              49.58053026953712
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83764436903695,
+        "latitude": 21.03819219920493,
+        "east_m": -78.01,
+        "north_m": 58.271,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134047",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1498134047,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 412.6,
+      "perimeter_m": 90.1,
+      "axes_bbox_m": [
+        20.2,
+        28.8
+      ],
+      "oriented_bbox_m": [
+        28.5,
+        17.3
+      ],
+      "long_axis_bearing_grid_deg": 6.5,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.93291361187585,
+              -44.74655022844672
+            ],
+            [
+              49.13306007627398,
+              -52.7090164963156
+            ],
+            [
+              58.51313891855534,
+              -54.04327574186027
+            ],
+            [
+              61.27921820781194,
+              -54.4161332398653
+            ],
+            [
+              62.79668067279272,
+              -40.63892327155918
+            ],
+            [
+              67.60046684776898,
+              -41.200300690717995
+            ],
+            [
+              69.36346878274344,
+              -26.691276765428483
+            ],
+            [
+              52.107982006971724,
+              -25.597655100747943
+            ],
+            [
+              49.93291361187585,
+              -44.74655022844672
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83896643296181,
+        "latitude": 21.037355045716755,
+        "east_m": 59.854,
+        "north_m": -33.665,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509392982",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1509392982,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "leisure": "garden"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1724.6,
+      "perimeter_m": 168.1,
+      "axes_bbox_m": [
+        54.2,
+        42.7
+      ],
+      "oriented_bbox_m": [
+        49.3,
+        35.3
+      ],
+      "long_axis_bearing_grid_deg": 99.4,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -84.30873852630612,
+              112.6842315881513
+            ],
+            [
+              -132.01501059613656,
+              120.55820411583409
+            ],
+            [
+              -138.48361424985342,
+              85.89090130943805
+            ],
+            [
+              -89.9345262509305,
+              77.82209639437497
+            ],
+            [
+              -86.50688330444973,
+              97.90729864686728
+            ],
+            [
+              -84.30873852630612,
+              112.6842315881513
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83733758684082,
+        "latitude": 21.038618572339868,
+        "east_m": -110.135,
+        "north_m": 105.296,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395636",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1509395636,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "leisure": "garden"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 917.1,
+      "perimeter_m": 159.8,
+      "axes_bbox_m": [
+        47.7,
+        37.7
+      ],
+      "oriented_bbox_m": [
+        48.3,
+        31.8
+      ],
+      "long_axis_bearing_grid_deg": 97.6,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.74220207100734,
+              -91.47607253631577
+            ],
+            [
+              71.73670097941067,
+              -90.69909208966419
+            ],
+            [
+              53.19774065702222,
+              -88.60498171579093
+            ],
+            [
+              54.18137760122772,
+              -80.02171271201223
+            ],
+            [
+              46.65352776565123,
+              -79.17579864384606
+            ],
+            [
+              42.911307813599706,
+              -110.56363572366536
+            ],
+            [
+              79.15096915815957,
+              -115.39824196323752
+            ],
+            [
+              90.36080677295104,
+              -116.88889189902693
+            ],
+            [
+              90.65217162761837,
+              -113.01337948115543
+            ],
+            [
+              77.33228793065064,
+              -111.41207017190754
+            ],
+            [
+              79.74220207100734,
+              -91.47607253631577
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83897712379218,
+        "latitude": 21.03674645047231,
+        "east_m": 61.319,
+        "north_m": -101.02,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396299",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1509396299,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-11-01T09:36:43Z",
+      "tags": {
+        "natural": "wood"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 242.3,
+      "perimeter_m": 71.2,
+      "axes_bbox_m": [
+        11.9,
+        27.4
+      ],
+      "oriented_bbox_m": [
+        26.6,
+        9.5
+      ],
+      "long_axis_bearing_grid_deg": 6.4,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              49.13306007627398,
+              -52.7090164963156
+            ],
+            [
+              46.65352776565123,
+              -79.17579864384606
+            ],
+            [
+              54.18137760122772,
+              -80.02171271201223
+            ],
+            [
+              55.460245962720364,
+              -80.15888121072203
+            ],
+            [
+              58.51313891855534,
+              -54.04327574186027
+            ],
+            [
+              49.13306007627398,
+              -52.7090164963156
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83889339630191,
+        "latitude": 21.037057756938637,
+        "east_m": 52.437,
+        "north_m": -66.61,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1582902344",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 1582902344,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-11-21T20:14:46Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1954.1,
+      "perimeter_m": 238.5,
+      "axes_bbox_m": [
+        61.5,
+        71.2
+      ],
+      "oriented_bbox_m": [
+        70.9,
+        49.5
+      ],
+      "long_axis_bearing_grid_deg": 10.9,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -139.52440100349486,
+              80.26263860054314
+            ],
+            [
+              -91.19362563500181,
+              72.21482136985287
+            ],
+            [
+              -95.8442741446197,
+              45.581712606363
+            ],
+            [
+              -130.17748455971014,
+              51.555673878174275
+            ],
+            [
+              -138.27815668703988,
+              9.076513818465173
+            ],
+            [
+              -152.7160868596984,
+              11.878606685902923
+            ],
+            [
+              -139.52440100349486,
+              80.26263860054314
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83702709660295,
+        "latitude": 21.037928339857974,
+        "east_m": -141.998,
+        "north_m": 28.73,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389286",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 696389286,
+      "osm_type": "way",
+      "osm_version": 7,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1470.8,
+      "perimeter_m": 314.6,
+      "axes_bbox_m": [
+        70.3,
+        98.2
+      ],
+      "oriented_bbox_m": [
+        88.0,
+        70.7
+      ],
+      "long_axis_bearing_grid_deg": 10.6,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -40.72222967655398,
+              -94.14562300266698
+            ],
+            [
+              -33.46239897306077,
+              -95.4025191157125
+            ],
+            [
+              -30.184252271894366,
+              -76.53562899818644
+            ],
+            [
+              -23.8605618881993,
+              -77.62034032214433
+            ],
+            [
+              -11.31697836832609,
+              -10.567819555290043
+            ],
+            [
+              -80.76022874424234,
+              2.825732374563813
+            ],
+            [
+              -81.66029046790209,
+              -1.8941775066778064
+            ],
+            [
+              -49.06046217819676,
+              -8.22026796080172
+            ],
+            [
+              -47.870507822488435,
+              -13.194851003121585
+            ],
+            [
+              -26.963624259340577,
+              -17.036528923548758
+            ],
+            [
+              -40.72222967655398,
+              -94.14562300266698
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83814744065963,
+        "latitude": 21.03724053907881,
+        "east_m": -25.182,
+        "north_m": -46.786,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389288",
+      "name": null,
+      "category": "Vegetation",
+      "source_id": "GEO-01",
+      "osm_id": 696389288,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T04:30:18Z",
+      "tags": {
+        "landuse": "grass"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "area_m2": 1178.4,
+      "perimeter_m": 143.8,
+      "axes_bbox_m": [
+        45.4,
+        38.8
+      ],
+      "oriented_bbox_m": [
+        42.2,
+        32.4
+      ],
+      "long_axis_bearing_grid_deg": 100.4,
+      "local_geometry_xy_m": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -41.863131912308745,
+              -100.49387056473643
+            ],
+            [
+              -34.90493297192734,
+              -101.69700855948031
+            ],
+            [
+              -35.26797259342857,
+              -103.80193209042773
+            ],
+            [
+              -10.898735873168334,
+              -108.00174291105941
+            ],
+            [
+              -8.021645405096933,
+              -109.7243877062574
+            ],
+            [
+              -6.43856748205144,
+              -112.38358404068276
+            ],
+            [
+              -5.4774480171035975,
+              -115.33382849628106
+            ],
+            [
+              -9.414595096022822,
+              -139.30676896031946
+            ],
+            [
+              -50.916466664290056,
+              -131.7103301482275
+            ],
+            [
+              -47.001092261401936,
+              -129.31004462763667
+            ],
+            [
+              -41.863131912308745,
+              -100.49387056473643
+            ]
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8381339229573,
+        "latitude": 21.036558147788703,
+        "east_m": -26.19,
+        "north_m": -122.322,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162175498",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1162175498,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 73.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.832493433495983,
+            -98.54499125154689
+          ],
+          [
+            14.280476594809443,
+            -96.26967249205336
+          ],
+          [
+            17.858033687109128,
+            -75.06574123166502
+          ],
+          [
+            4.534933593124151,
+            -72.8445550953038
+          ],
+          [
+            4.917761161224917,
+            -70.55136170983315
+          ],
+          [
+            1.1007795304758474,
+            -69.91837101988494
+          ],
+          [
+            1.453771343221888,
+            -67.87991026090458
+          ],
+          [
+            -3.3616897193714976,
+            -67.07506751688197
+          ],
+          [
+            -1.850302814738825,
+            -56.08716316660866
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8385602,
+        "latitude": 21.036983,
+        "east_m": 17.858,
+        "north_m": -75.066,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162175500",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1162175500,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 97.4,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -34.5401962219039,
+            64.33259965153411
+          ],
+          [
+            -37.14269783743657,
+            51.368772231508046
+          ],
+          [
+            -29.091755407047458,
+            49.839321833103895
+          ],
+          [
+            -31.451147091924213,
+            38.07216982636601
+          ],
+          [
+            -33.35474250023253,
+            28.554320190101862
+          ],
+          [
+            -27.3010278417496,
+            27.423917300067842
+          ],
+          [
+            -29.66408404777758,
+            16.354062500409782
+          ],
+          [
+            -23.2248478931142,
+            15.026452247053385
+          ],
+          [
+            -25.535250524175353,
+            3.824051336850971
+          ],
+          [
+            -7.132405239040963,
+            -0.07502534799277782
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8381308,
+        "latitude": 21.0379111,
+        "east_m": -27.301,
+        "north_m": 27.424,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1162175502",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1162175502,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 131.4,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -8.829449048847891,
+            -9.348285524174571
+          ],
+          [
+            -71.97028776130173,
+            3.04896392300725
+          ],
+          [
+            -65.13161400728859,
+            42.422354496549815
+          ],
+          [
+            -60.65806808124762,
+            69.13202360272408
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8376997,
+        "latitude": 21.037692999999994,
+        "east_m": -71.97,
+        "north_m": 3.049,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134032",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134032,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-12-08T11:13:03Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "oneway": "yes",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 266.2,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            47.579813672811724,
+            -49.79509253008291
+          ],
+          [
+            50.55764624720905,
+            -23.23714186809957
+          ],
+          [
+            42.25136099883821,
+            -22.56134616350755
+          ],
+          [
+            43.65786315849982,
+            -5.464166643563658
+          ],
+          [
+            50.37360224919394,
+            -6.015499544795603
+          ],
+          [
+            57.47055288683623,
+            57.31157943606377
+          ],
+          [
+            80.44884139171336,
+            54.76487638661638
+          ],
+          [
+            71.47259151900653,
+            -18.72192540112883
+          ],
+          [
+            70.73559556691907,
+            -24.80241527222097
+          ],
+          [
+            70.21731138590258,
+            -29.00010754307732
+          ],
+          [
+            68.45582275930792,
+            -43.79690498765558
+          ],
+          [
+            64.5000597484177,
+            -44.437537886202335
+          ],
+          [
+            62.3761194688268,
+            -61.44994256878272
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8388766,
+        "latitude": 21.037605300000006,
+        "east_m": 50.374,
+        "north_m": -6.015,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134034",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134034,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 20.2,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            50.55764624720905,
+            -23.23714186809957
+          ],
+          [
+            70.73559556691907,
+            -24.80241527222097
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8388775,
+        "latitude": 21.0374497,
+        "east_m": 50.558,
+        "north_m": -23.237,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134038",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134038,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 17.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            59.84526885289233,
+            78.0111204343848
+          ],
+          [
+            57.90756994148251,
+            61.15465194080025
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.838972,
+        "latitude": 21.038364,
+        "east_m": 59.845,
+        "north_m": 78.011,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134039",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134039,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "steps",
+        "layer": "1"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 7.8,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            83.16850245487876,
+            77.04903361015022
+          ],
+          [
+            75.50389188888948,
+            78.22626823373139
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391964,
+        "latitude": 21.038354199999997,
+        "east_m": 83.169,
+        "north_m": 77.049,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134040",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134040,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 15.5,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.50389188888948,
+            78.22626823373139
+          ],
+          [
+            60.1133754751645,
+            80.38119244249538
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391227,
+        "latitude": 21.0383652,
+        "east_m": 75.504,
+        "north_m": 78.226,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134041",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134041,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-04-10T07:41:04Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "steps",
+        "layer": "1"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 2.4,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            60.1133754751645,
+            80.38119244249538
+          ],
+          [
+            59.84526885289233,
+            78.0111204343848
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389747,
+        "latitude": 21.0383854,
+        "east_m": 60.113,
+        "north_m": 80.381,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1498134042",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1498134042,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T04:58:42Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "steps",
+        "layer": "1"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 3.9,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            57.90756994148251,
+            61.15465194080025
+          ],
+          [
+            57.47055288683623,
+            57.31157943606377
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83895250000002,
+        "latitude": 21.0382118,
+        "east_m": 57.908,
+        "north_m": 61.155,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509392981",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509392981,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 51.8,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            52.95164253318217,
+            -97.14009984536096
+          ],
+          [
+            61.44692665501498,
+            -98.18015915155411
+          ],
+          [
+            72.770355185261,
+            -99.53740116674453
+          ],
+          [
+            72.06481920403894,
+            -105.6730676186271
+          ],
+          [
+            71.41883658745792,
+            -111.277132186573
+          ],
+          [
+            63.74508771800902,
+            -110.35451271757483
+          ],
+          [
+            60.188920797547325,
+            -109.91939738253132
+          ],
+          [
+            51.58971907570958,
+            -108.8798834043555
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.839,
+        "latitude": 21.036661999999993,
+        "east_m": 63.745,
+        "north_m": -110.355,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395623",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395623,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 43.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            50.832800602773204,
+            -115.12650376465172
+          ],
+          [
+            51.58971907570958,
+            -108.8798834043555
+          ],
+          [
+            52.26583456469234,
+            -103.07642822526395
+          ],
+          [
+            52.95164253318217,
+            -97.14009984536096
+          ],
+          [
+            53.31499738083221,
+            -93.1203192640096
+          ],
+          [
+            52.25749732705299,
+            -89.62822715844959
+          ],
+          [
+            53.11417205980979,
+            -80.61395352100953
+          ],
+          [
+            45.00494093121961,
+            -79.87071120459586
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389005,
+        "latitude": 21.0368182,
+        "east_m": 53.315,
+        "north_m": -93.12,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395625",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395625,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "oneway": "yes",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 64.3,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            41.0470252125524,
+            -113.71689140144736
+          ],
+          [
+            45.00494093121961,
+            -79.87071120459586
+          ],
+          [
+            47.372101172222756,
+            -59.702504897955805
+          ],
+          [
+            47.938683122745715,
+            -54.80724347662181
+          ],
+          [
+            47.579813672811724,
+            -49.79509253008291
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8388212,
+        "latitude": 21.036938299999996,
+        "east_m": 45.005,
+        "north_m": -79.871,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395626",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395626,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 35.1,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.850302814738825,
+            -56.08716316660866
+          ],
+          [
+            32.984150557313114,
+            -60.497574570123106
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8383715,
+        "latitude": 21.0371554,
+        "east_m": -1.85,
+        "north_m": -56.087,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395630",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395630,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 21.8,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            64.13065357750747,
+            -104.63006386300549
+          ],
+          [
+            64.14567569911014,
+            -103.53420195449144
+          ],
+          [
+            63.8075726183597,
+            -102.47340191528201
+          ],
+          [
+            63.148274295264855,
+            -101.5913865682669
+          ],
+          [
+            62.240809850394726,
+            -100.94311455218121
+          ],
+          [
+            61.17916524608154,
+            -100.61663988837972
+          ],
+          [
+            60.05703548446763,
+            -100.64467556914315
+          ],
+          [
+            58.999056331813335,
+            -101.01549790939316
+          ],
+          [
+            58.11941421672236,
+            -101.70636967103928
+          ],
+          [
+            57.50088938185945,
+            -102.65044466080144
+          ],
+          [
+            57.21558005467523,
+            -103.72559026954696
+          ],
+          [
+            57.28368683718145,
+            -104.82101519126445
+          ],
+          [
+            57.704744364949875,
+            -105.84817375428975
+          ],
+          [
+            58.415823868708685,
+            -106.69671157700941
+          ],
+          [
+            59.36444588168524,
+            -107.2672878568992
+          ],
+          [
+            60.44646593858488,
+            -107.51617594435811
+          ],
+          [
+            61.4644517156994,
+            -107.4444136521779
+          ],
+          [
+            62.418519517057575,
+            -107.07413740782067
+          ],
+          [
+            63.22571447410155,
+            -106.43898884020746
+          ],
+          [
+            63.813647468807176,
+            -105.60575959458947
+          ],
+          [
+            64.13065357750747,
+            -104.63006386300549
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389684,
+        "latitude": 21.0366878,
+        "east_m": 60.446,
+        "north_m": -107.516,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395631",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395631,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 8.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            64.13065357750747,
+            -104.63006386300549
+          ],
+          [
+            72.06481920403894,
+            -105.6730676186271
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.839004,
+        "latitude": 21.036713700000004,
+        "east_m": 64.131,
+        "north_m": -104.63,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395632",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395632,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 2.5,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            61.44692665501498,
+            -98.18015915155411
+          ],
+          [
+            61.17916524608154,
+            -100.61663988837972
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389785,
+        "latitude": 21.0367721,
+        "east_m": 61.447,
+        "north_m": -98.18,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395633",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395633,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 5.0,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            52.26583456469234,
+            -103.07642822526395
+          ],
+          [
+            57.21558005467523,
+            -103.72559026954696
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389375,
+        "latitude": 21.0367222,
+        "east_m": 57.216,
+        "north_m": -103.726,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509395634",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509395634,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 2.4,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            60.44646593858488,
+            -107.51617594435811
+          ],
+          [
+            60.188920797547325,
+            -109.91939738253132
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389658,
+        "latitude": 21.036666099999998,
+        "east_m": 60.189,
+        "north_m": -109.919,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396297",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396297,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 47.6,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.47259151900653,
+            -18.72192540112883
+          ],
+          [
+            89.97061125189066,
+            -20.94904989283532
+          ],
+          [
+            88.72573341801763,
+            -31.227179171983153
+          ],
+          [
+            70.21731138590258,
+            -29.00010754307732
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8392444,
+        "latitude": 21.037375699999995,
+        "east_m": 88.726,
+        "north_m": -31.227,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396298",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396298,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 14.1,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.366043220157735,
+            -58.02728901011869
+          ],
+          [
+            47.372101172222756,
+            -59.702504897955805
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8387103,
+        "latitude": 21.0371362,
+        "east_m": 33.366,
+        "north_m": -58.027,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396300",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396300,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "surface": "metal"
+      },
+      "existence_confidence": "CORROBORATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 22.4,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.44884139171336,
+            54.76487638661638
+          ],
+          [
+            83.16850245487876,
+            77.04903361015022
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.83916910000002,
+        "latitude": 21.038152999999998,
+        "east_m": 80.449,
+        "north_m": 54.765,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396302",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396302,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 8.5,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            62.3761194688268,
+            -61.44994256878272
+          ],
+          [
+            61.599554883665405,
+            -69.88823322067037
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8389893,
+        "latitude": 21.0371039,
+        "east_m": 62.376,
+        "north_m": -61.45,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396575",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396575,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "oneway": "yes",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 20.9,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            85.77543964702636,
+            -120.32210561493412
+          ],
+          [
+            83.92372187273577,
+            -133.76901905750856
+          ],
+          [
+            76.67396373883821,
+            -132.45677778497338
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.839193,
+        "latitude": 21.036449499999993,
+        "east_m": 83.924,
+        "north_m": -133.769,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396576",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396576,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T05:01:25Z",
+      "tags": {
+        "highway": "corridor",
+        "indoor": "yes",
+        "oneway": "yes"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 92.1,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            76.67396373883821,
+            -132.45677778497338
+          ],
+          [
+            73.10676038567908,
+            -131.89996938733384
+          ],
+          [
+            72.66467724682298,
+            -134.78010731190443
+          ],
+          [
+            36.54594796197489,
+            -129.23646497167647
+          ],
+          [
+            37.95301776449196,
+            -120.15288943098858
+          ],
+          [
+            74.96606810414232,
+            -125.82464831275865
+          ],
+          [
+            75.33808904443868,
+            -123.45403029816225
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.839089,
+        "latitude": 21.036466900000004,
+        "east_m": 73.107,
+        "north_m": -131.9,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509396577",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509396577,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "oneway": "yes",
+        "surface": "asphalt"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 50.7,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.21445051534101,
+            -121.13471286790445
+          ],
+          [
+            85.77543964702636,
+            -120.32210561493412
+          ],
+          [
+            76.08236333040986,
+            -118.75706704892218
+          ],
+          [
+            50.832800602773204,
+            -115.12650376465172
+          ],
+          [
+            41.0470252125524,
+            -113.71689140144736
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391183,
+        "latitude": 21.036585500000005,
+        "east_m": 76.082,
+        "north_m": -118.757,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-1509397480",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 1509397480,
+      "osm_type": "way",
+      "osm_version": 1,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "oneway": "yes",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 4.8,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.33808904443868,
+            -123.45403029816225
+          ],
+          [
+            76.08236333040986,
+            -118.75706704892218
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8391109,
+        "latitude": 21.036543099999996,
+        "east_m": 75.338,
+        "north_m": -123.454,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389270",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389270,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-12-08T11:13:03Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 156.7,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -65.13161400728859,
+            42.422354496549815
+          ],
+          [
+            -93.9500843337737,
+            46.99735366227105
+          ],
+          [
+            -89.66312628169544,
+            73.62855447595939
+          ],
+          [
+            -89.37984414666425,
+            75.0910847983323
+          ],
+          [
+            -85.29339007742237,
+            96.36407563975081
+          ],
+          [
+            -31.353367672651075,
+            86.72987049911171
+          ],
+          [
+            -35.72593976510689,
+            64.54774324316531
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8375358,
+        "latitude": 21.0383447,
+        "east_m": -89.38,
+        "north_m": 75.091,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389272",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389272,
+      "osm_type": "way",
+      "osm_version": 4,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 200.6,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.061343027278781,
+            93.64386647613719
+          ],
+          [
+            3.393747399444692,
+            57.34838046180084
+          ],
+          [
+            -7.132405239040963,
+            -0.07502534799277782
+          ],
+          [
+            -8.829449048847891,
+            -9.348285524174571
+          ],
+          [
+            -25.79128573113121,
+            -103.74110003560781
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8383067,
+        "latitude": 21.037578,
+        "east_m": -8.829,
+        "north_m": -9.348,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389273",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389273,
+      "osm_type": "way",
+      "osm_version": 5,
+      "osm_timestamp": "2026-12-08T11:13:03Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 141.8,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -136.02639164600987,
+            82.9817029107362
+          ],
+          [
+            -89.37984414666425,
+            75.0910847983323
+          ],
+          [
+            -60.65806808124762,
+            69.13202360272408
+          ],
+          [
+            -35.72593976510689,
+            64.54774324316531
+          ],
+          [
+            -34.5401962219039,
+            64.33259965153411
+          ],
+          [
+            3.393747399444692,
+            57.34838046180084
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8378119,
+        "latitude": 21.038289499999998,
+        "east_m": -60.658,
+        "north_m": 69.132,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389277",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389277,
+      "osm_type": "way",
+      "osm_version": 3,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 53.9,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.092185351997614,
+            -111.44895415380597
+          ],
+          [
+            27.832493433495983,
+            -98.54499125154689
+          ],
+          [
+            30.122036014450714,
+            -81.39890093030408
+          ],
+          [
+            32.984150557313114,
+            -60.497574570123106
+          ],
+          [
+            33.366043220157735,
+            -58.02728901011869
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8386779,
+        "latitude": 21.036925199999995,
+        "east_m": 30.122,
+        "north_m": -81.399,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389280",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389280,
+      "osm_type": "way",
+      "osm_version": 6,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "oneway": "yes",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 92.1,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            62.3761194688268,
+            -61.44994256878272
+          ],
+          [
+            98.0811346701812,
+            -65.41290133818984
+          ],
+          [
+            91.21445051534101,
+            -121.13471286790445
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8393327,
+        "latitude": 21.0370664,
+        "east_m": 98.081,
+        "north_m": -65.413,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389284",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389284,
+      "osm_type": "way",
+      "osm_version": 2,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 30.9,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.479581413790584,
+            -137.74701379332691
+          ],
+          [
+            -2.6106512421974912,
+            -107.18341322010383
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8383132,
+        "latitude": 21.0364179,
+        "east_m": -7.48,
+        "north_m": -137.747,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    },
+    {
+      "id": "osm-way-696389285",
+      "name": null,
+      "category": "Walkways",
+      "source_id": "GEO-01",
+      "osm_id": 696389285,
+      "osm_type": "way",
+      "osm_version": 8,
+      "osm_timestamp": "2026-05-05T05:10:49Z",
+      "tags": {
+        "highway": "footway",
+        "surface": "paving_stones"
+      },
+      "existence_confidence": "ESTIMATED",
+      "geometry_confidence": "ESTIMATED",
+      "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+      "height_m": null,
+      "height_confidence": "UNKNOWN",
+      "public_access": "UNKNOWN",
+      "license": "ODbL-1.0",
+      "length_m": 67.6,
+      "local_geometry_xy_m": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -25.79128573113121,
+            -103.74110003560781
+          ],
+          [
+            -2.6106512421974912,
+            -107.18341322010383
+          ],
+          [
+            26.092185351997614,
+            -111.44895415380597
+          ],
+          [
+            41.0470252125524,
+            -113.71689140144736
+          ]
+        ]
+      },
+      "representative_point": {
+        "longitude": 105.8383616,
+        "latitude": 21.0366938,
+        "east_m": -2.611,
+        "north_m": -107.183,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor"
+      }
+    }
+  ]
+}

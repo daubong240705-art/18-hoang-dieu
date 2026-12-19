@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "EVT-0001",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0027"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0013"
+    ],
+    "artifact_ids": [
+      "HV-0009"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "title": "Dấu tích Đại La",
+    "date_text": "Thế kỷ VII–IX",
+    "start_year": 601,
+    "end_year": 900,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Những lớp đất sâu ghi nhận hoạt động xây dựng trước thời Lý.",
+    "description": "Cột gỗ, vật liệu kiến trúc và hệ thống giếng, cống của lớp Đại La giúp xác định một giai đoạn phát triển trước khi kinh đô Thăng Long hình thành.",
+    "bodyHtml": "<p>Cột gỗ, vật liệu kiến trúc và hệ thống giếng, cống của lớp Đại La giúp xác định một giai đoạn phát triển trước khi kinh đô Thăng Long hình thành.</p>",
+    "sortOrder": 1,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Tiền Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Lớp Đại La, cột gỗ, giếng, cống, gạch ghi Giang Tây quân, vật liệu mái."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0002",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0008",
+      "AVS-0015",
+      "AVS-0029"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0009"
+    ],
+    "title": "Lớp văn hóa thế kỷ X",
+    "date_text": "Thế kỷ X",
+    "start_year": 901,
+    "end_year": 1000,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Tư liệu ghi nhận lớp Đinh – Tiền Lê trong chuỗi địa tầng của khu khảo cổ.",
+    "description": "Các lớp trước thời Lý phản ánh sự tiếp nối lâu dài. Đây là niên đại lớp khảo cổ, cần thêm hồ sơ để chỉ rõ từng dấu tích tại từng hố.",
+    "bodyHtml": "<p>Các lớp trước thời Lý phản ánh sự tiếp nối lâu dài. Đây là niên đại lớp khảo cổ, cần thêm hồ sơ để chỉ rõ từng dấu tích tại từng hố.</p>",
+    "sortOrder": 2,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Khai quật 12/2002–3/2004 trên quy mô 19.000 m²; các lớp thời kỳ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Trưng bày “Báu vật Hoàng cung Thăng Long”",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2022",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/trung-bay-bau-vat-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Trưng bày di vật từ khai quật 2002–2004, phương thức trình chiếu họa tiết."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bảo tồn và phát huy giá trị khu di tích Hoàng thành Thăng Long - Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2013",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/2004/68355/bao-ton-va-phat-huy-gia-tri-khu-di-tich-hoang-thanh-thang-long-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Khó khăn bảo tồn phế tích, tương tác lớp trước và lớp sau, hồ sơ diễn giải."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0003",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "title": "Lý Công Uẩn dời đô về Đại La",
+    "date_text": "Năm 1010",
+    "start_year": 1010,
+    "end_year": 1010,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Kinh đô được chuyển từ Hoa Lư đến Đại La, gắn với tên gọi Thăng Long.",
+    "description": "Sự kiện đặt cơ sở lịch sử để hiểu các lớp kiến trúc thời Lý tại khu khảo cổ. Ngày xây cụ thể của mỗi công trình cần căn cứ khảo cổ riêng.",
+    "bodyHtml": "<p>Sự kiện đặt cơ sở lịch sử để hiểu các lớp kiến trúc thời Lý tại khu khảo cổ. Ngày xây cụ thể của mỗi công trình cần căn cứ khảo cổ riêng.</p>",
+    "sortOrder": 3,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328",
+        "accessedAt": "2026-12-19",
+        "note": "Các tiêu chí (ii), (iii), (vi), diện tích di sản 18,395 ha, năm ghi danh và ý nghĩa của 18 Hoàng Diệu trong quần thể."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Khu di tích trung tâm Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2020",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Bối cảnh dời đô, quan hệ khu khảo cổ và thành cổ, giao lưu qua gốm, tiền."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0004",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0018"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "title": "Gạch ghi niên đại thời Lý",
+    "date_text": "Năm 1057",
+    "start_year": 1057,
+    "end_year": 1057,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Dòng chữ trên vật liệu xây dựng lưu một mốc chế tác thuộc thời Lý.",
+    "description": "Tư liệu giới thiệu gạch có niên hiệu Long Thụy Thái Bình năm thứ tư (1057). Mốc này là dữ kiện của hiện vật được ghi chữ; nó không định niên đại tất cả dấu tích trong khu khảo cổ.",
+    "bodyHtml": "<p>Tư liệu giới thiệu gạch có niên hiệu Long Thụy Thái Bình năm thứ tư (1057). Mốc này là dữ kiện của hiện vật được ghi chữ; nó không định niên đại tất cả dấu tích trong khu khảo cổ.</p>",
+    "sortOrder": 4,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Tìm quá khứ cho tương lai",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2012",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3127/9857/tim-qua-khu-cho-tuong-lai.html",
+        "accessedAt": "2026-12-19",
+        "note": "Các dòng chữ trên gạch, niên đại 1057, hiện vật giao lưu; nguồn tổng hợp khảo cổ."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0005",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0005",
+      "AVS-0014"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0006",
+      "DT-0011"
+    ],
+    "artifact_ids": [
+      "HV-0004"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "title": "Dấu tích kiến trúc và di vật thời Trần",
+    "date_text": "Thế kỷ XIII–XIV",
+    "start_year": 1201,
+    "end_year": 1400,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Các nền kiến trúc, công trình nước và vật liệu trang trí phản ánh giai đoạn tiếp nối thời Lý.",
+    "description": "Hồ sơ khảo cổ nhận diện lớp Lý – Trần, cùng những hiện vật riêng thuộc thời Trần. Đây là một khoảng thời gian khảo cổ, không phải ngày xây công trình.",
+    "bodyHtml": "<p>Hồ sơ khảo cổ nhận diện lớp Lý – Trần, cùng những hiện vật riêng thuộc thời Trần. Đây là một khoảng thời gian khảo cổ, không phải ngày xây công trình.</p>",
+    "sortOrder": 5,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Đầu Rồng thời Trần – đỉnh cao nghệ thuật điêu khắc cung đình",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2026",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/dau-rong-thoi-tran-dinh-cao-nghe-thuat-dieu-khac-cung-dinh/",
+        "accessedAt": "2026-12-19",
+        "note": "Giới thiệu tượng đầu rồng phát hiện tại khu khảo cổ, bảo vật quốc gia."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0006",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0006",
+      "AVS-0012"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [
+      "HV-0002",
+      "HV-0003"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "title": "Gốm ngự dụng thời Lê sơ",
+    "date_text": "Thế kỷ XV–XVI",
+    "start_year": 1401,
+    "end_year": 1600,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Đồ sứ trắng thấu quang là một trong những chứng tích nghề thủ công phục vụ hoàng cung.",
+    "description": "Các bát sứ tìm thấy ở 18 Hoàng Diệu được quan tâm nhờ kỹ thuật chế tác, hoa văn và dấu chữ. Niên đại cụ thể của từng chiếc căn cứ hồ sơ hiện vật.",
+    "bodyHtml": "<p>Các bát sứ tìm thấy ở 18 Hoàng Diệu được quan tâm nhờ kỹ thuật chế tác, hoa văn và dấu chữ. Niên đại cụ thể của từng chiếc căn cứ hồ sơ hiện vật.</p>",
+    "sortOrder": 6,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Giếng đá, móng, gạch vồ, ngói men và đồ sứ ngự dụng; đối chiếu trang giới thiệu chính thức."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Bát sứ thấu quang Hoàng cung Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2021",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/bat-su-thau-quang-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Hai bát men trắng Lê sơ; bát A9-2714, họa tiết rồng và chữ Quan."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0007",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0006",
+      "AVS-0019"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0004",
+      "PER-0006"
+    ],
+    "title": "Dấu tích kiến trúc và vật dụng thời Lê",
+    "date_text": "Thế kỷ XV–XVIII",
+    "start_year": 1401,
+    "end_year": 1800,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Các lớp thời Lê chứa nhiều vật liệu xây dựng và đồ dùng cung đình.",
+    "description": "Gạch, ngói men, dấu móng, giếng và gốm sứ cho thấy sự biến đổi của không gian kiến trúc qua các lớp thời kỳ. Các mốc trên là khoảng niên đại tổng quát.",
+    "bodyHtml": "<p>Gạch, ngói men, dấu móng, giếng và gốm sứ cho thấy sự biến đổi của không gian kiến trúc qua các lớp thời kỳ. Các mốc trên là khoảng niên đại tổng quát.</p>",
+    "sortOrder": 7,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Giếng đá, móng, gạch vồ, ngói men và đồ sứ ngự dụng; đối chiếu trang giới thiệu chính thức."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Đỗ Danh Huấn / Viện Sử học",
+        "title": "Viên gạch in chữ “Thu Vật huyện”, “Thu Vật hương” phát hiện tại khu di tích hoàng thành Thăng Long",
+        "publisher": "Đỗ Danh Huấn / Viện Sử học",
+        "year": "2009",
+        "pages": null,
+        "url": "https://hannom.vass.gov.vn/tong-muc-luc/32-vien-gach-in-chu-thu-vat-huyen-thu-vat-huong-phat-hien-tai-khu-di-tich-hoang-thanh-thang-long-506245",
+        "accessedAt": "2026-12-19",
+        "note": "Hiện vật BĐ 02. B18. L3, gạch vồ có chữ; định niên đại Hậu Lê bước đầu."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0008",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0008",
+      "AVS-0020",
+      "AVS-0027"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Khai quật khảo cổ quy mô lớn",
+    "date_text": "12/2002 – 3/2004",
+    "start_year": 2002,
+    "end_year": 2004,
+    "event_date": null,
+    "event_month": "2002-12",
+    "summary": "Đợt khai quật phát hiện nhiều dấu tích và hiện vật có giá trị tại 18 Hoàng Diệu.",
+    "description": "Viện Khảo cổ học khai quật trên diện tích khoảng 19.000 m² trong đợt này. Các phát hiện góp phần làm rõ lịch sử kinh đô qua chứng cứ trong lòng đất.",
+    "bodyHtml": "<p>Viện Khảo cổ học khai quật trên diện tích khoảng 19.000 m² trong đợt này. Các phát hiện góp phần làm rõ lịch sử kinh đô qua chứng cứ trong lòng đất.</p>",
+    "sortOrder": 8,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Khai quật 12/2002–3/2004 trên quy mô 19.000 m²; các lớp thời kỳ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Nghiệm thu cấp Bộ: Dự án chỉnh lý, nghiên cứu, đánh giá giá trị và lập hồ sơ khoa học khu di tích Hoàng Thành Thăng Long, năm 2021–2025",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/hoat-dong-don-vi-56218/nghiem-thu-cap-bo-du-an-chinh-ly-nghien-cuu-danh-gia-gia-tri-va-lap-ho-so-khoa-hoc-khu-di-tich-hoan-562300",
+        "accessedAt": "2026-12-19",
+        "note": "Phạm vi nhiệm vụ ABCD 2002–2004 và E 2008–2009, chỉnh lý và hồ sơ khoa học."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0009",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0027",
+      "AVS-0028"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Chuẩn bị hồ sơ đề cử di sản thế giới",
+    "date_text": "Từ năm 2006",
+    "start_year": 2006,
+    "end_year": null,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Thành phố và các cơ quan nghiên cứu phối hợp lập hồ sơ đề cử di sản.",
+    "description": "Hồ sơ đề cử bao gồm cả trục trung tâm Thành cổ và khu khảo cổ 18 Hoàng Diệu. ICOMOS ghi nhận tài sản vào Danh sách dự kiến ngày 21/6/2006. Quá trình chuẩn bị có sự tham gia của chuyên gia trong và ngoài nước.",
+    "bodyHtml": "<p>Hồ sơ đề cử bao gồm cả trục trung tâm Thành cổ và khu khảo cổ 18 Hoàng Diệu. ICOMOS ghi nhận tài sản vào Danh sách dự kiến ngày 21/6/2006. Quá trình chuẩn bị có sự tham gia của chuyên gia trong và ngoài nước.</p>",
+    "sortOrder": 9,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Hành trình di sản",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2015",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/hanh-trinh-di-san/",
+        "accessedAt": "2026-12-19",
+        "note": "Lập hồ sơ đề cử và hoạt động chuyên gia từ năm 2006."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0010",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0009"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Biên bản bàn giao khu đất",
+    "date_text": "19/5/2009",
+    "start_year": 2009,
+    "end_year": 2009,
+    "event_date": "2009-05-19",
+    "event_month": null,
+    "summary": "Khu đất khảo cổ được chuyển giao về thành phố Hà Nội quản lý.",
+    "description": "Biên bản giao nhận ghi diện tích 45.383,1 m², loại phần dành cho dự án Nhà Quốc hội khỏi phạm vi bàn giao. Đây là thông tin của thời điểm bàn giao.",
+    "bodyHtml": "<p>Biên bản giao nhận ghi diện tích 45.383,1 m², loại phần dành cho dự án Nhà Quốc hội khỏi phạm vi bàn giao. Đây là thông tin của thời điểm bàn giao.</p>",
+    "sortOrder": 10,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Khu di tích 18 Hoàng Diệu đã được giao cho Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2009",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/5528/khu-di-tich-18-hoang-dieu-dja-duoc-giao-cho-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Tin đăng lại; biên bản 19/5/2009 và ranh đất bàn giao, không phải ranh hiện hành."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0011",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "UNESCO ghi danh di sản thế giới",
+    "date_text": "31/7/2010",
+    "start_year": 2010,
+    "end_year": 2010,
+    "event_date": "2010-07-31",
+    "event_month": null,
+    "summary": "Khu Trung tâm Hoàng thành Thăng Long – Hà Nội được ghi vào Danh mục Di sản thế giới.",
+    "description": "Tài sản được ghi danh theo tiêu chí văn hóa (ii), (iii), (vi). Khu khảo cổ 18 Hoàng Diệu nằm trong tài sản này cùng các thành phần liên quan của Thành cổ.",
+    "bodyHtml": "<p>Tài sản được ghi danh theo tiêu chí văn hóa (ii), (iii), (vi). Khu khảo cổ 18 Hoàng Diệu nằm trong tài sản này cùng các thành phần liên quan của Thành cổ.</p>",
+    "sortOrder": 11,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328",
+        "accessedAt": "2026-12-19",
+        "note": "Các tiêu chí (ii), (iii), (vi), diện tích di sản 18,395 ha, năm ghi danh và ý nghĩa của 18 Hoàng Diệu trong quần thể."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Khu di tích trung tâm Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2020",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Bối cảnh dời đô, quan hệ khu khảo cổ và thành cổ, giao lưu qua gốm, tiền."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0012",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0003"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Khu khảo cổ mở đón khách dịp Đại lễ",
+    "date_text": "Năm 2010",
+    "start_year": 2010,
+    "end_year": 2010,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Địa điểm được mở đón khách lần đầu nhân dịp nghìn năm Thăng Long – Hà Nội.",
+    "description": "Việc đón khách đánh dấu bước phát huy giá trị của các dấu tích khảo cổ sau một giai đoạn nghiên cứu. Điều kiện tiếp cận hiện tại vẫn cần xác minh riêng.",
+    "bodyHtml": "<p>Việc đón khách đánh dấu bước phát huy giá trị của các dấu tích khảo cổ sau một giai đoạn nghiên cứu. Điều kiện tiếp cận hiện tại vẫn cần xác minh riêng.</p>",
+    "sortOrder": 12,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Khu di tích khảo cổ học Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/khu-di-tich-khao-co-hoc-hoang-thanh-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Cổng 18 Hoàng Diệu được giới thiệu năm 2013; mở cửa dịp Đại lễ 2010. Kế thừa DOC-03."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0013",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0010"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0003",
+      "DT-0004"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Bàn giao khu A và B",
+    "date_text": "28/12/2011",
+    "start_year": 2011,
+    "end_year": 2011,
+    "event_date": "2011-12-28",
+    "event_month": null,
+    "summary": "Viện Khoa học xã hội Việt Nam bàn giao hai khu khảo cổ A và B cho Hà Nội quản lý.",
+    "description": "Mốc này khác mốc giao nhận khu đất năm 2009: nó liên quan việc chuyển giao hiện trạng khảo cổ tại hai khu để bảo tồn và phát huy giá trị.",
+    "bodyHtml": "<p>Mốc này khác mốc giao nhận khu đất năm 2009: nó liên quan việc chuyển giao hiện trạng khảo cổ tại hai khu để bảo tồn và phát huy giá trị.</p>",
+    "sortOrder": 13,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Các khu khai quật, kiến trúc D4–D6, vật liệu có chữ và quy hoạch. Kế thừa DOC-01 khảo sát 18/12/2026, đối chiếu trích đoạn tìm kiếm."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bàn giao khu di tích Hoàng thành cho Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2011",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/9798/ban-giao-khu-di-tich-hoang-thanh-cho-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Tin đăng lại; bàn giao A và B ngày 28/12/2011."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0014",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0011"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Phê duyệt quy hoạch tổng mặt bằng",
+    "date_text": "8/6/2012",
+    "start_year": 2012,
+    "end_year": 2012,
+    "event_date": "2012-06-08",
+    "event_month": null,
+    "summary": "Quyết định 696/QĐ-TTg phê duyệt quy hoạch tổng mặt bằng khu 18 Hoàng Diệu.",
+    "description": "Quy hoạch hướng tới bảo tồn và diễn giải các dấu tích trong một công viên văn hóa lịch sử. Đây là quyết định quy hoạch, không phải chứng nhận công trình đã hoàn thành.",
+    "bodyHtml": "<p>Quy hoạch hướng tới bảo tồn và diễn giải các dấu tích trong một công viên văn hóa lịch sử. Đây là quyết định quy hoạch, không phải chứng nhận công trình đã hoàn thành.</p>",
+    "sortOrder": 14,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Các khu khai quật, kiến trúc D4–D6, vật liệu có chữ và quy hoạch. Kế thừa DOC-01 khảo sát 18/12/2026, đối chiếu trích đoạn tìm kiếm."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Hoàng thành Thăng Long được quy hoạch làm Công viên Văn hóa Lịch sử",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2012",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/11617/hoang-thanh-thang-long-djuoc-quy-hoach-lam-cong-vien-van-hoa-lich-su.html",
+        "accessedAt": "2026-12-19",
+        "note": "Quyết định 696/QĐ-TTg và phạm vi quy hoạch lịch sử; không đồng nhất với hiện trạng."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0015",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0017"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Cuộc thi phương án bảo tồn và trưng bày",
+    "date_text": "Năm 2014",
+    "start_year": 2014,
+    "end_year": 2014,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Cuộc thi thiết kế đặt nền tảng cho ý tưởng bảo tàng tại khu khảo cổ.",
+    "description": "Báo cáo tư vấn năm 2025 xác nhận nguồn gốc phương án bảo tàng ngoài trời từ cuộc thi năm 2014. Thiết kế tiếp tục được xem xét để đáp ứng yêu cầu di sản.",
+    "bodyHtml": "<p>Báo cáo tư vấn năm 2025 xác nhận nguồn gốc phương án bảo tàng ngoài trời từ cuộc thi năm 2014. Thiết kế tiếp tục được xem xét để đáp ứng yêu cầu di sản.</p>",
+    "sortOrder": 15,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO / ICOMOS",
+        "title": "Report of the joint WHC/ICOMOS Advisory Mission July 2025",
+        "publisher": "UNESCO / ICOMOS",
+        "year": "2025",
+        "pages": "Mục 4.4",
+        "url": "https://whc.unesco.org/document/224054#page=52",
+        "accessedAt": "2026-12-19",
+        "note": "Mục 4.4, phương án bảo tàng ngoài trời; kết quả cuộc thi năm 2014, đề xuất đánh giá tác động."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0016",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0013"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [
+      "HV-0001"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "title": "Lá đề chim phượng được công nhận bảo vật quốc gia",
+    "date_text": "25/12/2021",
+    "start_year": 2021,
+    "end_year": 2021,
+    "event_date": "2021-12-25",
+    "event_month": null,
+    "summary": "Cấu kiện trang trí kiến trúc thời Lý được công nhận tại Quyết định 2198/QĐ-TTg.",
+    "description": "Hiện vật được phát hiện tại khu 18 Hoàng Diệu và là một trường hợp tiêu biểu trong việc giới thiệu nghệ thuật trang trí mái cung điện.",
+    "bodyHtml": "<p>Hiện vật được phát hiện tại khu 18 Hoàng Diệu và là một trường hợp tiêu biểu trong việc giới thiệu nghệ thuật trang trí mái cung điện.</p>",
+    "sortOrder": 16,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Lá đề chim phượng Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": null,
+        "pages": null,
+        "url": "https://trungbayonline.hoangthanhthanglong.vn/BaoVatQuocGia/detailLaDeChimPhuong",
+        "accessedAt": "2026-12-19",
+        "note": "Lá đề thời Lý, cấu kiện mái; Quyết định 2198/QĐ-TTg ngày 25/12/2021."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0017",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0015"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [
+      "HV-0002",
+      "HV-0003"
+    ],
+    "period_ids": [],
+    "title": "Giới thiệu Báu vật Hoàng cung Thăng Long",
+    "date_text": "Tháng 9/2022",
+    "start_year": 2022,
+    "end_year": 2022,
+    "event_date": null,
+    "event_month": "2022-09",
+    "summary": "Trưng bày giới thiệu di vật tiêu biểu phát hiện từ cuộc khai quật tại 18 Hoàng Diệu.",
+    "description": "Bài giới thiệu của cơ quan quản lý vào tháng 9/2022 nêu việc sử dụng trình chiếu họa tiết để công chúng tìm hiểu kỹ hơn đồ gốm ngự dụng. Mốc là thời điểm giới thiệu, không xác định trưng bày còn mở hôm nay.",
+    "bodyHtml": "<p>Bài giới thiệu của cơ quan quản lý vào tháng 9/2022 nêu việc sử dụng trình chiếu họa tiết để công chúng tìm hiểu kỹ hơn đồ gốm ngự dụng. Mốc là thời điểm giới thiệu, không xác định trưng bày còn mở hôm nay.</p>",
+    "sortOrder": 17,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Trưng bày “Báu vật Hoàng cung Thăng Long”",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2022",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/trung-bay-bau-vat-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Trưng bày di vật từ khai quật 2002–2004, phương thức trình chiếu họa tiết."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0018",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0016"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004",
+      "DT-0012"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Đoàn tư vấn UNESCO và ICOMOS khảo sát",
+    "date_text": "Tháng 7/2023",
+    "start_year": 2023,
+    "end_year": 2023,
+    "event_date": null,
+    "event_month": "2023-07",
+    "summary": "Đoàn chuyên gia khảo sát khu di sản, trong đó có khu khảo cổ.",
+    "description": "Báo cáo mô tả tình trạng bảo vệ và diễn giải tại thời điểm khảo sát. Dữ liệu lịch sử về hiện trạng không đồng nghĩa với trạng thái tiếp cận hiện nay.",
+    "bodyHtml": "<p>Báo cáo mô tả tình trạng bảo vệ và diễn giải tại thời điểm khảo sát. Dữ liệu lịch sử về hiện trạng không đồng nghĩa với trạng thái tiếp cận hiện nay.</p>",
+    "sortOrder": 18,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO / ICOMOS",
+        "title": "Report of the joint WHC/ICOMOS Advisory Mission July 2023",
+        "publisher": "UNESCO / ICOMOS",
+        "year": "2023",
+        "pages": "26–29 (PDF)",
+        "url": "https://whc.unesco.org/document/206229#page=26",
+        "accessedAt": "2026-12-19",
+        "note": "Tr. PDF 26–29, khảo sát hai mái, sàn, giếng và thuyền được lấp bảo vệ; đối chiếu trực tiếp PDF và DOC-04."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0019",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0017"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Tư vấn về phương án bảo tàng ngoài trời",
+    "date_text": "Tháng 7/2025",
+    "start_year": 2025,
+    "end_year": 2025,
+    "event_date": null,
+    "event_month": "2025-07",
+    "summary": "Đoàn tư vấn UNESCO và ICOMOS xem xét phương án bảo tàng 18 Hoàng Diệu.",
+    "description": "Khuyến nghị đề cao việc bảo vệ giá trị di sản, xem xét khối lượng xây dựng và đánh giá tác động của phương án. Công trình vẫn ở phạm vi đề xuất tại thời điểm báo cáo.",
+    "bodyHtml": "<p>Khuyến nghị đề cao việc bảo vệ giá trị di sản, xem xét khối lượng xây dựng và đánh giá tác động của phương án. Công trình vẫn ở phạm vi đề xuất tại thời điểm báo cáo.</p>",
+    "sortOrder": 19,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO / ICOMOS",
+        "title": "Report of the joint WHC/ICOMOS Advisory Mission July 2025",
+        "publisher": "UNESCO / ICOMOS",
+        "year": "2025",
+        "pages": "Mục 4.4",
+        "url": "https://whc.unesco.org/document/224054#page=52",
+        "accessedAt": "2026-12-19",
+        "note": "Mục 4.4, phương án bảo tàng ngoài trời; kết quả cuộc thi năm 2014, đề xuất đánh giá tác động."
+      }
+    ],
+    "rights": "REUSABLE"
+  },
+  {
+    "id": "EVT-0020",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0020"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Nghiệm thu dự án chỉnh lý hồ sơ khảo cổ 2021–2025",
+    "date_text": "Năm 2026",
+    "start_year": 2026,
+    "end_year": 2026,
+    "event_date": null,
+    "event_month": null,
+    "summary": "Viện Hàn lâm Khoa học xã hội Việt Nam công bố kết quả nghiệm thu dự án nghiên cứu.",
+    "description": "Dự án có nhiệm vụ lập hồ sơ khoa học, phân loại và nghiên cứu di tích, di vật từ các đợt khai quật vùng A–D, đồng thời có phạm vi riêng ở khu Nhà Quốc hội. Việc phân biệt phạm vi là cần thiết khi liên kết nội dung khu 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Dự án có nhiệm vụ lập hồ sơ khoa học, phân loại và nghiên cứu di tích, di vật từ các đợt khai quật vùng A–D, đồng thời có phạm vi riêng ở khu Nhà Quốc hội. Việc phân biệt phạm vi là cần thiết khi liên kết nội dung khu 18 Hoàng Diệu.</p>",
+    "sortOrder": 20,
+    "image": null,
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Nghiệm thu cấp Bộ: Dự án chỉnh lý, nghiên cứu, đánh giá giá trị và lập hồ sơ khoa học khu di tích Hoàng Thành Thăng Long, năm 2021–2025",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/hoat-dong-don-vi-56218/nghiem-thu-cap-bo-du-an-chinh-ly-nghien-cuu-danh-gia-gia-tri-va-lap-ho-so-khoa-hoc-khu-di-tich-hoan-562300",
+        "accessedAt": "2026-12-19",
+        "note": "Phạm vi nhiệm vụ ABCD 2002–2004 và E 2008–2009, chỉnh lý và hồ sơ khoa học."
+      }
+    ],
+    "rights": "REUSABLE"
+  }
+]

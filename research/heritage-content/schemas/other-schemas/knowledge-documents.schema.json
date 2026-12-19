@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tài liệu tri thức",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "enum": [
+        "CMS",
+        "FILE"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "entity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "use_for_chatbot": {
+      "type": "boolean"
+    },
+    "requires_published_cms": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "enum": [
+        "VERIFIED",
+        "CORROBORATED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "rights": {
+      "enum": [
+        "PERMISSION_REQUIRED",
+        "REFERENCE_ONLY",
+        "REUSABLE",
+        "UNKNOWN"
+      ]
+    },
+    "local_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "content",
+    "source_type",
+    "source_ids",
+    "entity_ids",
+    "use_for_chatbot",
+    "requires_published_cms",
+    "confidence",
+    "rights",
+    "local_path",
+    "sha256"
+  ]
+}

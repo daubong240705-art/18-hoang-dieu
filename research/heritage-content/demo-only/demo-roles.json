@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ADMIN",
+    "name": "Quản trị viên",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "EDITOR",
+    "name": "Biên tập viên",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  }
+]

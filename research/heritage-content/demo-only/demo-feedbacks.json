@@ -1,0 +1,482 @@
+[
+  {
+    "id": "FDB-0001",
+    "kind": "GENERAL",
+    "message": "Mong có phần giải thích từ ngữ khảo cổ dành cho học sinh.",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-11-25T14:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0002",
+    "kind": "CONTENT_ERROR",
+    "message": "Đề nghị bổ sung nguồn và chú thích niên đại trong phần giới thiệu.",
+    "target_type": "RELIC",
+    "target_id": "DT-0010",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-11-26T16:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-11-26T17:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0003",
+    "kind": "CONTENT_ERROR",
+    "message": "Mong có thêm ảnh cận cảnh với chú thích kích thước khi có số liệu.",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0032",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-11-27T16:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-11-27T17:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0004",
+    "kind": "QR_ERROR",
+    "message": "Khi thử quét mã, trang đích mở chậm trên kết nối yếu.",
+    "target_type": "QR",
+    "target_id": "QR-DT-0017",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-11-28T16:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0005",
+    "kind": "MAP_ERROR",
+    "message": "Nên có nút trở về toàn cảnh trên sơ đồ khi phóng to.",
+    "target_type": "RELIC",
+    "target_id": "DT-0013",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-11-29T12:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-11-29T13:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0006",
+    "kind": "AI_ERROR",
+    "message": "Câu trả lời cần nêu rõ nguồn tham khảo ở cuối.",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-11-30T12:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-11-30T13:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0007",
+    "kind": "GENERAL",
+    "message": "Mong giao diện chữ lớn hơn khi xem trên điện thoại.",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-01T13:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0008",
+    "kind": "OTHER",
+    "message": "Nên bổ sung bản đọc cho khách muốn tìm hiểu khi tham quan.",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0020",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-02T16:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-02T17:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0009",
+    "kind": "CONTENT_ERROR",
+    "message": "Xin làm rõ thuật ngữ được dùng trong bài viết.",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0003",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-03T13:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-03T14:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0010",
+    "kind": "AI_ERROR",
+    "message": "Vui lòng giải thích phạm vi câu trả lời về khu khảo cổ.",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-04T17:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0011",
+    "kind": "MAP_ERROR",
+    "message": "Khi chạm vào marker, thẻ thông tin nên mở dễ đọc hơn.",
+    "target_type": "RELIC",
+    "target_id": "DT-0007",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-05T12:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-05T13:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0012",
+    "kind": "GENERAL",
+    "message": "Thêm đường dẫn về danh sách từ trang chi tiết giúp tôi.",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": true,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-06T15:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-06T16:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0013",
+    "kind": "GENERAL",
+    "message": "Mong có phần giải thích từ ngữ khảo cổ dành cho học sinh. (Lần kiểm thử tiếp theo.)",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-07T13:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0014",
+    "kind": "CONTENT_ERROR",
+    "message": "Đề nghị bổ sung nguồn và chú thích niên đại trong phần giới thiệu. (Lần kiểm thử tiếp theo.)",
+    "target_type": "RELIC",
+    "target_id": "DT-0004",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-08T14:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-08T15:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0015",
+    "kind": "CONTENT_ERROR",
+    "message": "Mong có thêm ảnh cận cảnh với chú thích kích thước khi có số liệu. (Lần kiểm thử tiếp theo.)",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0004",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-09T12:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-09T13:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0016",
+    "kind": "QR_ERROR",
+    "message": "Khi thử quét mã, trang đích mở chậm trên kết nối yếu. (Lần kiểm thử tiếp theo.)",
+    "target_type": "QR",
+    "target_id": "QR-DT-0016",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-10T13:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0017",
+    "kind": "MAP_ERROR",
+    "message": "Nên có nút trở về toàn cảnh trên sơ đồ khi phóng to. (Lần kiểm thử tiếp theo.)",
+    "target_type": "RELIC",
+    "target_id": "DT-0001",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-11T13:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-11T14:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0018",
+    "kind": "AI_ERROR",
+    "message": "Câu trả lời cần nêu rõ nguồn tham khảo ở cuối. (Lần kiểm thử tiếp theo.)",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-12T17:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-12T18:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0019",
+    "kind": "GENERAL",
+    "message": "Mong giao diện chữ lớn hơn khi xem trên điện thoại. (Lần kiểm thử tiếp theo.)",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-13T15:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0020",
+    "kind": "OTHER",
+    "message": "Nên bổ sung bản đọc cho khách muốn tìm hiểu khi tham quan. (Lần kiểm thử tiếp theo.)",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0007",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-14T17:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-14T18:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0021",
+    "kind": "CONTENT_ERROR",
+    "message": "Xin làm rõ thuật ngữ được dùng trong bài viết. (Lần kiểm thử tiếp theo.)",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0005",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-15T15:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-15T16:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0022",
+    "kind": "AI_ERROR",
+    "message": "Vui lòng giải thích phạm vi câu trả lời về khu khảo cổ. (Lần kiểm thử tiếp theo.)",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "NEW",
+    "is_spam": false,
+    "assignee_id": null,
+    "created_at": "2026-12-16T16:00:00+00:00",
+    "notes": [],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0023",
+    "kind": "MAP_ERROR",
+    "message": "Khi chạm vào marker, thẻ thông tin nên mở dễ đọc hơn. (Lần kiểm thử tiếp theo.)",
+    "target_type": "RELIC",
+    "target_id": "DT-0008",
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "RESOLVED",
+    "is_spam": false,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-17T17:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-17T18:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đã kiểm tra và đóng."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "FDB-0024",
+    "kind": "GENERAL",
+    "message": "Thêm đường dẫn về danh sách từ trang chi tiết giúp tôi. (Lần kiểm thử tiếp theo.)",
+    "target_type": null,
+    "target_id": null,
+    "contact_email": null,
+    "contact_consent": false,
+    "status": "IN_PROGRESS",
+    "is_spam": true,
+    "assignee_id": "USR-0002",
+    "created_at": "2026-12-18T12:00:00+00:00",
+    "notes": [
+      {
+        "author_id": "USR-0002",
+        "at": "2026-12-18T13:00:00+00:00",
+        "text": "Đã tiếp nhận phản hồi demo; đang rà soát nội dung."
+      }
+    ],
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  }
+]

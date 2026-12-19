@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sơ đồ 2D",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "base_media_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "background_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "crs": {
+      "const": "EPSG:32648"
+    },
+    "origin": {
+      "type": "object"
+    },
+    "min_east_m": {
+      "type": "number"
+    },
+    "min_north_m": {
+      "type": "number"
+    },
+    "max_east_m": {
+      "type": "number"
+    },
+    "max_north_m": {
+      "type": "number"
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "id",
+    "base_media_id",
+    "background_path",
+    "source_ids",
+    "crs",
+    "origin",
+    "min_east_m",
+    "min_north_m",
+    "max_east_m",
+    "max_north_m",
+    "attribution",
+    "sha256"
+  ]
+}

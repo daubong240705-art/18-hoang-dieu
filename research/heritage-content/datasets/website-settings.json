@@ -1,0 +1,57 @@
+{
+  "siteName": "18 Hoàng Diệu – Di sản trong không gian số",
+  "organizationName": null,
+  "organizationNameMissingReason": "Tên đơn vị vận hành website demo chưa được chủ dự án cung cấp",
+  "defaultLanguage": "vi",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "reviewRequired": true,
+  "publicBaseUrl": null,
+  "baseUrlEnvironment": "BASE_URL",
+  "allowedExternalDomains": [
+    "hoangthanhthanglong.vn",
+    "whc.unesco.org"
+  ],
+  "footer": {
+    "name": "18 Hoàng Diệu – Di sản trong không gian số",
+    "address": null,
+    "contact": null,
+    "links": [
+      {
+        "label": "Sơ đồ",
+        "url": "/ban-do"
+      },
+      {
+        "label": "Hiện vật",
+        "url": "/hien-vat"
+      },
+      {
+        "label": "Trợ lý AI",
+        "url": "/tro-ly-ai"
+      },
+      {
+        "label": "Thông tin tham quan",
+        "url": "/thong-tin-tham-quan"
+      }
+    ],
+    "attribution": "© OpenStreetMap contributors (sơ đồ nếu dùng OSM)",
+    "copyright": "Nội dung biên soạn cho dự án 18 Hoàng Diệu"
+  },
+  "seo": {
+    "defaultTitle": "18 Hoàng Diệu – Di sản trong không gian số",
+    "titleTemplate": "{title} – 18 Hoàng Diệu",
+    "defaultDescription": "Tìm hiểu di tích, hiện vật và lịch sử khu khảo cổ 18 Hoàng Diệu.",
+    "defaultOgMediaId": "MED-0001"
+  },
+  "notices": [],
+  "ai": {
+    "enabled": false,
+    "model": null,
+    "welcome": "Bạn muốn tìm hiểu điều gì về khu khảo cổ 18 Hoàng Diệu?",
+    "suggestions": [
+      "Khu 18 Hoàng Diệu có gì đặc biệt?",
+      "Những dấu tích kiến trúc được phát hiện là gì?",
+      "Vì sao Hoàng thành Thăng Long được UNESCO ghi danh?"
+    ],
+    "dailyCostLimit": null
+  }
+}

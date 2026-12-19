@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kịch bản lời đọc",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "target_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "target_type": {
+      "enum": [
+        "RELIC",
+        "ARTIFACT"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "local_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "confidence": {
+      "enum": [
+        "VERIFIED",
+        "CORROBORATED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "rights": {
+      "enum": [
+        "PERMISSION_REQUIRED",
+        "REFERENCE_ONLY",
+        "REUSABLE",
+        "UNKNOWN"
+      ]
+    },
+    "audio_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "target_id",
+    "target_type",
+    "text",
+    "local_path",
+    "source_ids",
+    "confidence",
+    "rights",
+    "audio_path"
+  ]
+}

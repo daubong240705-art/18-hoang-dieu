@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QR",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^(DT|HV)-[0-9]{4,}$"
+    },
+    "target_type": {
+      "enum": [
+        "RELIC",
+        "ARTIFACT"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 120
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^/qr/(DT|HV)-[0-9]{4,}$"
+    },
+    "target_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "qr_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "base_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    }
+  },
+  "required": [
+    "id",
+    "code",
+    "target_type",
+    "target_id",
+    "slug",
+    "path",
+    "target_path",
+    "qr_path",
+    "base_url"
+  ]
+}

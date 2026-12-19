@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tài khoản demo",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "is_mock": {
+      "const": true
+    },
+    "data_type": {
+      "const": "SYNTHETIC"
+    },
+    "email": {
+      "type": "string",
+      "pattern": "@example\\.invalid$"
+    },
+    "fullName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "enum": [
+        "ADMIN",
+        "EDITOR"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "is_mock",
+    "data_type",
+    "email",
+    "fullName",
+    "role",
+    "status"
+  ]
+}

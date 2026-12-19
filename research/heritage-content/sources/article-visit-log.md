@@ -1,0 +1,4 @@
+- 2026-12-19 | articles | 12 bản ghi, 12 xác minh, 12 đủ điều kiện nội dung. Chờ gắn ảnh có quyền tái sử dụng. Bài viết biên soạn mới, không sao chép nguồn.
+- 2026-12-19 | timeline_events | 20 bản ghi, 20 xác minh, 20 đủ điều kiện nội dung. Mốc khoảng thời gian giữ nguyên khoảng; thiếu ảnh được cấp phép.
+- 2026-12-19 | visitor_information | 20 bản ghi, 9 xác minh, 9 đủ điều kiện nội dung. Thiếu xác nhận trực tiếp về cổng, tuyến, giờ, vé và điều kiện tiếp cận riêng khu khảo cổ; giữ value null.
+- 2026-12-19 | faqs | 47 bản ghi, 40 xác minh, 31 đủ điều kiện nội dung. FAQ giới hạn dữ liệu và hướng dẫn thiết kế giữ riêng, không dùng như câu trả lời lịch sử chính thức.

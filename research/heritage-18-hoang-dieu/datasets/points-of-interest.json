@@ -1,0 +1,542 @@
+{
+  "source_catalog": "../sources.csv",
+  "poi_schema_version": 1,
+  "anchor_policy": "Chỉ điểm đại diện hình học OSM; cao độ và vị trí đứng xem để null cho tới khi có số đo. Không xuất marker nổi tự động từ điểm chưa có anchor.",
+  "points": [
+    {
+      "id": "POI-01",
+      "name_vi": "Khu di tích khảo cổ học 18 Hoàng Diệu",
+      "name_en": "18 Hoang Dieu Archaeological Site",
+      "type": "site",
+      "short_description": "Điểm giới thiệu tổng thể và hướng dẫn khám phá.",
+      "history": "Khai quật bắt đầu tháng 12/2002; các lớp di tích trải qua nhiều triều đại.",
+      "relative_location": "Phía tây phố Hoàng Diệu; điểm đại diện diện tích.",
+      "anchor": {
+        "longitude": 105.83867300541645,
+        "latitude": 21.037563912336662,
+        "east_m": 29.242,
+        "north_m": -10.708,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-1559808651",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-01",
+        "DOC-03",
+        "DOC-07",
+        "GEO-01"
+      ],
+      "image_reference_ids": [
+        "AER-03"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "OVERVIEW",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-02",
+      "name_vi": "Cổng số 18 đường Hoàng Diệu",
+      "name_en": null,
+      "type": "entrance",
+      "short_description": "Lối vào được Trung tâm nêu trong bài giới thiệu; cần đối chiếu cổng OSM.",
+      "history": "Khu khảo cổ mở tham quan năm 2010.",
+      "relative_location": "Phía đông nam ranh OSM, giáp phố Hoàng Diệu.",
+      "anchor": {
+        "longitude": 105.8392779,
+        "latitude": 21.0365613,
+        "east_m": 92.681,
+        "north_m": -121.348,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-node-6638972473",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-03",
+        "GEO-01",
+        "DOC-09"
+      ],
+      "image_reference_ids": [
+        "AER-03"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "CANDIDATE_CONFIRM_ACCESS",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-03",
+      "name_vi": "Khu A",
+      "name_en": "Zone A",
+      "type": "excavation_zone",
+      "short_description": "Khu có dấu tích kiến trúc nhiều gian thời Lý–Trần.",
+      "history": "Nguồn chính thức ghi nền nhiều gian ở phía bắc và hai đơn nguyên ở phía nam.",
+      "relative_location": "Dọc phố Hoàng Diệu, phía đông khu B.",
+      "anchor": {
+        "longitude": 105.83928248518693,
+        "latitude": 21.037877545422937,
+        "east_m": 92.391,
+        "north_m": 24.339,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-185531402",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "DOC-04",
+        "GEO-01"
+      ],
+      "image_reference_ids": [
+        "IMG-01",
+        "IMG-05",
+        "IMG-06",
+        "IMG-07",
+        "IMG-08",
+        "IMG-09"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "CANDIDATE",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-04",
+      "name_vi": "Khu B",
+      "name_en": "Zone B",
+      "type": "excavation_zone",
+      "short_description": "Khu tập trung nền móng nhiều gian và chân tảng đá.",
+      "history": "Các kiến trúc Lý–Trần, hố B16 có chân tảng của kiến trúc Trần.",
+      "relative_location": "Song song và phía tây A.",
+      "anchor": {
+        "longitude": 105.83868539026577,
+        "latitude": 21.03779336984663,
+        "east_m": 30.395,
+        "north_m": 14.696,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-185531403",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "DOC-04",
+        "GEO-01"
+      ],
+      "image_reference_ids": [
+        "IMG-01",
+        "IMG-05",
+        "IMG-06",
+        "IMG-07",
+        "IMG-08",
+        "IMG-09"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "CANDIDATE",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-05",
+      "name_vi": "Chân Tảng Bằng Đá Thời Lý - Trần",
+      "name_en": null,
+      "type": "lapidarium",
+      "short_description": "Biển thông tin chân tảng được OSM ghi tên; UNESCO mô tả trưng bày đá trước lối vào phế tích.",
+      "history": "Các chân tảng thu được từ khai quật. Vị trí xuất xứ từng viên cần hồ sơ.",
+      "relative_location": "Phía nam hai mái, trên tuyến vào khu khai quật.",
+      "anchor": {
+        "longitude": 105.8388325,
+        "latitude": 21.037100700000003,
+        "east_m": 46.085,
+        "north_m": -61.89,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-node-6539667033",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "GEO-01",
+        "DOC-04"
+      ],
+      "image_reference_ids": [
+        "IMG-02"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "CANDIDATE",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-06",
+      "name_vi": "Giếng nước thời Trần (thế kỷ XIII–XIV)",
+      "name_en": "Water well of the Tran Dynasty (13th–14th centuries)",
+      "type": "well",
+      "short_description": "Giếng gạch tròn, có biển tên trong ảnh khảo sát UNESCO 2023.",
+      "history": "Giếng sâu 2,4 m, xây gạch xương cá theo hai bài ảnh 2023; chưa đo lại cao độ hiện lộ.",
+      "relative_location": "Trong khu khảo cổ có mái; vị trí tuyệt đối UNKNOWN.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-04",
+        "DOC-15",
+        "DOC-19",
+        "DOC-20"
+      ],
+      "image_reference_ids": [
+        "IMG-10",
+        "IMG-17",
+        "IMG-25"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P0",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-07",
+      "name_vi": "Di tích nhà bát giác",
+      "name_en": null,
+      "type": "archaeological_remains",
+      "short_description": "Tên được ghi trên OSM và đồ án quy hoạch.",
+      "history": "Bài ảnh 4/5/2023 mô tả mặt bằng hình bát giác thời Lý tại khu C, bị đóng tạm khi chụp; hiện trạng tiếp cận cần xác nhận.",
+      "relative_location": "Góc tây nam nhánh phía đông của polygon OSM.",
+      "anchor": {
+        "longitude": 105.83811975000059,
+        "latitude": 21.036589050033868,
+        "east_m": -27.681,
+        "north_m": -118.909,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-696389287",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "GEO-01",
+        "PLAN-03",
+        "DOC-20"
+      ],
+      "image_reference_ids": [
+        "AER-03",
+        "IMG-26"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P1",
+      "publication_status": "HOLD_ACCESS_UNKNOWN",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-08",
+      "name_vi": "Khu D",
+      "name_en": "Zone D",
+      "type": "excavation_zone",
+      "short_description": "Khu D có hố D1–D7; OSM có một footprint tên Khu D.",
+      "history": "Hố D4–D6 ghi nhận nền kiến trúc Lý–Trần và các lớp chồng nhau. Bàn giao 2014.",
+      "relative_location": "Phía tây khu đất, gần đường Độc Lập theo tài liệu khảo cổ.",
+      "anchor": {
+        "longitude": 105.83737459590839,
+        "latitude": 21.037896398346643,
+        "east_m": -105.87,
+        "north_m": 25.384,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-1162175499",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "DOC-10",
+        "GEO-01",
+        "PLAN-02"
+      ],
+      "image_reference_ids": [
+        "AER-03"
+      ],
+      "related_artifacts": [
+        "Mảnh lá vàng hoa văn rồng thời Lý (phát hiện D4–D6; không gán trưng bày hiện nay)",
+        "Ngói chữ Hoàng Môn thự dận giám tạo và Kim Quang điện (phát hiện khu D)"
+      ],
+      "confidence": "CORROBORATED",
+      "priority": "P1",
+      "publication_status": "HOLD_ACCESS_UNKNOWN",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-09",
+      "name_vi": "Khu C",
+      "name_en": "Zone C",
+      "type": "excavation_zone",
+      "short_description": "Khu khảo cổ bên cạnh B; chưa có polygon địa lý tách riêng.",
+      "history": "Hố C3 phát hiện móng kê cột và cọc gỗ thời Lý.",
+      "relative_location": "Kề B, liên hệ khu Hội trường Ba Đình lịch sử.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "DOC-10",
+        "PLAN-02",
+        "DOC-20"
+      ],
+      "image_reference_ids": [
+        "IMG-26"
+      ],
+      "related_artifacts": [],
+      "confidence": "VERIFIED",
+      "priority": "P2",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-10",
+      "name_vi": "Dấu tích kiến trúc nhiều gian (Khu A)",
+      "name_en": null,
+      "type": "foundation",
+      "short_description": "Hệ 40 móng trụ sỏi, 10 hàng × 4 trụ, 9 gian.",
+      "history": "Dấu tích Lý–Trần, phạm vi khai lộ dài hơn 70 m, rộng 18 m theo Trung tâm.",
+      "relative_location": "Phía bắc khu A, chưa định vị polygon hố.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "PLAN-01"
+      ],
+      "image_reference_ids": [
+        "AER-01"
+      ],
+      "related_artifacts": [],
+      "confidence": "VERIFIED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-11",
+      "name_vi": "Hố B16",
+      "name_en": null,
+      "type": "foundation",
+      "short_description": "Dấu tích chân tảng đá trang trí hoa sen của kiến trúc thời Trần.",
+      "history": "Nguồn chính thức nêu đường kính cột khoảng 52 cm, không phải đường kính chân tảng.",
+      "relative_location": "Phía bắc khu B.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "PLAN-01",
+        "PLAN-02"
+      ],
+      "image_reference_ids": [],
+      "related_artifacts": [],
+      "confidence": "VERIFIED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-12",
+      "name_vi": "Dấu tích thuyền gỗ cổ",
+      "name_en": null,
+      "type": "buried_remain",
+      "short_description": "Thuyền được bảo tồn tại chỗ bằng tái lấp theo UNESCO 2023.",
+      "history": "Phát hiện 2006; từng có hình ảnh giới thiệu tỷ lệ 1:1, hiện trạng biển trưng bày chưa xác minh.",
+      "relative_location": "Trong khu khảo cổ, tọa độ UNKNOWN.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-04",
+        "DOC-13"
+      ],
+      "image_reference_ids": [],
+      "related_artifacts": [
+        "Thuyền gỗ cổ bảo tồn tại chỗ; không biểu diễn như thuyền đang lộ thiên"
+      ],
+      "confidence": "CORROBORATED",
+      "priority": "P2",
+      "publication_status": "CONTENT_ONLY",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-13",
+      "name_vi": "Giếng nước thời Đại La",
+      "name_en": null,
+      "type": "well",
+      "short_description": "Nhóm giếng cổ liên quan tầng văn hóa tiền Thăng Long.",
+      "history": "Hệ giếng thuộc lớp Đại La, có tiếp tục sử dụng ở giai đoạn sau theo nguồn chính thức.",
+      "relative_location": "Vị trí từng giếng chưa xác định.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-16",
+        "DOC-01"
+      ],
+      "image_reference_ids": [],
+      "related_artifacts": [],
+      "confidence": "VERIFIED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-14",
+      "name_vi": "Hố D4–D6",
+      "name_en": null,
+      "type": "foundation",
+      "short_description": "Dấu tích mặt bằng kiến trúc Lý–Trần khoảng 450 m², bảy gian.",
+      "history": "Các lớp móng chồng xếp qua nhiều thời kỳ, tìm thấy đồ trang trí và ngói có chữ.",
+      "relative_location": "Trong khu D lịch sử; chưa xác nhận lộ thiên và tiếp cận hiện nay.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-01",
+        "DOC-02",
+        "PLAN-01",
+        "DOC-10"
+      ],
+      "image_reference_ids": [],
+      "related_artifacts": [],
+      "confidence": "VERIFIED",
+      "priority": "P2",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-15",
+      "name_vi": "Đường cống nước thời Lý (thế kỷ XI–XII)",
+      "name_en": null,
+      "type": "drain",
+      "short_description": "Dấu tích thủy đạo và thoát nước bằng gạch/đá theo bài ảnh năm 2023.",
+      "history": "Có hệ cống lớn ngầm và cống nhỏ dọc công trình; mô tả kỹ thuật khảo cổ.",
+      "relative_location": "Trong khu khảo cổ; vị trí từng đoạn UNKNOWN.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-01",
+        "DOC-19"
+      ],
+      "image_reference_ids": [
+        "IMG-18",
+        "IMG-11"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-16",
+      "name_vi": "Dấu tích hồ nước thời Trần (thế kỷ XIII–XIV)",
+      "name_en": null,
+      "type": "hydraulic_remain",
+      "short_description": "Dấu tích hồ được giới thiệu trong chùm ảnh Lao Động.",
+      "history": "Dấu tích thời Trần theo caption; chưa xác định ranh hoặc liên hệ mặt nước hiện tại.",
+      "relative_location": "Khu khảo cổ, tọa độ UNKNOWN.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-19"
+      ],
+      "image_reference_ids": [
+        "IMG-19"
+      ],
+      "related_artifacts": [],
+      "confidence": "ESTIMATED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-17",
+      "name_vi": "Dòng sông cổ đào đầu thời Lê sơ",
+      "name_en": null,
+      "type": "hydraulic_remain",
+      "short_description": "Dải nước phân cách hai khu A/B được bài ảnh 2023 nêu.",
+      "history": "Dòng sông đào đầu Lê sơ theo nguồn; OSM ghi một polygon water tại khe giữa mái A/B.",
+      "relative_location": "Giữa A/B; polygon ứng viên OSM, cần xác thực tên biển và ranh hiện lộ.",
+      "anchor": {
+        "longitude": 105.83901554012778,
+        "latitude": 21.037808137962113,
+        "east_m": 64.693,
+        "north_m": 16.511,
+        "height_m": null,
+        "method": "Point on mapped polygon/line/point; not a measured visitor anchor",
+        "osm_feature_id": "osm-way-1162200226",
+        "position_confidence": "ESTIMATED",
+        "anchor_type": "candidate_mapped_geometry",
+        "elevation_m": null
+      },
+      "source_ids": [
+        "DOC-18",
+        "DOC-20",
+        "GEO-01"
+      ],
+      "image_reference_ids": [
+        "IMG-23",
+        "AER-03"
+      ],
+      "related_artifacts": [],
+      "confidence": "CORROBORATED",
+      "priority": "P1",
+      "publication_status": "CANDIDATE_CONFIRM_ACCESS",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    },
+    {
+      "id": "POI-18",
+      "name_vi": "Mô hình khung nhà gỗ 13 gian thời Lý",
+      "name_en": null,
+      "type": "interpretive_display",
+      "short_description": "Bài ảnh tháng 5/2023 ghi một mô hình trưng bày cột/khung kiến trúc Lý.",
+      "history": "Nguồn mô tả mặt bằng lịch sử khoảng 565 m², dọc Bắc–Nam; đây là hiện vật diễn giải, không phải cung điện còn nguyên.",
+      "relative_location": "Phía trong cùng khu A/B theo bài ảnh; chưa xác định mái và vị trí.",
+      "anchor": null,
+      "source_ids": [
+        "DOC-20"
+      ],
+      "image_reference_ids": [
+        "IMG-24",
+        "IMG-01"
+      ],
+      "related_artifacts": [],
+      "confidence": "ESTIMATED",
+      "priority": "P1",
+      "publication_status": "UNPLACED",
+      "access_confidence": "UNKNOWN",
+      "exact_visitor_anchor_verified": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Danh mục",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 120
+    },
+    "type": {
+      "enum": [
+        "HISTORICAL_PERIOD",
+        "RELIC_TYPE",
+        "ARTIFACT_TYPE",
+        "MATERIAL",
+        "ARTICLE_TOPIC",
+        "TAG"
+      ]
+    },
+    "start_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "end_year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "active": {
+      "type": "boolean"
+    },
+    "sort_order": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "slug",
+    "type",
+    "start_year",
+    "end_year",
+    "source_note",
+    "active",
+    "sort_order"
+  ]
+}

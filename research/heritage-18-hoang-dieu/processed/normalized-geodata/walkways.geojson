@@ -1,0 +1,1719 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-way-1162175498",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.838655,
+            21.0367704
+          ],
+          [
+            105.8385247,
+            21.0367916
+          ],
+          [
+            105.8385602,
+            21.036983
+          ],
+          [
+            105.8384321,
+            21.0370037
+          ],
+          [
+            105.8384359,
+            21.0370244
+          ],
+          [
+            105.8383992,
+            21.0370303
+          ],
+          [
+            105.8384027,
+            21.0370487
+          ],
+          [
+            105.8383564,
+            21.0370562
+          ],
+          [
+            105.8383715,
+            21.0371554
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162175498",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1162175498,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 73.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162175500",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.838063,
+            21.0382449
+          ],
+          [
+            105.8380373,
+            21.0381279
+          ],
+          [
+            105.8381147,
+            21.0381137
+          ],
+          [
+            105.8380914,
+            21.0380075
+          ],
+          [
+            105.8380726,
+            21.0379216
+          ],
+          [
+            105.8381308,
+            21.0379111
+          ],
+          [
+            105.8381075,
+            21.0378112
+          ],
+          [
+            105.8381694,
+            21.0377989
+          ],
+          [
+            105.8381466,
+            21.0376978
+          ],
+          [
+            105.8383235,
+            21.0376617
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162175500",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1162175500,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 97.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1162175502",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8383067,
+            21.037578
+          ],
+          [
+            105.8376997,
+            21.037693
+          ],
+          [
+            105.8377675,
+            21.0380484
+          ],
+          [
+            105.8378119,
+            21.0382895
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162175502",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1162175502,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 131.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134032",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8388475,
+            21.0372099
+          ],
+          [
+            105.8388775,
+            21.0374497
+          ],
+          [
+            105.8387976,
+            21.0374562
+          ],
+          [
+            105.838812,
+            21.0376106
+          ],
+          [
+            105.8388766,
+            21.0376053
+          ],
+          [
+            105.8389481,
+            21.0381771
+          ],
+          [
+            105.8391691,
+            21.038153
+          ],
+          [
+            105.839079,
+            21.0374895
+          ],
+          [
+            105.8390716,
+            21.0374346
+          ],
+          [
+            105.8390664,
+            21.0373967
+          ],
+          [
+            105.8390487,
+            21.0372631
+          ],
+          [
+            105.8390106,
+            21.0372575
+          ],
+          [
+            105.8389893,
+            21.0371039
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134032",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134032,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-12-08T11:13:03Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "oneway": "yes",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 266.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134034",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8388775,
+            21.0374497
+          ],
+          [
+            105.8390716,
+            21.0374346
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134034",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134034,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 20.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134038",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.838972,
+            21.038364
+          ],
+          [
+            105.8389525,
+            21.0382118
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134038",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134038,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 17.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134039",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8391964,
+            21.0383542
+          ],
+          [
+            105.8391227,
+            21.0383652
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134039",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134039,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "steps",
+          "layer": "1"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 7.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134040",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8391227,
+            21.0383652
+          ],
+          [
+            105.8389747,
+            21.0383854
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134040",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134040,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 15.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134041",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389747,
+            21.0383854
+          ],
+          [
+            105.838972,
+            21.038364
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134041",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134041,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "steps",
+          "layer": "1"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 2.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134042",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389525,
+            21.0382118
+          ],
+          [
+            105.8389481,
+            21.0381771
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134042",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1498134042,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T04:58:42Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "steps",
+          "layer": "1"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 3.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509392981",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8388968,
+            21.0367819
+          ],
+          [
+            105.8389785,
+            21.0367721
+          ],
+          [
+            105.8390874,
+            21.0367593
+          ],
+          [
+            105.8390803,
+            21.0367039
+          ],
+          [
+            105.8390738,
+            21.0366533
+          ],
+          [
+            105.839,
+            21.036662
+          ],
+          [
+            105.8389658,
+            21.0366661
+          ],
+          [
+            105.8388831,
+            21.0366759
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509392981",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509392981,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 51.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395623",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8388755,
+            21.0366195
+          ],
+          [
+            105.8388831,
+            21.0366759
+          ],
+          [
+            105.8388899,
+            21.0367283
+          ],
+          [
+            105.8388968,
+            21.0367819
+          ],
+          [
+            105.8389005,
+            21.0368182
+          ],
+          [
+            105.8388905,
+            21.0368498
+          ],
+          [
+            105.8388992,
+            21.0369312
+          ],
+          [
+            105.8388212,
+            21.0369383
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395623",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395623,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 43.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395625",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8387814,
+            21.0366327
+          ],
+          [
+            105.8388212,
+            21.0369383
+          ],
+          [
+            105.838845,
+            21.0371204
+          ],
+          [
+            105.8388507,
+            21.0371646
+          ],
+          [
+            105.8388475,
+            21.0372099
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395625",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395625,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "oneway": "yes",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 64.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395626",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8383715,
+            21.0371554
+          ],
+          [
+            105.8387065,
+            21.0371139
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395626",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395626,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 35.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395630",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.839004,
+            21.0367137
+          ],
+          [
+            105.8390042,
+            21.0367236
+          ],
+          [
+            105.839001,
+            21.0367332
+          ],
+          [
+            105.8389947,
+            21.0367412
+          ],
+          [
+            105.838986,
+            21.0367471
+          ],
+          [
+            105.8389758,
+            21.0367501
+          ],
+          [
+            105.838965,
+            21.0367499
+          ],
+          [
+            105.8389548,
+            21.0367466
+          ],
+          [
+            105.8389463,
+            21.0367404
+          ],
+          [
+            105.8389403,
+            21.0367319
+          ],
+          [
+            105.8389375,
+            21.0367222
+          ],
+          [
+            105.8389381,
+            21.0367123
+          ],
+          [
+            105.8389421,
+            21.036703
+          ],
+          [
+            105.8389489,
+            21.0366953
+          ],
+          [
+            105.838958,
+            21.0366901
+          ],
+          [
+            105.8389684,
+            21.0366878
+          ],
+          [
+            105.8389782,
+            21.0366884
+          ],
+          [
+            105.8389874,
+            21.0366917
+          ],
+          [
+            105.8389952,
+            21.0366974
+          ],
+          [
+            105.8390009,
+            21.0367049
+          ],
+          [
+            105.839004,
+            21.0367137
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395630",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395630,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 21.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395631",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.839004,
+            21.0367137
+          ],
+          [
+            105.8390803,
+            21.0367039
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395631",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395631,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 8.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395632",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389785,
+            21.0367721
+          ],
+          [
+            105.8389758,
+            21.0367501
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395632",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395632,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395633",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8388899,
+            21.0367283
+          ],
+          [
+            105.8389375,
+            21.0367222
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395633",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395633,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 5.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395634",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389684,
+            21.0366878
+          ],
+          [
+            105.8389658,
+            21.0366661
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395634",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509395634,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 2.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396297",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.839079,
+            21.0374895
+          ],
+          [
+            105.8392569,
+            21.0374685
+          ],
+          [
+            105.8392444,
+            21.0373757
+          ],
+          [
+            105.8390664,
+            21.0373967
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396297",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396297,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 47.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396298",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8387103,
+            21.0371362
+          ],
+          [
+            105.838845,
+            21.0371204
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396298",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396298,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 14.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396300",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8391691,
+            21.038153
+          ],
+          [
+            105.8391964,
+            21.0383542
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396300",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396300,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "bridge": "yes",
+          "highway": "footway",
+          "layer": "1",
+          "surface": "metal"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 22.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396302",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389893,
+            21.0371039
+          ],
+          [
+            105.8389814,
+            21.0370277
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396302",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396302,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 8.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396575",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8392115,
+            21.0365709
+          ],
+          [
+            105.839193,
+            21.0364495
+          ],
+          [
+            105.8391233,
+            21.0364617
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396575",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396575,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "oneway": "yes",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 20.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396576",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8391233,
+            21.0364617
+          ],
+          [
+            105.839089,
+            21.0364669
+          ],
+          [
+            105.8390846,
+            21.0364409
+          ],
+          [
+            105.8387373,
+            21.0364927
+          ],
+          [
+            105.8387513,
+            21.0365747
+          ],
+          [
+            105.8391072,
+            21.0365217
+          ],
+          [
+            105.8391109,
+            21.0365431
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396576",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396576,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T05:01:25Z",
+        "tags": {
+          "highway": "corridor",
+          "indoor": "yes",
+          "oneway": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 92.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396577",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8392638,
+            21.0365633
+          ],
+          [
+            105.8392115,
+            21.0365709
+          ],
+          [
+            105.8391183,
+            21.0365855
+          ],
+          [
+            105.8388755,
+            21.0366195
+          ],
+          [
+            105.8387814,
+            21.0366327
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396577",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509396577,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "oneway": "yes",
+          "surface": "asphalt"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 50.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509397480",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8391109,
+            21.0365431
+          ],
+          [
+            105.8391183,
+            21.0365855
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509397480",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 1509397480,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "oneway": "yes",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 4.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389270",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8377675,
+            21.0380484
+          ],
+          [
+            105.8374904,
+            21.0380911
+          ],
+          [
+            105.837533,
+            21.0383315
+          ],
+          [
+            105.8375358,
+            21.0383447
+          ],
+          [
+            105.8375762,
+            21.0385367
+          ],
+          [
+            105.8380948,
+            21.0384471
+          ],
+          [
+            105.8380516,
+            21.0382469
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389270",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389270,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-12-08T11:13:03Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 156.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389272",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8384937,
+            21.0385076
+          ],
+          [
+            105.8384277,
+            21.03818
+          ],
+          [
+            105.8383235,
+            21.0376617
+          ],
+          [
+            105.8383067,
+            21.037578
+          ],
+          [
+            105.8381387,
+            21.036726
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389272",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389272,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 200.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389273",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8370873,
+            21.0384182
+          ],
+          [
+            105.8375358,
+            21.0383447
+          ],
+          [
+            105.8378119,
+            21.0382895
+          ],
+          [
+            105.8380516,
+            21.0382469
+          ],
+          [
+            105.838063,
+            21.0382449
+          ],
+          [
+            105.8384277,
+            21.03818
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389273",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389273,
+        "osm_type": "way",
+        "osm_version": 5,
+        "osm_timestamp": "2026-12-08T11:13:03Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 141.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389277",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8386376,
+            21.0366539
+          ],
+          [
+            105.838655,
+            21.0367704
+          ],
+          [
+            105.8386779,
+            21.0369252
+          ],
+          [
+            105.8387065,
+            21.0371139
+          ],
+          [
+            105.8387103,
+            21.0371362
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389277",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389277,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 53.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389280",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8389893,
+            21.0371039
+          ],
+          [
+            105.8393327,
+            21.0370664
+          ],
+          [
+            105.8392638,
+            21.0365633
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389280",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389280,
+        "osm_type": "way",
+        "osm_version": 6,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "oneway": "yes",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 92.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389284",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8383132,
+            21.0364179
+          ],
+          [
+            105.8383616,
+            21.0366938
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389284",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389284,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 30.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389285",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8381387,
+            21.036726
+          ],
+          [
+            105.8383616,
+            21.0366938
+          ],
+          [
+            105.8386376,
+            21.0366539
+          ],
+          [
+            105.8387814,
+            21.0366327
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389285",
+        "name": null,
+        "category": "Walkways",
+        "source_id": "GEO-01",
+        "osm_id": 696389285,
+        "osm_type": "way",
+        "osm_version": 8,
+        "osm_timestamp": "2026-05-05T05:10:49Z",
+        "tags": {
+          "highway": "footway",
+          "surface": "paving_stones"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 67.6
+      }
+    }
+  ]
+}

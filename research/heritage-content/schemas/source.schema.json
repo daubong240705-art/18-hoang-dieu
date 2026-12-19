@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nguồn",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accessedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "confidence": {
+      "enum": [
+        "VERIFIED",
+        "CORROBORATED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "rights": {
+      "enum": [
+        "PERMISSION_REQUIRED",
+        "REFERENCE_ONLY",
+        "REUSABLE",
+        "UNKNOWN"
+      ]
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "local_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "aliases",
+    "title",
+    "url",
+    "publisher",
+    "kind",
+    "accessedAt",
+    "confidence",
+    "rights",
+    "license",
+    "local_path"
+  ]
+}

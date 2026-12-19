@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "AUDIT-0001",
+    "at": "2026-12-18T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0017",
+    "target_label": "Dòng sông cổ đào đầu thời Lê sơ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "ee21b6c1-163c-54a8-922c-de57c1518e96",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0002",
+    "at": "2026-12-18T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0018",
+    "target_label": "Mô hình khung nhà gỗ 13 gian thời Lý",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "38446f9a-65f6-52eb-92b7-e008dd25293d",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0003",
+    "at": "2026-12-18T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0006",
+    "target_label": "Lá đề lệch trang trí chim phượng đất nung thời Lý",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "0390347c-78c2-50de-bb1f-2d0d6d731606",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0004",
+    "at": "2026-12-17T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0008",
+    "target_label": "Dòng chữ trên viên gạch",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "c47271cc-3361-5b74-a140-125dfeb978e5",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0005",
+    "at": "2026-12-17T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MED-0001",
+    "target_label": "Bên trong mái che khu khảo cổ 18 Hoàng Diệu, 2018",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "2ee2960d-0322-52a1-9d0d-b1f4f5f8a5d8",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0006",
+    "at": "2026-12-17T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-DT-0018",
+    "target_label": "QR-DT-0018",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "80f326b2-0eec-5f8b-9d6d-e9ddfad647dc",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0007",
+    "at": "2026-12-17T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0001",
+    "target_label": "Khu khảo cổ 18 Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "6f125f8f-30dc-516b-bd17-887d006c4141",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0008",
+    "at": "2026-12-16T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-SITE-0001",
+    "target_label": "Khu di tích khảo cổ học 18 Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "82bd9f19-cecc-514a-bce1-18e9c053181f",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0009",
+    "at": "2026-12-16T17:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0011",
+    "target_label": "FDB-0011",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "359bae34-a87b-5beb-a99c-f2158bbfa2e3",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0010",
+    "at": "2026-12-16T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "2256260f-b540-5e6e-8558-8546f7467097",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0011",
+    "at": "2026-12-16T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0014",
+    "target_label": "Hố D4–D6",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "0e8a17bd-dcdf-526b-bd65-b062f89d7e33",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0012",
+    "at": "2026-12-15T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0016",
+    "target_label": "Dấu tích hồ nước thời Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "eab9cbe9-d825-50db-9368-95f497631696",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0013",
+    "at": "2026-12-15T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0028",
+    "target_label": "Gạch khắc chữ Thiết Cương ngũ ngũ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "3556d1af-ed2b-5e53-a463-d6ccda67f666",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0014",
+    "at": "2026-12-15T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0012",
+    "target_label": "Hướng dẫn đọc một hố khảo cổ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "d1a827e4-a425-51fe-8163-626ebc9caa39",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0015",
+    "at": "2026-12-15T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MED-0001",
+    "target_label": "Bên trong mái che khu khảo cổ 18 Hoàng Diệu, 2018",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "8c4a6b87-bfcd-52b3-acfe-14f9aee4b3af",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0016",
+    "at": "2026-12-14T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-HV-0003",
+    "target_label": "QR-HV-0003",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "bbc76dcf-2e90-5dff-afe2-535f3f0c8052",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0017",
+    "at": "2026-12-14T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0003",
+    "target_label": "Khu A",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "116e66e4-c73f-56c2-81c6-8042d9e682b9",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0018",
+    "at": "2026-12-14T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-DT-0007",
+    "target_label": "Dấu tích nhà bát giác",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "fffc1a79-c5e0-5066-bae4-e9fac387c197",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0019",
+    "at": "2026-12-14T05:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0017",
+    "target_label": "FDB-0017",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "3b541901-bbed-55be-baad-53e9c6e64332",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0020",
+    "at": "2026-12-13T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "1b431f7a-9119-5c0f-9593-03d963dd25ea",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0021",
+    "at": "2026-12-13T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0016",
+    "target_label": "Dấu tích hồ nước thời Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "ae89241b-1220-54ee-96f7-098b67eb84f6",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0022",
+    "at": "2026-12-13T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0004",
+    "target_label": "Khu B",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "42eb32fc-46cf-5533-8fa3-e3985ea4f78b",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0023",
+    "at": "2026-12-13T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0001",
+    "target_label": "Lá đề chim phượng Hoàng thành Thăng Long",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "9ab4f934-4211-56a2-b71e-b918add3662f",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0024",
+    "at": "2026-12-12T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0007",
+    "target_label": "Gốm sứ ngự dụng thời Lê sơ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "f4e3b517-769d-5c84-9173-99b4e2ec546d",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0025",
+    "at": "2026-12-12T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MAP-BASE-01",
+    "target_label": "Sơ đồ mặt bằng 2D OpenStreetMap",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "afb84498-981f-5321-84a2-4153fa3ae540",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0026",
+    "at": "2026-12-12T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-HV-0026",
+    "target_label": "QR-HV-0026",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "24319d18-d4c4-5d3f-8fc4-9c726dfa97d3",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0027",
+    "at": "2026-12-12T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0001",
+    "target_label": "Khu khảo cổ 18 Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "b55e7f0d-edc2-5a55-905f-aa17eab2be2a",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0028",
+    "at": "2026-12-11T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-VIS-0009",
+    "target_label": "Mức vé công bố cho toàn Hoàng thành",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "ff50a250-3172-5484-b9f9-4199b6257f53",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0029",
+    "at": "2026-12-11T17:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0011",
+    "target_label": "FDB-0011",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "a4edfbb6-a7b5-5224-b118-e981f50f9ef1",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0030",
+    "at": "2026-12-11T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "84f8031f-679d-5964-94b4-4fbb44016ad3",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0031",
+    "at": "2026-12-11T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0018",
+    "target_label": "Mô hình khung nhà gỗ 13 gian thời Lý",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "17bfba70-bbe1-5e19-8401-9ad551a1a5b2",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0032",
+    "at": "2026-12-10T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0014",
+    "target_label": "Hố D4–D6",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "a7d0f4a8-f460-598c-a27a-c3b13e204a63",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0033",
+    "at": "2026-12-10T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0002",
+    "target_label": "Bát sứ thấu quang A9-2714",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "df1d2305-47f5-5623-86db-dd571d5320a9",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0034",
+    "at": "2026-12-10T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0003",
+    "target_label": "Năm 1010 và sự tiếp nối của một kinh đô",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "c251c266-f0d1-5c77-b1d1-797846bf57b6",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0035",
+    "at": "2026-12-10T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MAP-BASE-01",
+    "target_label": "Sơ đồ mặt bằng 2D OpenStreetMap",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "d8cd6829-0174-5282-9082-70acb9eaa3da",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0036",
+    "at": "2026-12-09T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-HV-0014",
+    "target_label": "QR-HV-0014",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "5aa072cf-f972-5958-a41d-9eaa1d14536a",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0037",
+    "at": "2026-12-09T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0001",
+    "target_label": "Khu khảo cổ 18 Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "510e92f5-2689-509c-be25-1671969ee4e9",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0038",
+    "at": "2026-12-09T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-FAQ-0009",
+    "target_label": "Có phải mọi công trình thời Lý ở đây xây năm 1010?",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "cac18c3d-c7c6-504b-ba9e-d1123f49917e",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0039",
+    "at": "2026-12-09T05:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0009",
+    "target_label": "FDB-0009",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "2ca3e759-b1d8-504c-b133-92ef09ea9bcb",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0040",
+    "at": "2026-12-08T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "9b7a5b7e-9f8b-5040-9bfa-9c93d436055a",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0041",
+    "at": "2026-12-08T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0008",
+    "target_label": "Khu D",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "50a54b91-d548-5036-b69c-77df29ee9032",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0042",
+    "at": "2026-12-08T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0012",
+    "target_label": "Dấu tích thuyền gỗ cổ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "361202b4-92b9-53f7-87c3-6ac8b907dbb5",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0043",
+    "at": "2026-12-08T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0032",
+    "target_label": "Nhóm mảnh khuôn in hoa văn sóng nước",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "830b1594-3436-54bf-9f30-fa8b21e70b15",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0044",
+    "at": "2026-12-07T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0002",
+    "target_label": "Đại La trước khi có kinh đô Thăng Long",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "c1b30cbc-ae7f-5a30-8fcc-9a371e65e0b1",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0045",
+    "at": "2026-12-07T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MED-0001",
+    "target_label": "Bên trong mái che khu khảo cổ 18 Hoàng Diệu, 2018",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "74c9734a-8cc3-5669-b7d3-ece58948e3ec",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0046",
+    "at": "2026-12-07T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-DT-0001",
+    "target_label": "QR-DT-0001",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "089074d1-0cba-5d2d-a713-f4fa71305fac",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0047",
+    "at": "2026-12-07T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0007",
+    "target_label": "Dấu tích nhà bát giác",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "c0c2566d-177b-5b18-ba41-e7120150c1bd",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0048",
+    "at": "2026-12-06T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-ART-0009",
+    "target_label": "Khu A, B và các dấu tích khai quật",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "9d6f1f99-31ac-57fd-b95b-2b9873744c19",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0049",
+    "at": "2026-12-06T17:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0021",
+    "target_label": "FDB-0021",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "e80d48ad-5f07-56f2-8b89-2a495438fd9d",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0050",
+    "at": "2026-12-06T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "ad79aae6-21bb-5814-bf58-7d25627f92da",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0051",
+    "at": "2026-12-06T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0002",
+    "target_label": "Cổng số 18 đường Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "346764d5-eae8-59e7-9329-a72d09d27873",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0052",
+    "at": "2026-12-05T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0006",
+    "target_label": "Giếng nước thời Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "213f83e3-a088-5983-89d4-3c25e9b586ee",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0053",
+    "at": "2026-12-05T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0025",
+    "target_label": "Nhóm gạch lát hoa sen thời Đại La",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "ba066577-6a27-5071-bad6-b66f39112884",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0054",
+    "at": "2026-12-05T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0002",
+    "target_label": "Đại La trước khi có kinh đô Thăng Long",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "c1d86550-8609-5a0a-9e4b-c9c5895d18af",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0055",
+    "at": "2026-12-05T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MAP-BASE-01",
+    "target_label": "Sơ đồ mặt bằng 2D OpenStreetMap",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "6c656b28-1618-5f69-b431-d85f42fcca5a",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0056",
+    "at": "2026-12-04T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-DT-0018",
+    "target_label": "QR-DT-0018",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "07a627ae-906b-557e-abf9-92c5018cb7c0",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0057",
+    "at": "2026-12-04T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0004",
+    "target_label": "Khu B",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "87786c1a-f980-5457-94d4-aba7a2f24ec1",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0058",
+    "at": "2026-12-04T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-SITE-0001",
+    "target_label": "Khu di tích khảo cổ học 18 Hoàng Diệu",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "d1c174c5-22ed-56ab-8e8d-c5407382c550",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0059",
+    "at": "2026-12-04T05:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0015",
+    "target_label": "FDB-0015",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "af8ca617-b178-552f-9ddc-2603b1b4dc30",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0060",
+    "at": "2026-12-03T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "38a3124c-6981-503c-b788-57cc7c2898af",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0061",
+    "at": "2026-12-03T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0011",
+    "target_label": "Hố B16",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "e2a5a544-459a-537a-9010-c4c9ee48dbff",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0062",
+    "at": "2026-12-03T11:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0016",
+    "target_label": "Dấu tích hồ nước thời Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "05910938-3b83-5442-acba-9f32000eb311",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0063",
+    "at": "2026-12-03T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "artifact.update",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0009",
+    "target_label": "Nhóm gạch in chữ Giang Tây quân",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "9db27431-cc95-5028-8a23-83ee14ecc588",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0064",
+    "at": "2026-12-02T23:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "article.publish",
+    "target_type": "ARTICLE",
+    "target_id": "ART-0006",
+    "target_label": "Trang trí mái cung điện qua lá đề và đầu rồng",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "336a9f08-ddef-5433-a205-6664c7c9b4e5",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0065",
+    "at": "2026-12-02T17:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "media.upload",
+    "target_type": "MEDIA",
+    "target_id": "MAP-BASE-01",
+    "target_label": "Sơ đồ mặt bằng 2D OpenStreetMap",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "06ccf9b0-710f-5fa9-9225-6b773ca84581",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0066",
+    "at": "2026-12-02T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "qr.generate",
+    "target_type": "QR",
+    "target_id": "QR-DT-0003",
+    "target_label": "QR-DT-0003",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "d184d3b3-1536-56e7-8c8b-edf5eac84398",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0067",
+    "at": "2026-12-02T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "map.marker.update",
+    "target_type": "MARKER",
+    "target_id": "MK-0005",
+    "target_label": "Chân tảng bằng đá thời Lý–Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "9617c667-865e-5a08-bcea-76d551e9aada",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0068",
+    "at": "2026-12-01T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "knowledge.create",
+    "target_type": "KNOWLEDGE",
+    "target_id": "KB-VIS-0001",
+    "target_label": "Vị trí khu khảo cổ",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "0a9ef9c2-d4ca-500a-add5-89a5f74c820b",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0069",
+    "at": "2026-12-01T17:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "feedback.resolve",
+    "target_type": "FEEDBACK",
+    "target_id": "FDB-0005",
+    "target_label": "FDB-0005",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "89fd8e5b-6c58-5b34-97d5-0292db1155e0",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0070",
+    "at": "2026-12-01T11:00:00+00:00",
+    "actor_id": "USR-0001",
+    "actor_name_snapshot": "Quản trị demo",
+    "action": "settings.update",
+    "target_type": null,
+    "target_id": null,
+    "target_label": "Cài đặt demo",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "a48dd292-3679-5094-a93b-44b6dcdeb328",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0071",
+    "at": "2026-12-01T05:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.create",
+    "target_type": "RELIC",
+    "target_id": "DT-0018",
+    "target_label": "Mô hình khung nhà gỗ 13 gian thời Lý",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "544a7a26-fb12-5ce8-8309-0751c193b1a6",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "AUDIT-0072",
+    "at": "2026-11-30T23:00:00+00:00",
+    "actor_id": "USR-0002",
+    "actor_name_snapshot": "Biên tập demo A",
+    "action": "relic.update",
+    "target_type": "RELIC",
+    "target_id": "DT-0006",
+    "target_label": "Giếng nước thời Trần",
+    "changes": {
+      "summary": "Sự kiện vận hành giả lập"
+    },
+    "ip_prefix": null,
+    "request_id": "5fe4231e-bb58-528d-b312-e3216270ab3b",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  }
+]

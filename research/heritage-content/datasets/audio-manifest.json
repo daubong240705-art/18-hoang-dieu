@@ -1,0 +1,462 @@
+[
+  {
+    "id": "AUD-DT-0001",
+    "script_id": "NAR-DT-0001",
+    "target_type": "RELIC",
+    "target_id": "DT-0001",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0003",
+    "script_id": "NAR-DT-0003",
+    "target_type": "RELIC",
+    "target_id": "DT-0003",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0004",
+    "script_id": "NAR-DT-0004",
+    "target_type": "RELIC",
+    "target_id": "DT-0004",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0005",
+    "script_id": "NAR-DT-0005",
+    "target_type": "RELIC",
+    "target_id": "DT-0005",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0006",
+    "script_id": "NAR-DT-0006",
+    "target_type": "RELIC",
+    "target_id": "DT-0006",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0007",
+    "script_id": "NAR-DT-0007",
+    "target_type": "RELIC",
+    "target_id": "DT-0007",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0008",
+    "script_id": "NAR-DT-0008",
+    "target_type": "RELIC",
+    "target_id": "DT-0008",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0009",
+    "script_id": "NAR-DT-0009",
+    "target_type": "RELIC",
+    "target_id": "DT-0009",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0010",
+    "script_id": "NAR-DT-0010",
+    "target_type": "RELIC",
+    "target_id": "DT-0010",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0011",
+    "script_id": "NAR-DT-0011",
+    "target_type": "RELIC",
+    "target_id": "DT-0011",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0012",
+    "script_id": "NAR-DT-0012",
+    "target_type": "RELIC",
+    "target_id": "DT-0012",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0013",
+    "script_id": "NAR-DT-0013",
+    "target_type": "RELIC",
+    "target_id": "DT-0013",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0014",
+    "script_id": "NAR-DT-0014",
+    "target_type": "RELIC",
+    "target_id": "DT-0014",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-DT-0015",
+    "script_id": "NAR-DT-0015",
+    "target_type": "RELIC",
+    "target_id": "DT-0015",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0001",
+    "script_id": "NAR-HV-0001",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0001",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0002",
+    "script_id": "NAR-HV-0002",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0002",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0003",
+    "script_id": "NAR-HV-0003",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0003",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0004",
+    "script_id": "NAR-HV-0004",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0004",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0005",
+    "script_id": "NAR-HV-0005",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0005",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0006",
+    "script_id": "NAR-HV-0006",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0006",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0007",
+    "script_id": "NAR-HV-0007",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0007",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0008",
+    "script_id": "NAR-HV-0008",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0008",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0009",
+    "script_id": "NAR-HV-0009",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0009",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0010",
+    "script_id": "NAR-HV-0010",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0010",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0011",
+    "script_id": "NAR-HV-0011",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0011",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0012",
+    "script_id": "NAR-HV-0012",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0012",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0013",
+    "script_id": "NAR-HV-0013",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0013",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0014",
+    "script_id": "NAR-HV-0014",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0014",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0015",
+    "script_id": "NAR-HV-0015",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0015",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0016",
+    "script_id": "NAR-HV-0016",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0016",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0017",
+    "script_id": "NAR-HV-0017",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0017",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0018",
+    "script_id": "NAR-HV-0018",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0018",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0019",
+    "script_id": "NAR-HV-0019",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0019",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0020",
+    "script_id": "NAR-HV-0020",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0020",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0021",
+    "script_id": "NAR-HV-0021",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0021",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0022",
+    "script_id": "NAR-HV-0022",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0022",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0023",
+    "script_id": "NAR-HV-0023",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0023",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0024",
+    "script_id": "NAR-HV-0024",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0024",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0025",
+    "script_id": "NAR-HV-0025",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0025",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0026",
+    "script_id": "NAR-HV-0026",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0026",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0027",
+    "script_id": "NAR-HV-0027",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0027",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0028",
+    "script_id": "NAR-HV-0028",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0028",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0029",
+    "script_id": "NAR-HV-0029",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0029",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0030",
+    "script_id": "NAR-HV-0030",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0030",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0031",
+    "script_id": "NAR-HV-0031",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0031",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  },
+  {
+    "id": "AUD-HV-0032",
+    "script_id": "NAR-HV-0032",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0032",
+    "audio_path": null,
+    "status": "NOT_READY",
+    "is_tts": null,
+    "reason": "Chưa có audio chính thức được phép dùng; giọng SAPI tiếng Việt không có trên máy. Không tạo file giả."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "USR-0001",
+    "email": "admin-demo@example.invalid",
+    "fullName": "Quản trị demo",
+    "role": "ADMIN",
+    "status": "ACTIVE",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "USR-0002",
+    "email": "editor-demo@example.invalid",
+    "fullName": "Biên tập demo A",
+    "role": "EDITOR",
+    "status": "ACTIVE",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  },
+  {
+    "id": "USR-0003",
+    "email": "editor-archive@example.invalid",
+    "fullName": "Biên tập demo B",
+    "role": "EDITOR",
+    "status": "DISABLED",
+    "is_mock": true,
+    "data_type": "SYNTHETIC"
+  }
+]

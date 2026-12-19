@@ -1,0 +1,720 @@
+[
+  {
+    "id": "PER-0001",
+    "name": "Đại La",
+    "name_en": "Dai La period",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "dai-la",
+    "start_year": 601,
+    "end_year": 900,
+    "startYear": 601,
+    "endYear": 900,
+    "source_note": "Thế kỷ VII–IX theo cách phân kỳ tầng văn hóa của Trung tâm.",
+    "sourceNote": "Thế kỷ VII–IX theo cách phân kỳ tầng văn hóa của Trung tâm.",
+    "summary": "Giai đoạn trước khi Thăng Long trở thành kinh đô nhà Lý. Tầng dưới cùng ghi nhận công trình nền, cột, cống và giếng cùng nhiều di vật.",
+    "description": "Giai đoạn trước khi Thăng Long trở thành kinh đô nhà Lý. Tầng dưới cùng ghi nhận công trình nền, cột, cống và giếng cùng nhiều di vật.",
+    "historical_context": "Đại La là địa điểm có hoạt động cư trú và xây dựng từ trước khi thành lập kinh đô Thăng Long.",
+    "cultural_features": "Vật liệu gạch và ngói, cùng các đồ gốm, phản ánh hoạt động chế tác và sử dụng vật dụng trong giai đoạn này.",
+    "architectural_features": "Di tích giếng, dấu cột gỗ và công trình tiêu thoát nước được phát hiện trong tầng đất sớm.",
+    "relic_ids": [
+      "DT-0001",
+      "DT-0013"
+    ],
+    "artifact_ids": [
+      "HV-0009",
+      "HV-0021",
+      "HV-0022",
+      "HV-0023",
+      "HV-0024",
+      "HV-0025"
+    ],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#827464",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 601,
+    "source_ids": [
+      "DOC-01",
+      "DOC-16"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Tư liệu khảo cổ Đại La",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-18",
+        "note": "Vị trí giếng riêng lẻ và tình trạng trưng bày cần xác minh."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Thế kỷ VII–IX theo cách phân kỳ tầng văn hóa của Trung tâm."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0002",
+    "name": "Lý",
+    "name_en": "Ly dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "ly",
+    "start_year": 1009,
+    "end_year": 1225,
+    "startYear": 1009,
+    "endYear": 1225,
+    "source_note": "Niên đại triều đại theo DOC-01; tầng khảo cổ thường ghi thế kỷ XI–XII.",
+    "sourceNote": "Niên đại triều đại theo DOC-01; tầng khảo cổ thường ghi thế kỷ XI–XII.",
+    "summary": "Thời Lý đánh dấu việc đặt kinh đô tại Thăng Long năm 1010. Dấu tích ở 18 Hoàng Diệu phản ánh quy mô kiến trúc cung đình.",
+    "description": "Thời Lý đánh dấu việc đặt kinh đô tại Thăng Long năm 1010. Dấu tích ở 18 Hoàng Diệu phản ánh quy mô kiến trúc cung đình.",
+    "historical_context": "Nhà Lý chọn Thăng Long làm kinh đô. Khu khảo cổ cung cấp chứng cứ vật chất cho việc nghiên cứu kinh thành.",
+    "cultural_features": "Hoa văn sen, linh vật và trang trí trên ngói, cấu kiện phản ánh nghệ thuật thời kỳ này.",
+    "architectural_features": "Móng trụ sỏi, nền gạch và hệ thống thủy đạo nằm trong nhóm di tích Lý–Trần; một số nền kiến trúc được nhận diện riêng thời Lý.",
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004",
+      "DT-0005",
+      "DT-0007",
+      "DT-0008",
+      "DT-0009",
+      "DT-0010",
+      "DT-0014",
+      "DT-0015",
+      "DT-0018"
+    ],
+    "artifact_ids": [
+      "HV-0001",
+      "HV-0006",
+      "HV-0010",
+      "HV-0013",
+      "HV-0015",
+      "HV-0016",
+      "HV-0017",
+      "HV-0018",
+      "HV-0019",
+      "HV-0020"
+    ],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#A45C40",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1009,
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-22",
+      "REL-DOC-21"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Kết quả chỉ mục tìm kiếm của trang nguồn; đối chiếu bản tiếng Anh."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328/",
+        "accessedAt": "2026-12-19",
+        "note": "Hồ sơ di sản thế giới số 1328; diện tích ghi danh áp dụng toàn bộ khu trung tâm."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Niên đại triều đại theo DOC-01; tầng khảo cổ thường ghi thế kỷ XI–XII."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0003",
+    "name": "Trần",
+    "name_en": "Tran dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "tran",
+    "start_year": 1226,
+    "end_year": 1400,
+    "startYear": 1226,
+    "endYear": 1400,
+    "source_note": "Niên đại theo DOC-01; không dùng năm triều đại để gán ngày tuyệt đối cho hiện vật.",
+    "sourceNote": "Niên đại theo DOC-01; không dùng năm triều đại để gán ngày tuyệt đối cho hiện vật.",
+    "summary": "Thời Trần tiếp tục gắn với kinh đô Thăng Long. Các nền kiến trúc, giếng và chân tảng mang giá trị nghiên cứu khảo cổ.",
+    "description": "Thời Trần tiếp tục gắn với kinh đô Thăng Long. Các nền kiến trúc, giếng và chân tảng mang giá trị nghiên cứu khảo cổ.",
+    "historical_context": "Dưới triều Trần, Thăng Long tiếp tục là trung tâm chính trị quan trọng của Đại Việt.",
+    "cultural_features": "Chân tảng hoa sen và vật liệu trang trí kiến trúc trong nhóm Lý–Trần phản ánh nghề thủ công và thẩm mỹ cung đình.",
+    "architectural_features": "Hố B16 và giếng có niên đại Trần là những điểm nghiên cứu riêng có chứng cứ từ nguồn giới thiệu.",
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004",
+      "DT-0005",
+      "DT-0006",
+      "DT-0008",
+      "DT-0010",
+      "DT-0011",
+      "DT-0014",
+      "DT-0016"
+    ],
+    "artifact_ids": [
+      "HV-0004",
+      "HV-0005",
+      "HV-0011",
+      "HV-0015",
+      "HV-0016",
+      "HV-0017",
+      "HV-0018",
+      "HV-0019"
+    ],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#56665B",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1226,
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-25",
+      "DOC-04"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Ly Tran Cultural Layer in 18 Hoang Dieu archaeological area",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/en/ly-tran-cultural-layer-in-18-hoang-dieu-archaeological-area/",
+        "accessedAt": "2026-12-19",
+        "note": "Bản tiếng Anh cùng tổ chức với REL-DOC-22, không tính là nguồn độc lập."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO/ICOMOS",
+        "title": "Joint UNESCO/ICOMOS Advisory Mission July 2023, pp. 26–29",
+        "publisher": "UNESCO/ICOMOS",
+        "year": "2023",
+        "pages": "26–29",
+        "url": "https://whc.unesco.org/document/206229#page=26",
+        "accessedAt": "2026-12-18",
+        "note": "Quan sát ngắn ban đêm; xem trang PDF 26–29, hình giếng trang 27; Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Niên đại theo DOC-01; không dùng năm triều đại để gán ngày tuyệt đối cho hiện vật."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0004",
+    "name": "Lê sơ",
+    "name_en": "Early Le dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "le-so",
+    "start_year": 1428,
+    "end_year": 1527,
+    "startYear": 1428,
+    "endYear": 1527,
+    "source_note": "Niên đại theo DOC-01; nhiều di vật tầng Lê chỉ xác định thế kỷ XV–XVIII.",
+    "sourceNote": "Niên đại theo DOC-01; nhiều di vật tầng Lê chỉ xác định thế kỷ XV–XVIII.",
+    "summary": "Giai đoạn Lê sơ thuộc phần lịch sử được ghi nhận trong các lớp khảo cổ trên tầng Lý–Trần tại 18 Hoàng Diệu.",
+    "description": "Giai đoạn Lê sơ thuộc phần lịch sử được ghi nhận trong các lớp khảo cổ trên tầng Lý–Trần tại 18 Hoàng Diệu.",
+    "historical_context": "Sau khi thành lập nhà Lê, Thăng Long tiếp tục giữ vai trò trung tâm quyền lực.",
+    "cultural_features": "Tư liệu tầng văn hóa Lê ghi nhận gốm sứ ngự dụng và đồ trang trí mang biểu tượng rồng, phượng.",
+    "architectural_features": "Tầng Lê chứa dấu móng, giếng và vật liệu gạch; cần niên đại riêng trước khi gán một cấu kiện cho Lê sơ.",
+    "relic_ids": [
+      "DT-0001",
+      "DT-0017"
+    ],
+    "artifact_ids": [
+      "HV-0002",
+      "HV-0003",
+      "HV-0007",
+      "HV-0008",
+      "HV-0014",
+      "HV-0026",
+      "HV-0027",
+      "HV-0028",
+      "HV-0029",
+      "HV-0030",
+      "HV-0031",
+      "HV-0032"
+    ],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#BD924E",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1428,
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-23"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Mô tả tầng văn hóa thế kỷ XV–XVIII; không gán mỗi đồ vật cho một triều đại nếu niên đại chưa tách."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Niên đại theo DOC-01; nhiều di vật tầng Lê chỉ xác định thế kỷ XV–XVIII."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0005",
+    "name": "Mạc",
+    "name_en": "Mac dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "mac",
+    "start_year": 1527,
+    "end_year": 1592,
+    "startYear": 1527,
+    "endYear": 1592,
+    "source_note": "Niên đại theo DOC-01; nguồn khảo cổ thường gộp Lê sơ–Mạc–Lê Trung hưng.",
+    "sourceNote": "Niên đại theo DOC-01; nguồn khảo cổ thường gộp Lê sơ–Mạc–Lê Trung hưng.",
+    "summary": "Thời Mạc nằm trong chuỗi giai đoạn thế kỷ XV–XVIII có dấu vết tại khu khảo cổ; phân loại riêng cần tài liệu cụ thể.",
+    "description": "Thời Mạc nằm trong chuỗi giai đoạn thế kỷ XV–XVIII có dấu vết tại khu khảo cổ; phân loại riêng cần tài liệu cụ thể.",
+    "historical_context": "Giai đoạn Mạc nối tiếp thời Lê sơ trong lịch sử kinh đô.",
+    "cultural_features": "Tài liệu tổng hợp xếp thời Mạc vào chuỗi văn hóa nhiều triều đại; không suy ra riêng hoa văn hay chất liệu cho hiện vật chưa định niên đại.",
+    "architectural_features": "Chưa có tài liệu chi tiết để tách mặt bằng kiến trúc cụ thể thời Mạc trong bộ dữ liệu này.",
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#8D7352",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1527,
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-24"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Nghiên cứu giá trị di sản Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/nghien-cuu-gia-tri-di-san-hoang-thanh-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Công bố các lớp văn hóa và lưu ý mức độ chắc chắn với lớp Đinh–Tiền Lê."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Niên đại theo DOC-01; nguồn khảo cổ thường gộp Lê sơ–Mạc–Lê Trung hưng."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0006",
+    "name": "Lê Trung hưng",
+    "name_en": "Restored Le dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "le-trung-hung",
+    "start_year": 1592,
+    "end_year": 1789,
+    "startYear": 1592,
+    "endYear": 1789,
+    "source_note": "Khoảng năm theo DOC-01 xét lịch sử Thăng Long; không áp dụng chung mọi vùng.",
+    "sourceNote": "Khoảng năm theo DOC-01 xét lịch sử Thăng Long; không áp dụng chung mọi vùng.",
+    "summary": "Giai đoạn Lê Trung hưng thuộc chuỗi tầng văn hóa muộn hơn của khu khảo cổ. Nhiều dấu vết được công bố theo nhóm thời Lê.",
+    "description": "Giai đoạn Lê Trung hưng thuộc chuỗi tầng văn hóa muộn hơn của khu khảo cổ. Nhiều dấu vết được công bố theo nhóm thời Lê.",
+    "historical_context": "Giai đoạn Lê Trung hưng gắn với những thay đổi của chính quyền và không gian kinh thành.",
+    "cultural_features": "Tầng văn hóa Lê có đồ gốm, vật liệu kiến trúc và đồ kim loại thuộc các giai đoạn khác nhau; chưa tách niên đại từng món trong mô tả tổng quát.",
+    "architectural_features": "Các chân tảng và móng tầng Lê có thể nằm cao hơn tầng Lý–Trần. Việc liên kết riêng với giai đoạn Lê Trung hưng cần hồ sơ chi tiết.",
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#686E7F",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1592,
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-23",
+      "REL-DOC-24"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Mô tả tầng văn hóa thế kỷ XV–XVIII; không gán mỗi đồ vật cho một triều đại nếu niên đại chưa tách."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Nghiên cứu giá trị di sản Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/nghien-cuu-gia-tri-di-san-hoang-thanh-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Công bố các lớp văn hóa và lưu ý mức độ chắc chắn với lớp Đinh–Tiền Lê."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Khoảng năm theo DOC-01 xét lịch sử Thăng Long; không áp dụng chung mọi vùng."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0007",
+    "name": "Nguyễn",
+    "name_en": "Nguyen dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "nguyen",
+    "start_year": 1802,
+    "end_year": 1945,
+    "startYear": 1802,
+    "endYear": 1945,
+    "source_note": "Mốc triều Nguyễn theo DOC-01; dấu vết khảo cổ ở một số vị trí có niên đại muộn.",
+    "sourceNote": "Mốc triều Nguyễn theo DOC-01; dấu vết khảo cổ ở một số vị trí có niên đại muộn.",
+    "summary": "Thời Nguyễn được ghi nhận trong hồ sơ khảo cổ ở một số vị trí, phản ánh những biến đổi của thành Hà Nội.",
+    "description": "Thời Nguyễn được ghi nhận trong hồ sơ khảo cổ ở một số vị trí, phản ánh những biến đổi của thành Hà Nội.",
+    "historical_context": "Kinh đô triều Nguyễn đặt tại Huế; khu Thăng Long chuyển đổi vai trò trong lịch sử Hà Nội.",
+    "cultural_features": "Bộ dữ liệu này chưa có hiện vật được định danh và định niên đại riêng thời Nguyễn từ 18 Hoàng Diệu.",
+    "architectural_features": "Nguồn của Trung tâm cho biết một số vết tích muộn còn chưa rõ. Chưa có mặt bằng riêng thời Nguyễn trong các POI hiện tại.",
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#787E78",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1802,
+    "source_ids": [
+      "DOC-01",
+      "DOC-02"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Thang Long – Hanoi Heritage Conservation Centre",
+        "title": "18 Hoang Dieu archaeological monuments",
+        "publisher": "Thang Long – Hanoi Heritage Conservation Centre",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/en/18-hoang-dieu-archaeological-monuments/",
+        "accessedAt": "2026-12-18",
+        "note": "Bản tiếng Anh cùng tổ chức, không độc lập; Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Mốc triều Nguyễn theo DOC-01; dấu vết khảo cổ ở một số vị trí có niên đại muộn."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0008",
+    "name": "Hồ",
+    "name_en": "Ho dynasty",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "ho",
+    "start_year": 1400,
+    "end_year": 1407,
+    "startYear": 1400,
+    "endYear": 1407,
+    "source_note": "Niên đại triều đại theo DOC-01; chưa gán di vật/kiến trúc riêng ở 18 Hoàng Diệu.",
+    "sourceNote": "Niên đại triều đại theo DOC-01; chưa gán di vật/kiến trúc riêng ở 18 Hoàng Diệu.",
+    "summary": "Nhà Hồ thuộc chuỗi giai đoạn lịch sử được Trung tâm liệt kê trong kết quả khai quật 18 Hoàng Diệu.",
+    "description": "Nhà Hồ thuộc chuỗi giai đoạn lịch sử được Trung tâm liệt kê trong kết quả khai quật 18 Hoàng Diệu.",
+    "historical_context": "Nhà Hồ tồn tại ở đầu thế kỷ XV, giữa các thời Trần và Lê trong niên biểu dự án.",
+    "cultural_features": "Cần bổ sung tư liệu chuyên biệt để nhận diện các đặc điểm hiện vật thuộc thời Hồ tại địa điểm.",
+    "architectural_features": "Chưa có dấu tích kiến trúc cụ thể thời Hồ được định danh trong bộ POI hiện tại.",
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#81785F",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 1400,
+    "source_ids": [
+      "DOC-01"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      }
+    ],
+    "confidence": "CORROBORATED",
+    "data_type": "DERIVED",
+    "publication_eligible": true,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Niên đại triều đại theo DOC-01; chưa gán di vật/kiến trúc riêng ở 18 Hoàng Diệu."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  },
+  {
+    "id": "PER-0009",
+    "name": "Đinh–Tiền Lê",
+    "name_en": "Dinh and Early Le dynasties",
+    "type": "HISTORICAL_PERIOD",
+    "slug": "dinh-tien-le",
+    "start_year": 901,
+    "end_year": 1000,
+    "startYear": 901,
+    "endYear": 1000,
+    "source_note": "Mốc 901–1000 biểu diễn thế kỷ X trong phân kỳ khảo cổ, không phải năm trị vì chính xác của hai triều.",
+    "sourceNote": "Mốc 901–1000 biểu diễn thế kỷ X trong phân kỳ khảo cổ, không phải năm trị vì chính xác của hai triều.",
+    "summary": "Một số vị trí được nguồn giới thiệu liên hệ với dấu tích thời Đinh–Tiền Lê; phân kỳ tại địa điểm vẫn cần nghiên cứu thêm.",
+    "description": "Một số vị trí được nguồn giới thiệu liên hệ với dấu tích thời Đinh–Tiền Lê; phân kỳ tại địa điểm vẫn cần nghiên cứu thêm.",
+    "historical_context": "Thời Đinh và Tiền Lê thuộc thế kỷ X, trước khi nhà Lý dời đô đến Thăng Long.",
+    "cultural_features": "Tư liệu tổng quan chỉ nêu sự có mặt của dấu vết ở một số vị trí; chưa xác định hiện vật đơn lẻ trong nhóm này.",
+    "architectural_features": "Chưa tách được mặt bằng kiến trúc riêng thời Đinh–Tiền Lê trong bộ di tích hiện có.",
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "cover": null,
+    "coverMediaId": null,
+    "media_ids": [],
+    "color": "#8F8067",
+    "language": "vi",
+    "status": "DRAFT",
+    "active": true,
+    "sortOrder": 901,
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "REL-DOC-24"
+    ],
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-18",
+        "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Thang Long – Hanoi Heritage Conservation Centre",
+        "title": "18 Hoang Dieu archaeological monuments",
+        "publisher": "Thang Long – Hanoi Heritage Conservation Centre",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/en/18-hoang-dieu-archaeological-monuments/",
+        "accessedAt": "2026-12-18",
+        "note": "Bản tiếng Anh cùng tổ chức, không độc lập; Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Nghiên cứu giá trị di sản Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/nghien-cuu-gia-tri-di-san-hoang-thanh-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Công bố các lớp văn hóa và lưu ý mức độ chắc chắn với lớp Đinh–Tiền Lê."
+      }
+    ],
+    "confidence": "ESTIMATED",
+    "data_type": "DERIVED",
+    "publication_eligible": false,
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "rights": "REUSABLE",
+      "dating_basis": "Mốc 901–1000 biểu diễn thế kỷ X trong phân kỳ khảo cổ, không phải năm trị vì chính xác của hai triều."
+    },
+    "rights": "REUSABLE",
+    "gallery": []
+  }
+]

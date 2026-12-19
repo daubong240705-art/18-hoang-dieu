@@ -1,0 +1,46 @@
+{
+  "articles": {
+    "target": 12,
+    "discovered": 12,
+    "collected": 12,
+    "verified": 12,
+    "publishable": 12,
+    "missing_image": 12,
+    "missing_source": 0,
+    "status": "COMPLETE",
+    "next_steps": "Chờ gắn ảnh có quyền tái sử dụng. Bài viết biên soạn mới, không sao chép nguồn."
+  },
+  "timeline_events": {
+    "target": 15,
+    "discovered": 20,
+    "collected": 20,
+    "verified": 20,
+    "publishable": 20,
+    "missing_image": 20,
+    "missing_source": 0,
+    "status": "COMPLETE",
+    "next_steps": "Mốc khoảng thời gian giữ nguyên khoảng; thiếu ảnh được cấp phép."
+  },
+  "visitor_information": {
+    "target": 14,
+    "discovered": 20,
+    "collected": 20,
+    "verified": 9,
+    "publishable": 9,
+    "missing_image": 0,
+    "missing_source": 0,
+    "status": "PARTIAL",
+    "next_steps": "Thiếu xác nhận trực tiếp về cổng, tuyến, giờ, vé và điều kiện tiếp cận riêng khu khảo cổ; giữ value null."
+  },
+  "faqs": {
+    "target": 40,
+    "discovered": 47,
+    "collected": 47,
+    "verified": 40,
+    "publishable": 31,
+    "missing_image": 0,
+    "missing_source": 0,
+    "status": "COMPLETE",
+    "next_steps": "FAQ giới hạn dữ liệu và hướng dẫn thiết kế giữ riêng, không dùng như câu trả lời lịch sử chính thức."
+  }
+}

@@ -1,0 +1,994 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-way-1162175499",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.837142,
+              21.038134
+            ],
+            [
+              105.8374721,
+              21.0380784
+            ],
+            [
+              105.8376865,
+              21.0380422
+            ],
+            [
+              105.8376151,
+              21.0376914
+            ],
+            [
+              105.8376062,
+              21.0376488
+            ],
+            [
+              105.8370619,
+              21.0377506
+            ],
+            [
+              105.837142,
+              21.038134
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1162175499",
+        "name": "Khu D",
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1162175499,
+        "osm_type": "way",
+        "osm_version": 5,
+        "osm_timestamp": "2026-05-05T04:30:18Z",
+        "tags": {
+          "building": "yes",
+          "name": "Khu D"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2521.8,
+        "perimeter_m": 202.7,
+        "axes_bbox_m": [
+          64.7,
+          53.4
+        ],
+        "oriented_bbox_m": [
+          57.7,
+          44.3
+        ],
+        "long_axis_bearing_grid_deg": 100.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134044",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.83904,
+              21.038034
+            ],
+            [
+              105.8390379,
+              21.0380205
+            ],
+            [
+              105.8390526,
+              21.0380184
+            ],
+            [
+              105.8390548,
+              21.0380319
+            ],
+            [
+              105.83904,
+              21.038034
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134044",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1498134044,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2.3,
+        "perimeter_m": 6.1,
+        "axes_bbox_m": [
+          1.7,
+          1.7
+        ],
+        "oriented_bbox_m": [
+          1.6,
+          1.5
+        ],
+        "long_axis_bearing_grid_deg": 98.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134045",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8390128,
+              21.0378577
+            ],
+            [
+              105.8390107,
+              21.0378442
+            ],
+            [
+              105.8390254,
+              21.0378422
+            ],
+            [
+              105.8390276,
+              21.0378556
+            ],
+            [
+              105.8390128,
+              21.0378577
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134045",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1498134045,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2.3,
+        "perimeter_m": 6.1,
+        "axes_bbox_m": [
+          1.7,
+          1.7
+        ],
+        "oriented_bbox_m": [
+          1.6,
+          1.5
+        ],
+        "long_axis_bearing_grid_deg": 98.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1498134046",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8389824,
+              21.0376682
+            ],
+            [
+              105.8389803,
+              21.0376547
+            ],
+            [
+              105.838995,
+              21.0376526
+            ],
+            [
+              105.8389972,
+              21.0376661
+            ],
+            [
+              105.8389824,
+              21.0376682
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1498134046",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1498134046,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 2.3,
+        "perimeter_m": 6.1,
+        "axes_bbox_m": [
+          1.7,
+          1.7
+        ],
+        "oriented_bbox_m": [
+          1.6,
+          1.5
+        ],
+        "long_axis_bearing_grid_deg": 98.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395628",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8388037,
+              21.0369298
+            ],
+            [
+              105.8387961,
+              21.0368765
+            ],
+            [
+              105.8386982,
+              21.0368885
+            ],
+            [
+              105.8387056,
+              21.0369417
+            ],
+            [
+              105.8388037,
+              21.0369298
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395628",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1509395628,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:50:17Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 61.1,
+        "perimeter_m": 32.4,
+        "axes_bbox_m": [
+          10.9,
+          7.2
+        ],
+        "oriented_bbox_m": [
+          10.3,
+          6.0
+        ],
+        "long_axis_bearing_grid_deg": 97.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509395629",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8387961,
+              21.0368765
+            ],
+            [
+              105.8387885,
+              21.0368219
+            ],
+            [
+              105.8386906,
+              21.0368338
+            ],
+            [
+              105.8386982,
+              21.0368885
+            ],
+            [
+              105.8387961,
+              21.0368765
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509395629",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1509395629,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:50:17Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 62.6,
+        "perimeter_m": 32.7,
+        "axes_bbox_m": [
+          10.9,
+          7.3
+        ],
+        "oriented_bbox_m": [
+          10.3,
+          6.1
+        ],
+        "long_axis_bearing_grid_deg": 97.1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1509396296",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8391549,
+              21.0368318
+            ],
+            [
+              105.8392831,
+              21.0368168
+            ],
+            [
+              105.8392588,
+              21.0366367
+            ],
+            [
+              105.8391307,
+              21.0366518
+            ],
+            [
+              105.8391549,
+              21.0368318
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1509396296",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 1509396296,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-05-05T04:58:42Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 269.6,
+        "perimeter_m": 67.0,
+        "axes_bbox_m": [
+          15.7,
+          21.5
+        ],
+        "oriented_bbox_m": [
+          20.1,
+          13.4
+        ],
+        "long_axis_bearing_grid_deg": 6.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-185541702",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8389529,
+              21.0370308
+            ],
+            [
+              105.8389814,
+              21.0370277
+            ],
+            [
+              105.8391003,
+              21.0370145
+            ],
+            [
+              105.8390779,
+              21.0368392
+            ],
+            [
+              105.8388996,
+              21.036859
+            ],
+            [
+              105.8389095,
+              21.0369365
+            ],
+            [
+              105.8389218,
+              21.0369352
+            ],
+            [
+              105.8389405,
+              21.0369331
+            ],
+            [
+              105.8389529,
+              21.0370308
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-185541702",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 185541702,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-05-05T04:58:42Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 329.3,
+        "perimeter_m": 76.4,
+        "axes_bbox_m": [
+          20.8,
+          21.1
+        ],
+        "oriented_bbox_m": [
+          19.6,
+          18.7
+        ],
+        "long_axis_bearing_grid_deg": 6.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389291",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8386906,
+              21.0368338
+            ],
+            [
+              105.8386753,
+              21.036724
+            ],
+            [
+              105.8387731,
+              21.0367121
+            ],
+            [
+              105.8387885,
+              21.0368219
+            ],
+            [
+              105.8386906,
+              21.0368338
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389291",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 696389291,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2019-06-11T13:28:55Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 125.7,
+        "perimeter_m": 45.0,
+        "axes_bbox_m": [
+          11.7,
+          13.4
+        ],
+        "oriented_bbox_m": [
+          12.3,
+          10.3
+        ],
+        "long_axis_bearing_grid_deg": 7.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389292",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8387237,
+              21.0370708
+            ],
+            [
+              105.8387056,
+              21.0369417
+            ],
+            [
+              105.8388037,
+              21.0369298
+            ],
+            [
+              105.8388218,
+              21.0370588
+            ],
+            [
+              105.8387237,
+              21.0370708
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389292",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 696389292,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2019-06-11T13:28:55Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 148.1,
+        "perimeter_m": 49.4,
+        "axes_bbox_m": [
+          12.0,
+          15.6
+        ],
+        "oriented_bbox_m": [
+          14.4,
+          10.3
+        ],
+        "long_axis_bearing_grid_deg": 7.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-696389293",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8387337,
+              21.0366053
+            ],
+            [
+              105.8387116,
+              21.0364885
+            ],
+            [
+              105.8387597,
+              21.0364806
+            ],
+            [
+              105.8387566,
+              21.036464
+            ],
+            [
+              105.8391126,
+              21.0364053
+            ],
+            [
+              105.8391233,
+              21.0364617
+            ],
+            [
+              105.8391379,
+              21.0365387
+            ],
+            [
+              105.8391109,
+              21.0365431
+            ],
+            [
+              105.8387902,
+              21.036596
+            ],
+            [
+              105.8387337,
+              21.0366053
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389293",
+        "name": null,
+        "category": "Architecture",
+        "source_id": "GEO-01",
+        "osm_id": 696389293,
+        "osm_type": "way",
+        "osm_version": 3,
+        "osm_timestamp": "2026-05-05T05:01:25Z",
+        "tags": {
+          "building": "yes"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 629.9,
+        "perimeter_m": 115.3,
+        "axes_bbox_m": [
+          44.3,
+          21.9
+        ],
+        "oriented_bbox_m": [
+          42.7,
+          15.0
+        ],
+        "long_axis_bearing_grid_deg": 99.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-185531402",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.839188,
+              21.0383938
+            ],
+            [
+              105.8395089,
+              21.0383566
+            ],
+            [
+              105.8393412,
+              21.0370879
+            ],
+            [
+              105.8389744,
+              21.0371305
+            ],
+            [
+              105.8389791,
+              21.0371675
+            ],
+            [
+              105.8389944,
+              21.0372919
+            ],
+            [
+              105.8390406,
+              21.0372866
+            ],
+            [
+              105.8390583,
+              21.0374176
+            ],
+            [
+              105.8391807,
+              21.0383391
+            ],
+            [
+              105.8391821,
+              21.0383494
+            ],
+            [
+              105.839188,
+              21.0383938
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-185531402",
+        "name": "Khu A",
+        "category": "Roof Structures",
+        "source_id": "GEO-01",
+        "osm_id": 185531402,
+        "osm_type": "way",
+        "osm_version": 11,
+        "osm_timestamp": "2026-04-10T07:41:04Z",
+        "tags": {
+          "building": "roof",
+          "layer": "2",
+          "name": "Khu A"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 4846.9,
+        "perimeter_m": 359.8,
+        "axes_bbox_m": [
+          54.8,
+          144.5
+        ],
+        "oriented_bbox_m": [
+          141.5,
+          38.5
+        ],
+        "long_axis_bearing_grid_deg": 6.8
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-185531403",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8384415,
+              21.0375415
+            ],
+            [
+              105.8384182,
+              21.0375459
+            ],
+            [
+              105.838437,
+              21.0376684
+            ],
+            [
+              105.8384249,
+              21.0376703
+            ],
+            [
+              105.8384309,
+              21.0377156
+            ],
+            [
+              105.8384417,
+              21.0377128
+            ],
+            [
+              105.8384614,
+              21.0378735
+            ],
+            [
+              105.8384775,
+              21.0378745
+            ],
+            [
+              105.838484,
+              21.0379196
+            ],
+            [
+              105.838518,
+              21.0379229
+            ],
+            [
+              105.8385419,
+              21.0380429
+            ],
+            [
+              105.8385596,
+              21.0380409
+            ],
+            [
+              105.8385679,
+              21.0381012
+            ],
+            [
+              105.8387146,
+              21.0380837
+            ],
+            [
+              105.8387675,
+              21.0384706
+            ],
+            [
+              105.8390081,
+              21.0384419
+            ],
+            [
+              105.838999,
+              21.0383757
+            ],
+            [
+              105.8389969,
+              21.03836
+            ],
+            [
+              105.8388777,
+              21.0374905
+            ],
+            [
+              105.8388998,
+              21.0374878
+            ],
+            [
+              105.8388923,
+              21.0374283
+            ],
+            [
+              105.8388781,
+              21.0373164
+            ],
+            [
+              105.8388704,
+              21.0372554
+            ],
+            [
+              105.8387929,
+              21.037264
+            ],
+            [
+              105.838788,
+              21.037225
+            ],
+            [
+              105.8386693,
+              21.0372381
+            ],
+            [
+              105.8386598,
+              21.0371631
+            ],
+            [
+              105.8386493,
+              21.0371642
+            ],
+            [
+              105.838647,
+              21.0371463
+            ],
+            [
+              105.8383946,
+              21.0371744
+            ],
+            [
+              105.8383981,
+              21.0372015
+            ],
+            [
+              105.8384415,
+              21.0375415
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-185531403",
+        "name": "Khu B",
+        "category": "Roof Structures",
+        "source_id": "GEO-01",
+        "osm_id": 185531403,
+        "osm_type": "way",
+        "osm_version": 10,
+        "osm_timestamp": "2026-05-05T04:50:17Z",
+        "tags": {
+          "building": "roof",
+          "layer": "2",
+          "name": "Khu B"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 5702.5,
+        "perimeter_m": 395.7,
+        "axes_bbox_m": [
+          63.0,
+          146.6
+        ],
+        "oriented_bbox_m": [
+          147.1,
+          51.2
+        ],
+        "long_axis_bearing_grid_deg": 5.8
+      }
+    }
+  ]
+}

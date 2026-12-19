@@ -1,0 +1,838 @@
+[
+  {
+    "id": "NAR-DT-0001",
+    "target_type": "RELIC",
+    "target_id": "DT-0001",
+    "title": "Thuyết minh – Khu khảo cổ 18 Hoàng Diệu",
+    "language": "vi",
+    "text": "Hãy bắt đầu bằng việc quan sát các lớp đất và những đường nét còn lại của kiến trúc. Từng viên gạch và nền móng là manh mối của đời sống kinh đô nhiều thế kỷ. Tại khu khảo cổ này, các dấu vết của những thời kỳ khác nhau có thể nằm ngay trên nhau. Sự nối tiếp ấy là điều khiến địa điểm trở nên đặc biệt. Hãy dành thời gian đọc bảng giới thiệu ở những điểm được phép tham quan để hiểu câu chuyện sau các hiện vật. Cuộc khảo cổ quy mô lớn cuối năm 2002 đã đưa ra ánh sáng cả một hệ thống di tích nằm dưới lòng đất. Các nhà nghiên cứu gọi bốn khu khai quật là A, B, C và D. Các dấu vết kiến trúc, công trình thủy và di vật thuộc nhiều thời kỳ giúp tìm hiểu quá trình hình thành, sử dụng và biến đổi không gian kinh đô. Khu khảo cổ là thành phần của di sản thế giới Khu trung tâm Hoàng thành Thăng Long, được UNESCO ghi danh năm 2010.",
+    "estimated_duration_seconds": 91,
+    "local_path": "processed/audio/scripts/DT-0001.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-03",
+      "DOC-07",
+      "GEO-01",
+      "REL-DOC-21",
+      "DOC-17"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0003",
+    "target_type": "RELIC",
+    "target_id": "DT-0003",
+    "title": "Thuyết minh – Khu A",
+    "language": "vi",
+    "text": "Nhìn xuống nền khảo cổ Khu A, bạn có thể tập trung vào những hàng móng từng nâng đỡ cột của công trình. Việc nhận ra các hàng lặp lại giúp người xem hiểu vì sao các nhà nghiên cứu có thể đọc được hình dạng một kiến trúc đã mất. Hãy chú ý sự khác biệt giữa chân tảng còn lộ và những vị trí chỉ được xác định nhờ dấu vết dưới đất. Từ đó, hình dung quy mô của các công trình gỗ trong kinh đô xưa. Các nhà khảo cổ xác định ở phía bắc Khu A một hệ thống móng cột của kiến trúc nhiều gian. Phần phía nam ghi nhận những đơn nguyên có nền, chân tảng và sân gạch. Cách bố trí móng cho phép hình dung chiều hướng cùng nhịp điệu của công trình cổ. Khu A là một địa điểm quan trọng trong việc nghiên cứu kết cấu cung điện qua các thời kỳ.",
+    "estimated_duration_seconds": 80,
+    "local_path": "processed/audio/scripts/DT-0003.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-04",
+      "GEO-01",
+      "REL-DOC-22"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0004",
+    "target_type": "RELIC",
+    "target_id": "DT-0004",
+    "title": "Thuyết minh – Khu B",
+    "language": "vi",
+    "text": "Ở Khu B, hãy tìm các dấu tích liên quan đến việc đặt cột. Dù phần thân nhà bằng gỗ đã không còn, những khối đá và nền đầm vẫn giúp ta hiểu cách người xưa xây dựng. Các nhà khảo cổ còn nghiên cứu mối quan hệ giữa những mặt bằng chồng xếp để phân biệt từng giai đoạn. Khu B là một dịp để quan sát kiến trúc bằng chứng cứ dưới đất, thay vì chỉ nhìn một công trình hoàn chỉnh trên mặt đất. Hố B16 thuộc Khu B chứa bằng chứng về một công trình thời Trần, với các chân tảng đá chạm hoa sen. UNESCO/ICOMOS ghi nhận hệ thống mái che và lối quan sát trên cao trong chuyến khảo sát năm 2023. Các cấu kiện chịu lực và lớp nền chồng lên nhau giúp nghiên cứu nghệ thuật kiến trúc, đồng thời cho biết cách không gian hoàng cung biến đổi qua thời gian.",
+    "estimated_duration_seconds": 78,
+    "local_path": "processed/audio/scripts/DT-0004.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-04",
+      "GEO-01",
+      "REL-DOC-22"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0005",
+    "target_type": "RELIC",
+    "target_id": "DT-0005",
+    "title": "Thuyết minh – Chân tảng bằng đá thời Lý–Trần",
+    "language": "vi",
+    "text": "Khi nhìn những chân tảng đá, hãy tưởng tượng một cột gỗ được đặt lên mặt trên của khối đá. Bộ phận nhỏ này giữ một vai trò quan trọng đối với cả ngôi nhà. Hình dáng, cách chạm trang trí và sự phân bố của các chân tảng giúp nghiên cứu kiến trúc cổ. Mỗi viên đá còn có một câu chuyện riêng về vị trí tìm thấy và cấu kiện từng gắn với nó. Đó là lý do hồ sơ xuất xứ khảo cổ rất quan trọng. Báo cáo của đoàn chuyên gia UNESCO/ICOMOS năm 2023 ghi nhận khu trưng bày chân tảng từ khai quật. Điểm tên tương ứng trong OSM nằm trên đường vào không gian khai quật. Đá kê cột là một phần cấu trúc quan trọng để truyền lực của cột xuống nền. Cần hồ sơ khai quật mới có thể khẳng định chân tảng cụ thể thuộc công trình nào.",
+    "estimated_duration_seconds": 77,
+    "local_path": "processed/audio/scripts/DT-0005.txt",
+    "source_ids": [
+      "GEO-01",
+      "DOC-04",
+      "REL-DOC-25"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0006",
+    "target_type": "RELIC",
+    "target_id": "DT-0006",
+    "title": "Thuyết minh – Giếng nước thời Trần",
+    "language": "vi",
+    "text": "Nước là điều kiện thiết yếu cho cuộc sống. Một chiếc giếng cổ còn lại dưới nền đất cho thấy người xưa đã tổ chức việc lấy nước ra sao. Hãy quan sát hình dạng vòng giếng và các hàng gạch nếu điểm này đang mở cho khách. Cách những viên gạch được đặt để tạo thành một vòng tròn là dấu vết của kỹ thuật xây dựng. Giếng cũng giúp ta nhận ra hoàng cung từng có cả những hạ tầng phục vụ sinh hoạt hàng ngày. Ảnh trong báo cáo UNESCO/ICOMOS năm 2023 cho thấy một giếng và biển giới thiệu ở khu khảo cổ. Các chùm ảnh tư liệu cùng năm mô tả giếng Trần sâu khoảng 2,4 m, với kết cấu xếp gạch. Giếng cho thấy tri thức chọn vị trí và sử dụng vật liệu xây dựng để phục vụ đời sống. Những thông số từ tư liệu cần được kiểm tra lại bằng hồ sơ đo đạc trước khi dựng không gian số chi tiết.",
+    "estimated_duration_seconds": 83,
+    "local_path": "processed/audio/scripts/DT-0006.txt",
+    "source_ids": [
+      "DOC-04",
+      "DOC-15",
+      "DOC-19",
+      "DOC-20",
+      "REL-DOC-22"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0007",
+    "target_type": "RELIC",
+    "target_id": "DT-0007",
+    "title": "Thuyết minh – Dấu tích nhà bát giác",
+    "language": "vi",
+    "text": "Nhà bát giác có tên gọi gợi nhớ một hình có tám cạnh. Tại khu khảo cổ, dấu tích dưới nền đất giúp các nhà nghiên cứu nhận biết hình dạng của mặt bằng. Kiểu bố trí này là một chủ đề thú vị khi so sánh với các kiến trúc nhiều gian. Nếu hiện trường đang được bảo vệ và chưa mở cho khách, bạn vẫn có thể tìm hiểu câu chuyện thông qua tư liệu khảo cổ và phần giới thiệu số. Bài ảnh tháng 5/2023 mô tả dấu tích nhà bát giác thời Lý tại Khu C, khi điểm này được che bảo vệ. Bản đồ OSM ghi một đối tượng tên nhà bát giác tương ứng. Hình học của nền kiến trúc gợi mở nghiên cứu các dạng mặt bằng khác nhau thời Lý. Cần bản vẽ khai quật chi tiết để xác định bố cục và chức năng nguyên gốc.",
+    "estimated_duration_seconds": 76,
+    "local_path": "processed/audio/scripts/DT-0007.txt",
+    "source_ids": [
+      "GEO-01",
+      "PLAN-03",
+      "DOC-20"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0008",
+    "target_type": "RELIC",
+    "target_id": "DT-0008",
+    "title": "Thuyết minh – Khu D",
+    "language": "vi",
+    "text": "Khu D nằm về phía tây của địa điểm khảo cổ. Qua những hố khai quật, các nhà nghiên cứu nhận thấy nhiều kiến trúc đã từng xuất hiện và thay đổi tại đây. Một số dấu vết thuộc thời Lý và thời Trần được nhận diện rõ. Những đồ vật tìm thấy trong lớp đất giúp bổ sung manh mối về các công trình. Khi tham quan trên bản đồ số, hãy đọc thông tin với lưu ý rằng khu vực nghiên cứu và khu vực mở cửa thực tế có thể khác nhau. Đợt khai quật Khu D cho thấy nhiều nền kiến trúc ở các lớp khác nhau. Tư liệu bàn giao năm 2014 ghi nhận khu vực này, cũng như việc xử lý hiện vật sau khai quật. Khu D mở rộng hiểu biết về không gian cung đình về phía tây. Địa điểm phát hiện và địa điểm lưu giữ hiện vật hiện nay cần được ghi riêng trong hồ sơ.",
+    "estimated_duration_seconds": 81,
+    "local_path": "processed/audio/scripts/DT-0008.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-10",
+      "GEO-01",
+      "PLAN-02"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0009",
+    "target_type": "RELIC",
+    "target_id": "DT-0009",
+    "title": "Thuyết minh – Khu C",
+    "language": "vi",
+    "text": "Một kiến trúc chắc chắn cần nền móng phù hợp với điều kiện đất. Khu C cho thấy những dấu vết có thể giúp hiểu cách người xưa chuẩn bị nền cho công trình. Hố C3 cung cấp thông tin về móng và các cọc gỗ liên quan. Dù chỉ còn các phần bên dưới, những chi tiết ấy là cơ sở để nghiên cứu cách xây dựng của những người thợ thời Lý. Khu C thuộc bốn phân khu do Viện Khảo cổ học đặt tên. Tư liệu khu C ghi nhận kết cấu nền và cọc ở hố C3. Một số dấu tích tại khu này đã từng được che bảo vệ. Bằng chứng nền móng và cọc giúp tìm hiểu kỹ thuật xử lý nền đất của kiến trúc cổ. Chưa có tọa độ chính xác cho ranh giới phân khu C trong sơ đồ sử dụng hiện tại.",
+    "estimated_duration_seconds": 74,
+    "local_path": "processed/audio/scripts/DT-0009.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-10",
+      "PLAN-02",
+      "DOC-20"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0010",
+    "target_type": "RELIC",
+    "target_id": "DT-0010",
+    "title": "Thuyết minh – Dấu tích kiến trúc nhiều gian Khu A",
+    "language": "vi",
+    "text": "Hãy thử đếm các hàng dấu móng khi đọc sơ đồ khai quật của Khu A. Mỗi hàng là một gợi ý về nhịp của công trình gỗ. Việc xác lập vị trí tương đối của những điểm ấy giúp các nhà khảo cổ suy đoán mặt bằng kiến trúc. Dù không thể nhìn thấy mái và thân nhà như thời xưa, các dấu vết dưới nền vẫn tiết lộ quy mô của cả công trình. Mỗi kết quả phục dựng cần dựa trên các bằng chứng này và những tư liệu bổ sung. Hồ sơ khảo cổ của Trung tâm nêu 40 móng cột, bố trí thành 10 hàng với bốn trụ mỗi hàng, tạo mặt bằng chín gian. Phạm vi phát lộ đạt hơn 70 m chiều dài và 18 m chiều rộng. Sự đều đặn của hàng móng là bằng chứng về tổ chức mặt bằng, đồng thời phản ánh quy mô đáng kể của kiến trúc trong khu vực cung đình.",
+    "estimated_duration_seconds": 80,
+    "local_path": "processed/audio/scripts/DT-0010.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "REL-DOC-25"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0011",
+    "target_type": "RELIC",
+    "target_id": "DT-0011",
+    "title": "Thuyết minh – Hố B16",
+    "language": "vi",
+    "text": "Hố B16 giúp chúng ta tìm hiểu cách các cấu kiện gỗ được nâng đỡ trên một mặt nền. Hãy chú ý chân tảng trang trí và cách chúng liên hệ với nhau. Hình hoa sen làm cho một bộ phận kỹ thuật của kiến trúc trở thành chi tiết nghệ thuật. Các dấu vết cho phép nghiên cứu quy mô cột và bố trí nền. Việc phục dựng toàn bộ công trình cần có thêm dữ liệu và được các nhà chuyên môn thẩm định. Chân tảng gắn với hệ cột của công trình lớn. Tư liệu mô tả đường kính cột vào khoảng 52 cm, một thông số về cấu kiện được suy ra từ bằng chứng khảo cổ. Kỹ thuật đỡ cột kết hợp với trang trí hoa sen cung cấp dữ liệu về cấu trúc và thẩm mỹ kiến trúc. Việc xác định hình dáng phần trên của công trình vẫn phụ thuộc nghiên cứu chuyên môn.",
+    "estimated_duration_seconds": 79,
+    "local_path": "processed/audio/scripts/DT-0011.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "PLAN-02",
+      "REL-DOC-22",
+      "REL-DOC-25"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0012",
+    "target_type": "RELIC",
+    "target_id": "DT-0012",
+    "title": "Thuyết minh – Dấu tích thuyền gỗ cổ",
+    "language": "vi",
+    "text": "Đất không chỉ giữ lại gạch và đá. Một số điều kiện trong môi trường khảo cổ có thể bảo lưu cả gỗ. Thuyền gỗ được ghi nhận tại địa điểm này là một ví dụ. Báo cáo bảo tồn năm 2023 cho biết hiện vật được che phủ tại chỗ để tránh tổn hại. Vì vậy, khi tìm hiểu câu chuyện thuyền cổ, hãy lưu ý rằng việc trưng bày còn phụ thuộc công tác bảo quản lâu dài. Báo chí năm 2006 đưa tin phát hiện thuyền trong khu vực. Đoàn UNESCO/ICOMOS năm 2023 xác nhận thuyền đang được lưu giữ tại chỗ bằng cách phủ bảo vệ. Thuyền là một bằng chứng về sự hiện diện của đồ vật gỗ ở môi trường khảo cổ và đặt ra vấn đề bảo tồn vật liệu hữu cơ. Niên đại chính xác và tình trạng trưng bày hiện hành cần hồ sơ chuyên ngành.",
+    "estimated_duration_seconds": 76,
+    "local_path": "processed/audio/scripts/DT-0012.txt",
+    "source_ids": [
+      "DOC-04",
+      "DOC-13"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0013",
+    "target_type": "RELIC",
+    "target_id": "DT-0013",
+    "title": "Thuyết minh – Giếng nước thời Đại La",
+    "language": "vi",
+    "text": "Trước thời nhà Lý, vùng đất này đã có các công trình phục vụ sinh hoạt. Giếng Đại La là một dấu vết quan trọng. Hãy hình dung những hàng gạch được xếp rất sát để tạo thành thành giếng sâu dưới lòng đất. Việc phát hiện những giếng có niên đại khác nhau cũng nhắc ta rằng nhiều thế hệ cư dân đã cùng sử dụng và biến đổi không gian nơi đây. Trung tâm Bảo tồn giới thiệu một giếng Đại La ở 18 Hoàng Diệu có độ sâu 5,9 m. Thành giếng sử dụng gạch xám xếp khít theo các lớp. Tư liệu còn đề cập việc tiếp tục sử dụng các giếng cũ trong thời Lý. Giếng là bằng chứng về hạ tầng của khu cư trú trước thời Thăng Long. Kỹ thuật xây và việc kế thừa công trình qua thời gian giúp hiểu sự liên tục của địa điểm.",
+    "estimated_duration_seconds": 76,
+    "local_path": "processed/audio/scripts/DT-0013.txt",
+    "source_ids": [
+      "DOC-16",
+      "DOC-01"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0014",
+    "target_type": "RELIC",
+    "target_id": "DT-0014",
+    "title": "Thuyết minh – Hố D4–D6",
+    "language": "vi",
+    "text": "Hãy tìm hiểu cách những dấu tích ở hố D4 đến D6 hỗ trợ nhau. Trước hết là dấu móng dưới đất, cho biết mặt bằng công trình. Sau đó là những vật liệu và đồ trang trí tìm thấy trong quá trình khai quật, cung cấp thêm thông tin về niên đại và đời sống hoàng cung. Sự kết hợp giữa hai loại tư liệu giúp các nhà khảo cổ giải thích lịch sử của một khu vực qua nhiều giai đoạn. Các hàng trụ sỏi tại hố D4–D6 là căn cứ nhận diện mặt bằng kiến trúc Lý–Trần. Tư liệu còn ghi nhận mảnh trang trí bằng vàng thời Lý và mảnh ngói có chữ thuộc các giai đoạn Trần, Lê. Những vật liệu kiến trúc và chữ khắc kết hợp với dấu vết nền móng giúp nghiên cứu không gian cung điện. Không thể suy ra chính xác một hiện vật đang trưng bày ngay tại hố từ nơi phát hiện của nó.",
+    "estimated_duration_seconds": 81,
+    "local_path": "processed/audio/scripts/DT-0014.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "DOC-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-DT-0015",
+    "target_type": "RELIC",
+    "target_id": "DT-0015",
+    "title": "Thuyết minh – Đường cống nước thời Lý",
+    "language": "vi",
+    "text": "Nhìn một đường cống cổ, ta có thể đặt câu hỏi về cách nước mưa được đưa ra khỏi các công trình lớn. Nền và sân gạch sẽ cần hạ tầng thoát nước để phục vụ sinh hoạt. Những đoạn cống được khai quật giúp các nhà khảo cổ tìm hiểu cách người xưa xử lý vấn đề ấy. Hãy ngắm bố cục và vật liệu còn lại nếu có cơ hội quan sát dấu tích này tại khu tham quan. Các nguồn khảo cổ mô tả hệ thống thoát nước tại địa điểm. Tư liệu ảnh năm 2023 có giới thiệu đường cống thời Lý. Từng đoạn cống cần được lập hồ sơ vị trí trước khi đánh dấu trên bản đồ. Công trình thoát nước cho thấy người xây dựng đã quan tâm điều kiện nền đất và môi trường. Đây là một phần của kỹ thuật kiến trúc mà dấu vết dưới lòng đất còn lưu lại.",
+    "estimated_duration_seconds": 78,
+    "local_path": "processed/audio/scripts/DT-0015.txt",
+    "source_ids": [
+      "DOC-01",
+      "DOC-19",
+      "REL-DOC-25"
+    ],
+    "confidence": "CORROBORATED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0001",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0001",
+    "title": "Thuyết minh – Lá đề chim phượng Hoàng thành Thăng Long",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu lá đề chim phượng hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XI. Thân hiện vật dạng lá đề, có hoa văn đôi phượng ở hai mặt. Phần dưới uốn cong để ghép với ngói ở đỉnh mái; một số mảnh bệ bị khuyết và đã được phục nguyên. Hiện vật xuất lộ trong địa tầng có những dấu tích kiến trúc thời Lý – Trần. Sự kết hợp của lá bồ đề và hình phượng cho thấy ảnh hưởng của tư tưởng Phật giáo trong trang trí kiến trúc cung đình. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 65,
+    "local_path": "processed/audio/scripts/HV-0001.txt",
+    "source_ids": [
+      "SRC-HV-01",
+      "SRC-HV-16",
+      "SRC-HV-17",
+      "SRC-HV-18"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0002",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0002",
+    "title": "Thuyết minh – Bát sứ thấu quang A9-2714",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu bát sứ thấu quang a9-2714. Tư liệu ghi niên đại: Thế kỷ XV–XVI (Lê sơ; công nhận bảo vật ghi thế kỷ XV). Hai rồng năm móng uốn quanh thành trong, chữ Quan đặt ở trung tâm. Các họa tiết được tạo bằng khuôn trước khi phủ men. Kỹ thuật chế tác đòi hỏi kiểm soát tốt nguyên liệu và quá trình nung. Minh văn và hình rồng là căn cứ nhận diện sản phẩm gắn với triều đình Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 59,
+    "local_path": "processed/audio/scripts/HV-0002.txt",
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0003",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0003",
+    "title": "Thuyết minh – Bát sứ thấu quang A22-3071",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu bát sứ thấu quang a22-3071. Tư liệu ghi niên đại: Thế kỷ XV (Lê sơ). Bát có đường kính miệng 12,5 cm, cao 6,5 cm; thành sứ nhẹ, mỏng và xuyên sáng. Hoa văn được in trong cốt trước khi tráng men. Nó là chiếc thứ hai trong cặp bảo vật được công nhận năm 2021. Tiêu bản cho thấy tay nghề của thợ gốm cung đình trong việc duy trì tỷ lệ cân đối và hoa văn sắc nét trên chất sứ mỏng. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 60,
+    "local_path": "processed/audio/scripts/HV-0003.txt",
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0004",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0004",
+    "title": "Thuyết minh – Đầu rồng thời Trần C7-5201",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu đầu rồng thời trần c7-5201. Tư liệu ghi niên đại: Thời Trần. Đầu rồng được tạc dạng khối ba chiều với má lớn, miệng mở và mào uốn lượn. Vị trí phát lộ thuộc lớp cải tạo sân cạnh kiến trúc bát giác. Địa tầng và đặc điểm tạo hình góp phần nghiên cứu việc tu bổ kiến trúc qua thời Lý và Trần. Hiện vật là tư liệu về bộ mái có quy mô lớn. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 56,
+    "local_path": "processed/audio/scripts/HV-0004.txt",
+    "source_ids": [
+      "SRC-HV-03",
+      "SRC-HV-13",
+      "SRC-HV-14"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0005",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0005",
+    "title": "Thuyết minh – Đao cẩn tam khí Hoàng thành Thăng Long",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu đao cẩn tam khí hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XIV. Đây là một hiện vật đơn chiếc với hình thức và kết cấu được ghi nhận có sự khác biệt so với các vũ khí từng được khảo sát trong không gian Hoàng thành. Hoa văn cẩn tạo nên giá trị thủ công độc đáo. Theo hồ sơ của Cục Di sản văn hóa, mức độ cầu kỳ của thanh đao gợi khả năng người sở hữu từng có địa vị cao. Chưa có chứng cứ về danh tính người sở hữu. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 67,
+    "local_path": "processed/audio/scripts/HV-0005.txt",
+    "source_ids": [
+      "SRC-HV-04"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0006",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0006",
+    "title": "Thuyết minh – Lá đề lệch trang trí chim phượng đất nung thời Lý",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu lá đề lệch trang trí chim phượng đất nung thời lý. Tư liệu ghi niên đại: Nửa đầu thế kỷ XI. Hiện vật được tạo thủ công, những chi tiết hình chim phượng được thể hiện bằng đường nét khắc chìm. Nó xuất lộ trong một lớp đất phủ lên dấu tích kiến trúc thời Lý. Đây là một trong những mẫu lá đề lệch có niên đại sớm, góp phần nhận diện trang trí kiến trúc và sự hòa quyện biểu tượng Phật giáo với biểu tượng hoàng gia. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 63,
+    "local_path": "processed/audio/scripts/HV-0006.txt",
+    "source_ids": [
+      "SRC-HV-05"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0007",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0007",
+    "title": "Thuyết minh – Sưu tập bát đĩa hoa lam ngự dụng thời Lê sơ",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu sưu tập bát đĩa hoa lam ngự dụng thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV–XVI. Các đồ đựng có hình rồng năm móng vẽ bằng màu lam. Những hình khắc họa chuyển động của rồng được bố trí trên bề mặt gốm theo quy luật trang trí riêng của đồ ngự dụng. Bộ hiện vật cung cấp dữ liệu về thẩm mỹ của triều đình thời Lê sơ và kỹ thuật sản xuất đồ men lam cao cấp. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 59,
+    "local_path": "processed/audio/scripts/HV-0007.txt",
+    "source_ids": [
+      "SRC-HV-06"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0008",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0008",
+    "title": "Thuyết minh – Bình ngự dụng thời Lê sơ",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu bình ngự dụng thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV. Phần vòi và quai gợi hình một con rồng, các bộ phận được chế tác rồi ghép kết. Chiếc bình từng vỡ thành nhiều mảnh; hiện vật đã được phục hồi để nhận diện cấu trúc và hoa văn. Tiêu bản cho thấy sự phong phú về hình dáng đồ gốm dùng trong hoàng cung thời Lê sơ. Công dụng đựng rượu trong yến tiệc là cách diễn giải được công bố trong nghiên cứu. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 62,
+    "local_path": "processed/audio/scripts/HV-0008.txt",
+    "source_ids": [
+      "SRC-HV-07",
+      "SRC-HV-12"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0009",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0009",
+    "title": "Thuyết minh – Nhóm gạch in chữ Giang Tây quân",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm gạch in chữ giang tây quân. Tư liệu ghi niên đại: Thời Đại La, thế kỷ VII–IX. Minh văn in nổi đặt trong một khung chữ nhật. Nhóm gạch thuộc hệ vật liệu có thể được sử dụng trong các công trình xây dựng trước khi kinh đô Thăng Long hình thành. Minh văn là tư liệu quan trọng để nghiên cứu lực lượng tham gia xây dựng thành lũy và quan hệ với thời thuộc Đường. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 57,
+    "local_path": "processed/audio/scripts/HV-0009.txt",
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0010",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0010",
+    "title": "Thuyết minh – Mảnh lá vàng trang trí rồng thời Lý",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mảnh lá vàng trang trí rồng thời lý. Tư liệu ghi niên đại: Thời Lý. Nguồn giới thiệu chính thức ghi nhận mảnh lá vàng có đề tài hình rồng trong khu kiến trúc nhiều gian phát lộ ở khu D. Thông tin số đo và hình dáng đầy đủ chưa được công bố trong nguồn này. Việc phát hiện tại một mặt bằng kiến trúc cung cấp căn cứ nghiên cứu vật liệu và nghệ thuật trang trí cao cấp thời Lý. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 60,
+    "local_path": "processed/audio/scripts/HV-0010.txt",
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0011",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0011",
+    "title": "Thuyết minh – Mảnh ngói in chữ Hoàng Môn thự dận giám tạo",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mảnh ngói in chữ hoàng môn thự dận giám tạo. Tư liệu ghi niên đại: Thời Trần. Dòng chữ trên ngói được ghi nhận tại vị trí nền móng kiến trúc thời Lý – Trần. Đây là dữ liệu văn tự gắn với địa tầng khảo cổ; hiện chưa có số hiệu hay số lượng mảnh được cung cấp trong trang giới thiệu. Minh văn hỗ trợ nghiên cứu tên gọi và hoạt động sản xuất, xây dựng các công trình trong khu vực hoàng cung thời Trần. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 62,
+    "local_path": "processed/audio/scripts/HV-0011.txt",
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0012",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0012",
+    "title": "Thuyết minh – Mảnh ngói in chữ Kim Quang điện",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mảnh ngói in chữ kim quang điện. Tư liệu ghi niên đại: Thời Lê (nguồn không chỉ rõ Lê sơ hay Lê Trung hưng). Nhiều thời kỳ kiến trúc chồng lên nhau tại khu D. Các mảnh ngói có minh văn Kim Quang điện là một trong những di vật giúp nghiên cứu chức năng không gian của kiến trúc xưa. Tên gọi được lưu lại trong chính vật liệu khảo cổ giúp kết nối nghiên cứu kiến trúc với những ghi chép lịch sử. Chưa có cơ sở xác nhận mặt bằng hoàn chỉnh của cung điện. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 67,
+    "local_path": "processed/audio/scripts/HV-0012.txt",
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0013",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0013",
+    "title": "Thuyết minh – Sưu tập đầu phượng thời Lý Hoàng thành Thăng Long",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu sưu tập đầu phượng thời lý hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XI–XII. Các tượng tạo khối đầu chim phượng với mỏ dài, mắt nổi và những dải bờm mềm mại. Nhiều kích thước khác nhau cho thấy sự đa dạng của bộ phận trang trí kiến trúc. Đây là bằng chứng về trình độ tạo hình và mỹ thuật kiến trúc thời Lý, đồng thời giúp hình dung đề tài trang trí của bộ mái cổ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 59,
+    "local_path": "processed/audio/scripts/HV-0013.txt",
+    "source_ids": [
+      "SRC-HV-12"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0014",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0014",
+    "title": "Thuyết minh – Sưu tập gốm Trường Lạc thời Lê sơ",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu sưu tập gốm trường lạc thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV–XVI. Các đồ dùng thuộc loại chén, bát và đĩa. Chữ được viết ở các vị trí khác nhau, một số dưới men trước khi nung, số khác được thêm sau khi nung. Bộ sưu tập được công nhận là Bảo vật quốc gia đợt 13. Các chữ ghi trên đồ gốm cho phép khảo sát việc quản lý và sử dụng đồ dùng trong không gian cung đình thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 61,
+    "local_path": "processed/audio/scripts/HV-0014.txt",
+    "source_ids": [
+      "SRC-HV-12"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0015",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0015",
+    "title": "Thuyết minh – Viên gạch khắc chữ Chăm",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu viên gạch khắc chữ chăm. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Theo bài nghiên cứu tại Bảo tàng Lịch sử quốc gia, chữ được tạo khi viên gạch còn chưa khô, trước khi nung. Vì vậy dấu vết văn tự có liên quan trực tiếp với khâu sản xuất vật liệu. Hiện vật là một tư liệu quan trọng để khảo sát khả năng đóng góp của thợ Chăm vào hoạt động xây dựng và mỹ thuật tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 62,
+    "local_path": "processed/audio/scripts/HV-0015.txt",
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0016",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0016",
+    "title": "Thuyết minh – Mô hình tháp gốm men trắng có hình vũ nữ",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mô hình tháp gốm men trắng có hình vũ nữ. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Hình vũ nữ được thể hiện trên mô hình kiến trúc bằng gốm men trắng. Bài nghiên cứu dùng hình tượng này khi đặt nghệ thuật Thăng Long trong đối sánh với nghệ thuật Chăm. Hiện vật góp phần tìm hiểu sự giao lưu trong tạo hình và trang trí. Các nhận định về nguồn ảnh hưởng cụ thể cần được kiểm chứng thêm từ tư liệu chuyên ngành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 65,
+    "local_path": "processed/audio/scripts/HV-0016.txt",
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0017",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0017",
+    "title": "Thuyết minh – Cấu kiện đá trang trí hoa dây",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu cấu kiện đá trang trí hoa dây. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Chi tiết chạm khắc thực vật trên bề mặt đá là tư liệu nghiên cứu trang trí kiến trúc. Nguồn đối chiếu hình ảnh với hoa dây trên kiến trúc Chăm, nhưng không cung cấp số hiệu tiêu bản. So sánh các đề tài hoa văn cho phép tìm hiểu giao lưu thẩm mỹ và kỹ thuật điêu khắc trong không gian kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 61,
+    "local_path": "processed/audio/scripts/HV-0017.txt",
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0018",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0018",
+    "title": "Thuyết minh – Lá đề lệch trang trí rồng",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu lá đề lệch trang trí rồng. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Hoa văn rồng nằm trong hình dáng lá đề lệch. Bài nghiên cứu xem đây là một kiểu trang trí có thể đặt trong đối sánh nghệ thuật khu vực. Hiện vật góp phần phân biệt các dạng trang trí mái và tìm hiểu cách thể hiện hình rồng trong nghệ thuật Đại Việt. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 56,
+    "local_path": "processed/audio/scripts/HV-0018.txt",
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0019",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0019",
+    "title": "Thuyết minh – Mặt hổ phù đất nung",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mặt hổ phù đất nung. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Khuôn mặt được cách điệu thành hoa văn kiến trúc. Bài nghiên cứu dùng hình hiện vật để đối chiếu với biểu tượng Kala trong nghệ thuật Chămpa. Sự hiện diện của kiểu tạo hình linh thú cung cấp thêm căn cứ khảo sát mỹ thuật cung đình và sự giao lưu văn hóa. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 55,
+    "local_path": "processed/audio/scripts/HV-0019.txt",
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0020",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0020",
+    "title": "Thuyết minh – Mảnh đầu rồng thời Lý tại hố A11",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu mảnh đầu rồng thời lý tại hố a11. Tư liệu ghi niên đại: Thời Lý. Tiêu bản là tư liệu về kiểu đầu rồng kiến trúc có quy mô lớn. Phần còn lại hiện biết là mào, do đó chiều cao được công bố thuộc hình thể phục nguyên. Đối chiếu tiêu bản này với các đầu rồng thời Trần hỗ trợ nghiên cứu sự tiếp nối của truyền thống trang trí mái. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 55,
+    "local_path": "processed/audio/scripts/HV-0020.txt",
+    "source_ids": [
+      "SRC-HV-14"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0021",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0021",
+    "title": "Thuyết minh – Nhóm đầu ngói ống hình mặt linh thú thời Đại La",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống hình mặt linh thú thời đại la. Tư liệu ghi niên đại: Thế kỷ VII–IX. Trang trí nằm trên mặt đầu ngói, tạo điểm nhấn cho bề ngoài công trình lợp ngói. Loại hình này được ghi nhận trong nghiên cứu chuyên ngành về vật liệu kiến trúc tiền Thăng Long. Sự xuất hiện của loại vật liệu chuyên biệt cho thấy trong giai đoạn trước thế kỷ XI đã có kỹ thuật xây dựng và trang trí mái đáng chú ý. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 61,
+    "local_path": "processed/audio/scripts/HV-0021.txt",
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0022",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0022",
+    "title": "Thuyết minh – Nhóm đầu ngói ống trang trí mặt hề thời Đại La",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống trang trí mặt hề thời đại la. Tư liệu ghi niên đại: Thế kỷ VII–IX. Bộ phận đầu ngói mang đồ án gương mặt cách điệu. Hiện chưa có số hiệu riêng hoặc hồ sơ đo vẽ của từng tiêu bản từ nguồn truy cập. Đồ án cho thấy tính đa dạng trong nghệ thuật trang trí mái trước khi hình thành kinh đô Thăng Long. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 53,
+    "local_path": "processed/audio/scripts/HV-0022.txt",
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0023",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0023",
+    "title": "Thuyết minh – Nhóm đầu ngói ống hoa sen thời Đại La",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống hoa sen thời đại la. Tư liệu ghi niên đại: Thời Đại La. Cùng với các loại hình mặt linh thú và vật liệu xây dựng khác, nó góp phần nhận diện kiến trúc đã từng tồn tại ở khu di tích. Sự hiện diện của hoa sen trong vật liệu xây dựng là căn cứ khảo sát thẩm mỹ tiền Thăng Long và sự tiếp nối ở các giai đoạn sau. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 56,
+    "local_path": "processed/audio/scripts/HV-0023.txt",
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0024",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0024",
+    "title": "Thuyết minh – Nhóm gạch lát hình cá sấu trong sóng nước thời Đại La",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm gạch lát hình cá sấu trong sóng nước thời đại la. Tư liệu ghi niên đại: Thời Đại La. Phần trang trí diễn tả cá sấu đang bơi, nổi lên giữa những lớp sóng. Hoa văn nằm trên một mặt viên gạch vuông. Loại gạch này là tư liệu nghiên cứu nghệ thuật trang trí bề mặt các công trình kiến trúc trước thời Lý và ảnh hưởng văn hóa khu vực. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 55,
+    "local_path": "processed/audio/scripts/HV-0024.txt",
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0025",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0025",
+    "title": "Thuyết minh – Nhóm gạch lát hoa sen thời Đại La",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm gạch lát hoa sen thời đại la. Tư liệu ghi niên đại: Thời Đại La. Bông sen được tạo nổi với cánh dày, kết hợp các đường viền hình học. Đây là một dạng hoa văn trên gạch lát nền tại lớp khảo cổ tiền Thăng Long. Hiện vật phản ánh sự chú trọng mỹ thuật trên vật liệu dùng ở kiến trúc và bổ sung dữ liệu so sánh với các thời kỳ về sau. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 57,
+    "local_path": "processed/audio/scripts/HV-0025.txt",
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0026",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0026",
+    "title": "Thuyết minh – Gạch in chữ Tráng phong quân",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu gạch in chữ tráng phong quân. Tư liệu ghi niên đại: Thời Lê sơ. Hình 3 của bài chuyên ngành cho biết rõ địa điểm phát hiện của tiêu bản. Tên đơn vị quân đội lưu lại trên vật liệu là nguồn tư liệu khảo cổ về cách tổ chức nhân lực xây dựng thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 47,
+    "local_path": "processed/audio/scripts/HV-0026.txt",
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0027",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0027",
+    "title": "Thuyết minh – Gạch in chữ Dương Vũ quân",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu gạch in chữ dương vũ quân. Tư liệu ghi niên đại: Thời Lê sơ. Minh văn trên gạch gắn với phiên hiệu quân đội thuộc vệ Bình Sơn. Tư liệu khảo cứu phân loại gạch này cùng nhóm gạch quân đội ngoại đạo. Hiện vật có giá trị khi nghiên cứu sự tham gia của các đơn vị quân đội và nguồn cung ứng vật liệu phục vụ xây dựng. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 53,
+    "local_path": "processed/audio/scripts/HV-0027.txt",
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0028",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0028",
+    "title": "Thuyết minh – Gạch khắc chữ Thiết Cương ngũ ngũ",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu gạch khắc chữ thiết cương ngũ ngũ. Tư liệu ghi niên đại: Thời Lê sơ. Chữ được khắc trực tiếp bằng tay trên gạch. Theo nghiên cứu chuyên ngành, minh văn thể hiện một cấp biên chế nhỏ trong quân đội. Dấu tích văn tự bổ sung thông tin cụ thể về cách tổ chức và huy động nhân lực trong xã hội thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 51,
+    "local_path": "processed/audio/scripts/HV-0028.txt",
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0029",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0029",
+    "title": "Thuyết minh – Nhóm gạch in chữ Sùng Uy quân",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm gạch in chữ sùng uy quân. Tư liệu ghi niên đại: Thời Lê sơ. Tên ghi trên gạch được bài chuyên ngành giải thích liên quan tới đơn vị thuộc vệ Lưu Thủ, đô ty Thanh Hóa. Số hiệu tiêu bản và kích cỡ cụ thể chưa được công bố ở đoạn mô tả. Minh văn góp phần phục dựng các mối liên hệ giữa lực lượng xây dựng tại kinh thành và đơn vị quân sự địa phương. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 58,
+    "local_path": "processed/audio/scripts/HV-0029.txt",
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0030",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0030",
+    "title": "Thuyết minh – Nhóm gạch in chữ Hùng Tiệp",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm gạch in chữ hùng tiệp. Tư liệu ghi niên đại: Thời Lê sơ. Theo bài nghiên cứu, minh văn có liên quan đơn vị thuộc vệ Tĩnh Tây tại đô ty Tuyên Quang. Nguồn chưa xác định số hiệu kiểm kê của viên gạch cụ thể. Thông tin này bổ sung dữ liệu về tổ chức quân đội và sự cung ứng vật liệu kiến trúc trong giai đoạn Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 54,
+    "local_path": "processed/audio/scripts/HV-0030.txt",
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0031",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0031",
+    "title": "Thuyết minh – Nhóm mảnh khuôn in hoa văn gốm hình rồng",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm mảnh khuôn in hoa văn gốm hình rồng. Tư liệu ghi niên đại: Thời Lê sơ theo đối chiếu dòng gốm văn in. Các mảnh khuôn mang họa tiết rồng xuất hiện cùng nhóm đồ gốm men trắng văn in. Đây là loại vật liệu khảo cổ liên quan trực tiếp đến công đoạn tạo hoa văn. Nhóm mảnh khuôn giúp tìm hiểu quá trình chế tác đồ gốm cung đình, đồng thời là bằng chứng về hoạt động sản xuất tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 60,
+    "local_path": "processed/audio/scripts/HV-0031.txt",
+    "source_ids": [
+      "SRC-HV-15"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  },
+  {
+    "id": "NAR-HV-0032",
+    "target_type": "ARTIFACT",
+    "target_id": "HV-0032",
+    "title": "Thuyết minh – Nhóm mảnh khuôn in hoa văn sóng nước",
+    "language": "vi",
+    "text": "Mời bạn cùng tìm hiểu nhóm mảnh khuôn in hoa văn sóng nước. Tư liệu ghi niên đại: Thời Lê sơ theo đối chiếu dòng gốm văn in. Khuôn là dụng cụ để tạo các họa tiết trên cốt gốm trước công đoạn tráng men. Nguồn chuyên ngành nhận diện hình sóng nước bên cạnh các mảnh khuôn hình rồng. Dấu vết dụng cụ sản xuất giúp nghiên cứu kỹ thuật tạo hoa văn và sự tổ chức nghề thủ công tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "estimated_duration_seconds": 58,
+    "local_path": "processed/audio/scripts/HV-0032.txt",
+    "source_ids": [
+      "SRC-HV-15"
+    ],
+    "confidence": "VERIFIED",
+    "rights": "REUSABLE",
+    "status": "SCRIPT_READY",
+    "audio_path": null
+  }
+]

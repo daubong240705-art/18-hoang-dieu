@@ -1,0 +1,254 @@
+[
+  {
+    "file": "cards-portrait/01-lotus-relief.png",
+    "width": 369,
+    "height": 519,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/02-citadel-gate.png",
+    "width": 356,
+    "height": 519,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/03-wave-title-plaque.png",
+    "width": 371,
+    "height": 518,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/04-burgundy-floral-frame.png",
+    "width": 367,
+    "height": 518,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/05-ceramic-blueprint.png",
+    "width": 369,
+    "height": 525,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/06-cloud-arch-frame.png",
+    "width": 357,
+    "height": 525,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/07-artifact-display-pedestal.png",
+    "width": 370,
+    "height": 525,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-portrait/08-parchment-corner-frame.png",
+    "width": 368,
+    "height": 525,
+    "source_sheet": "01_card_templates_diverse.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/01-lotus-corner.png",
+    "width": 474,
+    "height": 419,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/02-lotus-wave-crest.png",
+    "width": 470,
+    "height": 418,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/03-heritage-gate.png",
+    "width": 484,
+    "height": 410,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/04-archaeological-cloud-map.png",
+    "width": 476,
+    "height": 405,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/05-wave-pill.png",
+    "width": 484,
+    "height": 194,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "cards-landscape/06-premium-floral-relief.png",
+    "width": 491,
+    "height": 406,
+    "source_sheet": "02_ui_card_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/01-hero-lotus-waves.png",
+    "width": 491,
+    "height": 355,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/02-footer-imperial-roof.png",
+    "width": 486,
+    "height": 354,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/03-sepia-gateway.png",
+    "width": 487,
+    "height": 357,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/04-archaeological-site-plan.png",
+    "width": 494,
+    "height": 399,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/05-burgundy-cloud-divider.png",
+    "width": 488,
+    "height": 111,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "section-backgrounds/06-ceramic-lotus-corner.png",
+    "width": 492,
+    "height": 395,
+    "source_sheet": "03_section_backgrounds_and_dividers.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/01-cloud-cluster.png",
+    "width": 304,
+    "height": 252,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/02-ornate-corner-bracket.png",
+    "width": 286,
+    "height": 274,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/03-lotus-medallion.png",
+    "width": 304,
+    "height": 301,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/04-rolling-wave-strip.png",
+    "width": 298,
+    "height": 128,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/05-imperial-roof-divider.png",
+    "width": 306,
+    "height": 144,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/06-burgundy-tree.png",
+    "width": 313,
+    "height": 328,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/07-heritage-gate.png",
+    "width": 298,
+    "height": 315,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/08-archaeological-plan-icon.png",
+    "width": 299,
+    "height": 321,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/09-lotus-pavilion-landscape.png",
+    "width": 314,
+    "height": 350,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "decorative-elements/10-stone-ruins-fragments.png",
+    "width": 301,
+    "height": 292,
+    "source_sheet": "04_ornament_collection.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/01-citadel-wall.png",
+    "width": 491,
+    "height": 458,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/02-historic-building-tree.png",
+    "width": 496,
+    "height": 480,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/03-lotus-ceramic-relief.png",
+    "width": 507,
+    "height": 471,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/04-generic-ancient-ruins.png",
+    "width": 491,
+    "height": 425,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/05-cloud-wave-panorama.png",
+    "width": 496,
+    "height": 482,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  },
+  {
+    "file": "watercolor-backgrounds/06-misty-roof-foliage.png",
+    "width": 509,
+    "height": 482,
+    "source_sheet": "05_watercolor_background_vignettes.png",
+    "transparent": true
+  }
+]

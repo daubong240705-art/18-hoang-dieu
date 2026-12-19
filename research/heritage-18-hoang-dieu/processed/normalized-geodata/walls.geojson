@@ -1,0 +1,421 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-way-1304386634",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8392573,
+            21.03643
+          ],
+          [
+            105.8392779,
+            21.0365613
+          ],
+          [
+            105.8392836,
+            21.0365986
+          ],
+          [
+            105.8395362,
+            21.0383689
+          ],
+          [
+            105.8387693,
+            21.0384927
+          ],
+          [
+            105.838514,
+            21.0385339
+          ],
+          [
+            105.8384759,
+            21.0385401
+          ],
+          [
+            105.8375865,
+            21.0386841
+          ],
+          [
+            105.8371278,
+            21.0387575
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1304386634",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1304386634,
+        "osm_type": "way",
+        "osm_version": 7,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 470.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1304390215",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8382945,
+            21.0364039
+          ],
+          [
+            105.8383257,
+            21.0363985
+          ],
+          [
+            105.8384137,
+            21.0363833
+          ],
+          [
+            105.8386715,
+            21.0364517
+          ],
+          [
+            105.8391693,
+            21.036367
+          ],
+          [
+            105.8392444,
+            21.036356
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1304390215",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1304390215,
+        "osm_type": "way",
+        "osm_version": 4,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 100.9
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559808655",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8369231,
+            21.0377766
+          ],
+          [
+            105.8370619,
+            21.0377506
+          ],
+          [
+            105.8376062,
+            21.0376488
+          ],
+          [
+            105.8379196,
+            21.0375901
+          ],
+          [
+            105.8379308,
+            21.0375451
+          ],
+          [
+            105.8381318,
+            21.0375094
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559808655",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559808655,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T03:51:24Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 132.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559808663",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8381318,
+            21.0375094
+          ],
+          [
+            105.8379955,
+            21.0368134
+          ],
+          [
+            105.8379842,
+            21.0367561
+          ],
+          [
+            105.8379333,
+            21.036496
+          ],
+          [
+            105.8378955,
+            21.0364745
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559808663",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559808663,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T03:51:24Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 118.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559827039",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8370535,
+            21.0383938
+          ],
+          [
+            105.8369231,
+            21.0377766
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559827039",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559827039,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 69.6
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559827040",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8370638,
+            21.0384446
+          ],
+          [
+            105.8370535,
+            21.0383938
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559827040",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559827040,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 5.7
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559827041",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8371278,
+            21.0387575
+          ],
+          [
+            105.8370638,
+            21.0384446
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559827041",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559827041,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 35.3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559827043",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8378955,
+            21.0364745
+          ],
+          [
+            105.8382945,
+            21.0364039
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559827043",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559827043,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 42.2
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-way-1559827046",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8392444,
+            21.036356
+          ],
+          [
+            105.8392573,
+            21.03643
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559827046",
+        "name": null,
+        "category": "Fences and Railings",
+        "source_id": "GEO-01",
+        "osm_id": 1559827046,
+        "osm_type": "way",
+        "osm_version": 1,
+        "osm_timestamp": "2026-09-17T07:07:31Z",
+        "tags": {
+          "barrier": "wall"
+        },
+        "existence_confidence": "ESTIMATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "length_m": 8.3
+      }
+    }
+  ]
+}

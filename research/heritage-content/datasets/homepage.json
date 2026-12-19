@@ -1,0 +1,102 @@
+{
+  "id": "HOME-0001",
+  "title": "18 Hoàng Diệu – Di sản trong không gian số",
+  "subtitle": "Từ những dấu tích khảo cổ đến câu chuyện kinh đô Thăng Long",
+  "intro": "Khám phá khu khảo cổ 18 Hoàng Diệu, nơi các dấu tích và di vật từ nhiều thời kỳ lịch sử được bảo lưu dưới những lớp đất nối tiếp.",
+  "source_ids": [
+    "DOC-01",
+    "DOC-02",
+    "DOC-03",
+    "DOC-04",
+    "DOC-06",
+    "DOC-17",
+    "GEO-01",
+    "REL-DOC-21"
+  ],
+  "hero_media_id": "MED-0001",
+  "banner_ids": [
+    "BN-0001",
+    "BN-0002",
+    "BN-0003",
+    "BN-0004"
+  ],
+  "featured_relic_ids": [
+    "DT-0001",
+    "DT-0003",
+    "DT-0004",
+    "DT-0005",
+    "DT-0006",
+    "DT-0007"
+  ],
+  "featured_artifact_ids": [
+    "HV-0001",
+    "HV-0002",
+    "HV-0003",
+    "HV-0004",
+    "HV-0005",
+    "HV-0006",
+    "HV-0007",
+    "HV-0008"
+  ],
+  "featured_article_ids": [
+    "ART-0001",
+    "ART-0010",
+    "ART-0012",
+    "ART-0002",
+    "ART-0003",
+    "ART-0004"
+  ],
+  "sections": [
+    {
+      "key": "BANNERS",
+      "sort_order": 0,
+      "enabled": true
+    },
+    {
+      "key": "INTRO",
+      "sort_order": 1,
+      "enabled": true
+    },
+    {
+      "key": "QUICK_LINKS",
+      "sort_order": 2,
+      "enabled": true
+    },
+    {
+      "key": "FEATURED_RELICS",
+      "sort_order": 3,
+      "enabled": true
+    },
+    {
+      "key": "FEATURED_ARTIFACTS",
+      "sort_order": 4,
+      "enabled": true
+    },
+    {
+      "key": "FEATURED_ARTICLES",
+      "sort_order": 5,
+      "enabled": true
+    }
+  ],
+  "quick_links": [
+    {
+      "label": "Sơ đồ",
+      "url": "/ban-do"
+    },
+    {
+      "label": "Hiện vật",
+      "url": "/hien-vat"
+    },
+    {
+      "label": "Trợ lý AI",
+      "url": "/tro-ly-ai"
+    },
+    {
+      "label": "Thông tin tham quan",
+      "url": "/thong-tin-tham-quan"
+    }
+  ],
+  "status": "DRAFT",
+  "seoTitle": "18 Hoàng Diệu – Khám phá di sản",
+  "seoDescription": "Tìm hiểu di tích, hiện vật và lịch sử khu khảo cổ 18 Hoàng Diệu."
+}

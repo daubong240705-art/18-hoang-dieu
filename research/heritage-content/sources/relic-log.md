@@ -1,0 +1,3 @@
+# Nhật ký nhóm di tích, thời kỳ và sơ đồ
+
+Ngày 2026-12-19, đọc AGENTS.md, D1–D7, mô hình dữ liệu, ADM-03/08, Web Du lịch và DTO hiện thực. Kế thừa catalog Phase 01, POI, thông số EPSG:32648 và phân tích dấu tích; đọc các nguồn bổ sung về tầng văn hóa và UNESCO. Tạo 18 di tích, 9 thời kỳ, một hồ sơ khu và 8 marker OSM; giữ toàn bộ marker ẩn do vị trí ứng viên, 10 điểm chỉ có nội dung/mapping. Sinh SVG với lề 10 m từ dữ liệu local XY, lưu snapshot OSM và dữ liệu dẫn xuất để tái lập. Kiểm tra độ dài mô tả, ID/slug, nguồn và khung tọa độ. Hình ảnh, hiện vật liên quan và bài viết cần tổng hợp từ nhóm phụ trách tương ứng. Không tải bản sao hình ảnh hay tài liệu tại các nguồn tham khảo không có quyền sao chép.

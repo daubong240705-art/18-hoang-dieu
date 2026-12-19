@@ -1,0 +1,2127 @@
+[
+  {
+    "id": "SEARCH-DT-0001",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0001",
+    "title": "Khu khảo cổ 18 Hoàng Diệu",
+    "slug": "khu-khao-co-18-hoang-dieu",
+    "terms": [
+      "Khu khảo cổ 18 Hoàng Diệu",
+      "DT-0001",
+      "18 Hoang Dieu Archaeological Site",
+      "Khu di tích khảo cổ học 18 Hoàng Diệu"
+    ],
+    "unaccented_terms": [
+      "khu khao co 18 hoang dieu",
+      "dt-0001",
+      "18 hoang dieu archaeological site",
+      "khu di tich khao co hoc 18 hoang dieu"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0009",
+      "PER-0002",
+      "PER-0003",
+      "PER-0008",
+      "PER-0004",
+      "PER-0005",
+      "PER-0006",
+      "PER-0007"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-03",
+      "DOC-07",
+      "GEO-01",
+      "REL-DOC-21",
+      "DOC-17"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0002",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0002",
+    "title": "Cổng số 18 đường Hoàng Diệu",
+    "slug": "cong-so-18-duong-hoang-dieu",
+    "terms": [
+      "Cổng số 18 đường Hoàng Diệu",
+      "DT-0002"
+    ],
+    "unaccented_terms": [
+      "cong so 18 duong hoang dieu",
+      "dt-0002"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-03",
+      "GEO-01",
+      "DOC-09"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0003",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0003",
+    "title": "Khu A",
+    "slug": "khu-a",
+    "terms": [
+      "Khu A",
+      "DT-0003",
+      "Zone A"
+    ],
+    "unaccented_terms": [
+      "khu a",
+      "dt-0003",
+      "zone a"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-04",
+      "GEO-01",
+      "REL-DOC-22"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0004",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0004",
+    "title": "Khu B",
+    "slug": "khu-b",
+    "terms": [
+      "Khu B",
+      "DT-0004",
+      "Zone B"
+    ],
+    "unaccented_terms": [
+      "khu b",
+      "dt-0004",
+      "zone b"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-04",
+      "GEO-01",
+      "REL-DOC-22"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0005",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0005",
+    "title": "Chân tảng bằng đá thời Lý–Trần",
+    "slug": "chan-tang-bang-da-thoi-ly-tran",
+    "terms": [
+      "Chân tảng bằng đá thời Lý–Trần",
+      "DT-0005",
+      "Chân Tảng Bằng Đá Thời Lý - Trần"
+    ],
+    "unaccented_terms": [
+      "chan tang bang da thoi ly–tran",
+      "dt-0005",
+      "chan tang bang da thoi ly - tran"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "GEO-01",
+      "DOC-04",
+      "REL-DOC-25"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0006",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0006",
+    "title": "Giếng nước thời Trần",
+    "slug": "gieng-nuoc-thoi-tran",
+    "terms": [
+      "Giếng nước thời Trần",
+      "DT-0006",
+      "Water well of the Tran Dynasty (13th–14th centuries)",
+      "Giếng nước thời Trần (thế kỷ XIII–XIV)"
+    ],
+    "unaccented_terms": [
+      "gieng nuoc thoi tran",
+      "dt-0006",
+      "water well of the tran dynasty (13th–14th centuries)",
+      "gieng nuoc thoi tran (the ky xiii–xiv)"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-04",
+      "DOC-15",
+      "DOC-19",
+      "DOC-20",
+      "REL-DOC-22"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0007",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0007",
+    "title": "Dấu tích nhà bát giác",
+    "slug": "dau-tich-nha-bat-giac",
+    "terms": [
+      "Dấu tích nhà bát giác",
+      "DT-0007",
+      "Di tích nhà bát giác"
+    ],
+    "unaccented_terms": [
+      "dau tich nha bat giac",
+      "dt-0007",
+      "di tich nha bat giac"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "GEO-01",
+      "PLAN-03",
+      "DOC-20"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0008",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0008",
+    "title": "Khu D",
+    "slug": "khu-d",
+    "terms": [
+      "Khu D",
+      "DT-0008",
+      "Zone D"
+    ],
+    "unaccented_terms": [
+      "khu d",
+      "dt-0008",
+      "zone d"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-10",
+      "GEO-01",
+      "PLAN-02"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0009",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0009",
+    "title": "Khu C",
+    "slug": "khu-c",
+    "terms": [
+      "Khu C",
+      "DT-0009",
+      "Zone C"
+    ],
+    "unaccented_terms": [
+      "khu c",
+      "dt-0009",
+      "zone c"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "DOC-10",
+      "PLAN-02",
+      "DOC-20"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0010",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0010",
+    "title": "Dấu tích kiến trúc nhiều gian Khu A",
+    "slug": "dau-tich-kien-truc-nhieu-gian-khu-a",
+    "terms": [
+      "Dấu tích kiến trúc nhiều gian Khu A",
+      "DT-0010",
+      "Dấu tích kiến trúc nhiều gian (Khu A)"
+    ],
+    "unaccented_terms": [
+      "dau tich kien truc nhieu gian khu a",
+      "dt-0010",
+      "dau tich kien truc nhieu gian (khu a)"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "REL-DOC-25"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0011",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0011",
+    "title": "Hố B16",
+    "slug": "ho-b16",
+    "terms": [
+      "Hố B16",
+      "DT-0011"
+    ],
+    "unaccented_terms": [
+      "ho b16",
+      "dt-0011"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "PLAN-02",
+      "REL-DOC-22",
+      "REL-DOC-25"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0012",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0012",
+    "title": "Dấu tích thuyền gỗ cổ",
+    "slug": "dau-tich-thuyen-go-co",
+    "terms": [
+      "Dấu tích thuyền gỗ cổ",
+      "DT-0012"
+    ],
+    "unaccented_terms": [
+      "dau tich thuyen go co",
+      "dt-0012"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-04",
+      "DOC-13"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0013",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0013",
+    "title": "Giếng nước thời Đại La",
+    "slug": "gieng-nuoc-thoi-dai-la",
+    "terms": [
+      "Giếng nước thời Đại La",
+      "DT-0013"
+    ],
+    "unaccented_terms": [
+      "gieng nuoc thoi dai la",
+      "dt-0013"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "DOC-16",
+      "DOC-01"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0014",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0014",
+    "title": "Hố D4–D6",
+    "slug": "ho-d4-d6",
+    "terms": [
+      "Hố D4–D6",
+      "DT-0014"
+    ],
+    "unaccented_terms": [
+      "ho d4–d6",
+      "dt-0014"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "PLAN-01",
+      "DOC-10"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0015",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0015",
+    "title": "Đường cống nước thời Lý",
+    "slug": "duong-cong-nuoc-thoi-ly",
+    "terms": [
+      "Đường cống nước thời Lý",
+      "DT-0015",
+      "Đường cống nước thời Lý (thế kỷ XI–XII)"
+    ],
+    "unaccented_terms": [
+      "duong cong nuoc thoi ly",
+      "dt-0015",
+      "duong cong nuoc thoi ly (the ky xi–xii)"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "DOC-01",
+      "DOC-19",
+      "REL-DOC-25"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0016",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0016",
+    "title": "Dấu tích hồ nước thời Trần",
+    "slug": "dau-tich-ho-nuoc-thoi-tran",
+    "terms": [
+      "Dấu tích hồ nước thời Trần",
+      "DT-0016",
+      "Dấu tích hồ nước thời Trần (thế kỷ XIII–XIV)"
+    ],
+    "unaccented_terms": [
+      "dau tich ho nuoc thoi tran",
+      "dt-0016",
+      "dau tich ho nuoc thoi tran (the ky xiii–xiv)"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "DOC-19"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0017",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0017",
+    "title": "Dòng sông cổ đào đầu thời Lê sơ",
+    "slug": "dong-song-co-dao-dau-thoi-le-so",
+    "terms": [
+      "Dòng sông cổ đào đầu thời Lê sơ",
+      "DT-0017"
+    ],
+    "unaccented_terms": [
+      "dong song co dao dau thoi le so",
+      "dt-0017"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "DOC-18",
+      "DOC-20",
+      "GEO-01"
+    ]
+  },
+  {
+    "id": "SEARCH-DT-0018",
+    "entity_type": "RELIC",
+    "entity_id": "DT-0018",
+    "title": "Mô hình khung nhà gỗ 13 gian thời Lý",
+    "slug": "mo-hinh-khung-nha-go-13-gian-thoi-ly",
+    "terms": [
+      "Mô hình khung nhà gỗ 13 gian thời Lý",
+      "DT-0018"
+    ],
+    "unaccented_terms": [
+      "mo hinh khung nha go 13 gian thoi ly",
+      "dt-0018"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "DOC-20"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0001",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0001",
+    "title": "Lá đề chim phượng Hoàng thành Thăng Long",
+    "slug": "la-de-chim-phuong-hoang-thanh-thang-long",
+    "terms": [
+      "Lá đề chim phượng Hoàng thành Thăng Long",
+      "HV-0001"
+    ],
+    "unaccented_terms": [
+      "la de chim phuong hoang thanh thang long",
+      "hv-0001"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "SRC-HV-01",
+      "SRC-HV-16",
+      "SRC-HV-17",
+      "SRC-HV-18"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0002",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0002",
+    "title": "Bát sứ thấu quang A9-2714",
+    "slug": "bat-su-thau-quang-a9-2714",
+    "terms": [
+      "Bát sứ thấu quang A9-2714",
+      "HV-0002"
+    ],
+    "unaccented_terms": [
+      "bat su thau quang a9-2714",
+      "hv-0002"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0003",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0003",
+    "title": "Bát sứ thấu quang A22-3071",
+    "slug": "bat-su-thau-quang-a22-3071",
+    "terms": [
+      "Bát sứ thấu quang A22-3071",
+      "HV-0003"
+    ],
+    "unaccented_terms": [
+      "bat su thau quang a22-3071",
+      "hv-0003"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0004",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0004",
+    "title": "Đầu rồng thời Trần C7-5201",
+    "slug": "dau-rong-thoi-tran-c7-5201",
+    "terms": [
+      "Đầu rồng thời Trần C7-5201",
+      "HV-0004"
+    ],
+    "unaccented_terms": [
+      "dau rong thoi tran c7-5201",
+      "hv-0004"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-03",
+      "SRC-HV-13",
+      "SRC-HV-14"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0005",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0005",
+    "title": "Đao cẩn tam khí Hoàng thành Thăng Long",
+    "slug": "dao-can-tam-khi-hoang-thanh-thang-long",
+    "terms": [
+      "Đao cẩn tam khí Hoàng thành Thăng Long",
+      "HV-0005"
+    ],
+    "unaccented_terms": [
+      "dao can tam khi hoang thanh thang long",
+      "hv-0005"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-04"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0006",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0006",
+    "title": "Lá đề lệch trang trí chim phượng đất nung thời Lý",
+    "slug": "la-de-lech-trang-tri-chim-phuong-dat-nung-thoi-ly",
+    "terms": [
+      "Lá đề lệch trang trí chim phượng đất nung thời Lý",
+      "HV-0006"
+    ],
+    "unaccented_terms": [
+      "la de lech trang tri chim phuong dat nung thoi ly",
+      "hv-0006"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "SRC-HV-05"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0007",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0007",
+    "title": "Sưu tập bát đĩa hoa lam ngự dụng thời Lê sơ",
+    "slug": "suu-tap-bat-dia-hoa-lam-ngu-dung-thoi-le-so",
+    "terms": [
+      "Sưu tập bát đĩa hoa lam ngự dụng thời Lê sơ",
+      "HV-0007"
+    ],
+    "unaccented_terms": [
+      "suu tap bat dia hoa lam ngu dung thoi le so",
+      "hv-0007"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-06"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0008",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0008",
+    "title": "Bình ngự dụng thời Lê sơ",
+    "slug": "binh-ngu-dung-thoi-le-so",
+    "terms": [
+      "Bình ngự dụng thời Lê sơ",
+      "HV-0008"
+    ],
+    "unaccented_terms": [
+      "binh ngu dung thoi le so",
+      "hv-0008"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-07",
+      "SRC-HV-12"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0009",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0009",
+    "title": "Nhóm gạch in chữ Giang Tây quân",
+    "slug": "nhom-gach-in-chu-giang-tay-quan",
+    "terms": [
+      "Nhóm gạch in chữ Giang Tây quân",
+      "HV-0009"
+    ],
+    "unaccented_terms": [
+      "nhom gach in chu giang tay quan",
+      "hv-0009"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0010",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0010",
+    "title": "Mảnh lá vàng trang trí rồng thời Lý",
+    "slug": "manh-la-vang-trang-tri-rong-thoi-ly",
+    "terms": [
+      "Mảnh lá vàng trang trí rồng thời Lý",
+      "HV-0010"
+    ],
+    "unaccented_terms": [
+      "manh la vang trang tri rong thoi ly",
+      "hv-0010"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0011",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0011",
+    "title": "Mảnh ngói in chữ Hoàng Môn thự dận giám tạo",
+    "slug": "manh-ngoi-in-chu-hoang-mon-thu-dan-giam-tao",
+    "terms": [
+      "Mảnh ngói in chữ Hoàng Môn thự dận giám tạo",
+      "HV-0011"
+    ],
+    "unaccented_terms": [
+      "manh ngoi in chu hoang mon thu dan giam tao",
+      "hv-0011"
+    ],
+    "period_ids": [
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0012",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0012",
+    "title": "Mảnh ngói in chữ Kim Quang điện",
+    "slug": "manh-ngoi-in-chu-kim-quang-dien",
+    "terms": [
+      "Mảnh ngói in chữ Kim Quang điện",
+      "HV-0012"
+    ],
+    "unaccented_terms": [
+      "manh ngoi in chu kim quang dien",
+      "hv-0012"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "SRC-HV-08"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0013",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0013",
+    "title": "Sưu tập đầu phượng thời Lý Hoàng thành Thăng Long",
+    "slug": "suu-tap-dau-phuong-thoi-ly-hoang-thanh-thang-long",
+    "terms": [
+      "Sưu tập đầu phượng thời Lý Hoàng thành Thăng Long",
+      "HV-0013"
+    ],
+    "unaccented_terms": [
+      "suu tap dau phuong thoi ly hoang thanh thang long",
+      "hv-0013"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "SRC-HV-12"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0014",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0014",
+    "title": "Sưu tập gốm Trường Lạc thời Lê sơ",
+    "slug": "suu-tap-gom-truong-lac-thoi-le-so",
+    "terms": [
+      "Sưu tập gốm Trường Lạc thời Lê sơ",
+      "HV-0014"
+    ],
+    "unaccented_terms": [
+      "suu tap gom truong lac thoi le so",
+      "hv-0014"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-12"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0015",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0015",
+    "title": "Viên gạch khắc chữ Chăm",
+    "slug": "vien-gach-khac-chu-cham",
+    "terms": [
+      "Viên gạch khắc chữ Chăm",
+      "HV-0015"
+    ],
+    "unaccented_terms": [
+      "vien gach khac chu cham",
+      "hv-0015"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0016",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0016",
+    "title": "Mô hình tháp gốm men trắng có hình vũ nữ",
+    "slug": "mo-hinh-thap-gom-men-trang-co-hinh-vu-nu",
+    "terms": [
+      "Mô hình tháp gốm men trắng có hình vũ nữ",
+      "HV-0016"
+    ],
+    "unaccented_terms": [
+      "mo hinh thap gom men trang co hinh vu nu",
+      "hv-0016"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0017",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0017",
+    "title": "Cấu kiện đá trang trí hoa dây",
+    "slug": "cau-kien-da-trang-tri-hoa-day",
+    "terms": [
+      "Cấu kiện đá trang trí hoa dây",
+      "HV-0017"
+    ],
+    "unaccented_terms": [
+      "cau kien da trang tri hoa day",
+      "hv-0017"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0018",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0018",
+    "title": "Lá đề lệch trang trí rồng",
+    "slug": "la-de-lech-trang-tri-rong",
+    "terms": [
+      "Lá đề lệch trang trí rồng",
+      "HV-0018"
+    ],
+    "unaccented_terms": [
+      "la de lech trang tri rong",
+      "hv-0018"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0019",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0019",
+    "title": "Mặt hổ phù đất nung",
+    "slug": "mat-ho-phu-dat-nung",
+    "terms": [
+      "Mặt hổ phù đất nung",
+      "HV-0019"
+    ],
+    "unaccented_terms": [
+      "mat ho phu dat nung",
+      "hv-0019"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0020",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0020",
+    "title": "Mảnh đầu rồng thời Lý tại hố A11",
+    "slug": "manh-dau-rong-thoi-ly-tai-ho-a11",
+    "terms": [
+      "Mảnh đầu rồng thời Lý tại hố A11",
+      "HV-0020"
+    ],
+    "unaccented_terms": [
+      "manh dau rong thoi ly tai ho a11",
+      "hv-0020"
+    ],
+    "period_ids": [
+      "PER-0002"
+    ],
+    "source_ids": [
+      "SRC-HV-14"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0021",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0021",
+    "title": "Nhóm đầu ngói ống hình mặt linh thú thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-hinh-mat-linh-thu-thoi-dai-la",
+    "terms": [
+      "Nhóm đầu ngói ống hình mặt linh thú thời Đại La",
+      "HV-0021"
+    ],
+    "unaccented_terms": [
+      "nhom dau ngoi ong hinh mat linh thu thoi dai la",
+      "hv-0021"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0022",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0022",
+    "title": "Nhóm đầu ngói ống trang trí mặt hề thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-trang-tri-mat-he-thoi-dai-la",
+    "terms": [
+      "Nhóm đầu ngói ống trang trí mặt hề thời Đại La",
+      "HV-0022"
+    ],
+    "unaccented_terms": [
+      "nhom dau ngoi ong trang tri mat he thoi dai la",
+      "hv-0022"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0023",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0023",
+    "title": "Nhóm đầu ngói ống hoa sen thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-hoa-sen-thoi-dai-la",
+    "terms": [
+      "Nhóm đầu ngói ống hoa sen thời Đại La",
+      "HV-0023"
+    ],
+    "unaccented_terms": [
+      "nhom dau ngoi ong hoa sen thoi dai la",
+      "hv-0023"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0024",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0024",
+    "title": "Nhóm gạch lát hình cá sấu trong sóng nước thời Đại La",
+    "slug": "nhom-gach-lat-hinh-ca-sau-trong-song-nuoc-thoi-dai-la",
+    "terms": [
+      "Nhóm gạch lát hình cá sấu trong sóng nước thời Đại La",
+      "HV-0024"
+    ],
+    "unaccented_terms": [
+      "nhom gach lat hinh ca sau trong song nuoc thoi dai la",
+      "hv-0024"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0025",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0025",
+    "title": "Nhóm gạch lát hoa sen thời Đại La",
+    "slug": "nhom-gach-lat-hoa-sen-thoi-dai-la",
+    "terms": [
+      "Nhóm gạch lát hoa sen thời Đại La",
+      "HV-0025"
+    ],
+    "unaccented_terms": [
+      "nhom gach lat hoa sen thoi dai la",
+      "hv-0025"
+    ],
+    "period_ids": [
+      "PER-0001"
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0026",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0026",
+    "title": "Gạch in chữ Tráng phong quân",
+    "slug": "gach-in-chu-trang-phong-quan",
+    "terms": [
+      "Gạch in chữ Tráng phong quân",
+      "HV-0026"
+    ],
+    "unaccented_terms": [
+      "gach in chu trang phong quan",
+      "hv-0026"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0027",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0027",
+    "title": "Gạch in chữ Dương Vũ quân",
+    "slug": "gach-in-chu-duong-vu-quan",
+    "terms": [
+      "Gạch in chữ Dương Vũ quân",
+      "HV-0027"
+    ],
+    "unaccented_terms": [
+      "gach in chu duong vu quan",
+      "hv-0027"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0028",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0028",
+    "title": "Gạch khắc chữ Thiết Cương ngũ ngũ",
+    "slug": "gach-khac-chu-thiet-cuong-ngu-ngu",
+    "terms": [
+      "Gạch khắc chữ Thiết Cương ngũ ngũ",
+      "HV-0028"
+    ],
+    "unaccented_terms": [
+      "gach khac chu thiet cuong ngu ngu",
+      "hv-0028"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0029",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0029",
+    "title": "Nhóm gạch in chữ Sùng Uy quân",
+    "slug": "nhom-gach-in-chu-sung-uy-quan",
+    "terms": [
+      "Nhóm gạch in chữ Sùng Uy quân",
+      "HV-0029"
+    ],
+    "unaccented_terms": [
+      "nhom gach in chu sung uy quan",
+      "hv-0029"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0030",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0030",
+    "title": "Nhóm gạch in chữ Hùng Tiệp",
+    "slug": "nhom-gach-in-chu-hung-tiep",
+    "terms": [
+      "Nhóm gạch in chữ Hùng Tiệp",
+      "HV-0030"
+    ],
+    "unaccented_terms": [
+      "nhom gach in chu hung tiep",
+      "hv-0030"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0031",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0031",
+    "title": "Nhóm mảnh khuôn in hoa văn gốm hình rồng",
+    "slug": "nhom-manh-khuon-in-hoa-van-gom-hinh-rong",
+    "terms": [
+      "Nhóm mảnh khuôn in hoa văn gốm hình rồng",
+      "HV-0031"
+    ],
+    "unaccented_terms": [
+      "nhom manh khuon in hoa van gom hinh rong",
+      "hv-0031"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-15"
+    ]
+  },
+  {
+    "id": "SEARCH-HV-0032",
+    "entity_type": "ARTIFACT",
+    "entity_id": "HV-0032",
+    "title": "Nhóm mảnh khuôn in hoa văn sóng nước",
+    "slug": "nhom-manh-khuon-in-hoa-van-song-nuoc",
+    "terms": [
+      "Nhóm mảnh khuôn in hoa văn sóng nước",
+      "HV-0032"
+    ],
+    "unaccented_terms": [
+      "nhom manh khuon in hoa van song nuoc",
+      "hv-0032"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "SRC-HV-15"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0001",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0001",
+    "title": "Đọc lịch sử từ lòng đất 18 Hoàng Diệu",
+    "slug": "doc-lich-su-tu-long-dat-18-hoang-dieu",
+    "terms": [
+      "Đọc lịch sử từ lòng đất 18 Hoàng Diệu"
+    ],
+    "unaccented_terms": [
+      "doc lich su tu long dat 18 hoang dieu"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0005",
+      "PER-0006",
+      "PER-0007",
+      "PER-0009"
+    ],
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007",
+      "AVS-0008",
+      "AVS-0027"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0002",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0002",
+    "title": "Đại La trước khi có kinh đô Thăng Long",
+    "slug": "dai-la-truoc-khi-co-kinh-do-thang-long",
+    "terms": [
+      "Đại La trước khi có kinh đô Thăng Long"
+    ],
+    "unaccented_terms": [
+      "dai la truoc khi co kinh do thang long"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0009"
+    ],
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0018",
+      "AVS-0027"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0003",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0003",
+    "title": "Năm 1010 và sự tiếp nối của một kinh đô",
+    "slug": "nam-1010-va-su-tiep-noi-cua-mot-kinh-do",
+    "terms": [
+      "Năm 1010 và sự tiếp nối của một kinh đô"
+    ],
+    "unaccented_terms": [
+      "nam 1010 va su tiep noi cua mot kinh do"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0009"
+    ],
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007",
+      "AVS-0008"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0004",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0004",
+    "title": "Những hàng chân cột kể chuyện kiến trúc",
+    "slug": "nhung-hang-chan-cot-ke-chuyen-kien-truc",
+    "terms": [
+      "Những hàng chân cột kể chuyện kiến trúc"
+    ],
+    "unaccented_terms": [
+      "nhung hang chan cot ke chuyen kien truc"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0005",
+      "AVS-0029"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0005",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0005",
+    "title": "Nước trong không gian cung đình",
+    "slug": "nuoc-trong-khong-gian-cung-dinh",
+    "terms": [
+      "Nước trong không gian cung đình"
+    ],
+    "unaccented_terms": [
+      "nuoc trong khong gian cung dinh"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0006"
+    ],
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0005",
+      "AVS-0006",
+      "AVS-0027"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0006",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0006",
+    "title": "Trang trí mái cung điện qua lá đề và đầu rồng",
+    "slug": "trang-tri-mai-cung-dien-qua-la-de-va-dau-rong",
+    "terms": [
+      "Trang trí mái cung điện qua lá đề và đầu rồng"
+    ],
+    "unaccented_terms": [
+      "trang tri mai cung dien qua la de va dau rong"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "AVS-0005",
+      "AVS-0013",
+      "AVS-0014"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0007",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0007",
+    "title": "Gốm sứ ngự dụng thời Lê sơ",
+    "slug": "gom-su-ngu-dung-thoi-le-so",
+    "terms": [
+      "Gốm sứ ngự dụng thời Lê sơ"
+    ],
+    "unaccented_terms": [
+      "gom su ngu dung thoi le so"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "source_ids": [
+      "AVS-0006",
+      "AVS-0012",
+      "AVS-0015"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0008",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0008",
+    "title": "Dòng chữ trên viên gạch",
+    "slug": "dong-chu-tren-vien-gach",
+    "terms": [
+      "Dòng chữ trên viên gạch"
+    ],
+    "unaccented_terms": [
+      "dong chu tren vien gach"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0006"
+    ],
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0018",
+      "AVS-0019"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0009",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0009",
+    "title": "Khu A, B và các dấu tích khai quật",
+    "slug": "khu-a-b-va-cac-dau-tich-khai-quat",
+    "terms": [
+      "Khu A, B và các dấu tích khai quật"
+    ],
+    "unaccented_terms": [
+      "khu a, b va cac dau tich khai quat"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0005",
+      "AVS-0010",
+      "AVS-0029"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0010",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0010",
+    "title": "Từ cuộc khai quật đến di sản thế giới",
+    "slug": "tu-cuoc-khai-quat-den-di-san-the-gioi",
+    "terms": [
+      "Từ cuộc khai quật đến di sản thế giới"
+    ],
+    "unaccented_terms": [
+      "tu cuoc khai quat den di san the gioi"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0008",
+      "AVS-0009",
+      "AVS-0028"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0011",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0011",
+    "title": "Giữ gìn một di tích khảo cổ đang sống",
+    "slug": "giu-gin-mot-di-tich-khao-co-dang-song",
+    "terms": [
+      "Giữ gìn một di tích khảo cổ đang sống"
+    ],
+    "unaccented_terms": [
+      "giu gin mot di tich khao co dang song"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "AVS-0016",
+      "AVS-0017",
+      "AVS-0020",
+      "AVS-0029"
+    ]
+  },
+  {
+    "id": "SEARCH-ART-0012",
+    "entity_type": "ARTICLE",
+    "entity_id": "ART-0012",
+    "title": "Hướng dẫn đọc một hố khảo cổ",
+    "slug": "huong-dan-doc-mot-ho-khao-co",
+    "terms": [
+      "Hướng dẫn đọc một hố khảo cổ"
+    ],
+    "unaccented_terms": [
+      "huong dan doc mot ho khao co"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0005",
+      "AVS-0023",
+      "AVS-0030"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0001",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0001",
+    "title": "Đại La",
+    "slug": "dai-la",
+    "terms": [
+      "Đại La"
+    ],
+    "unaccented_terms": [
+      "dai la"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "DOC-16"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0002",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0002",
+    "title": "Lý",
+    "slug": "ly",
+    "terms": [
+      "Lý"
+    ],
+    "unaccented_terms": [
+      "ly"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-22",
+      "REL-DOC-21"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0003",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0003",
+    "title": "Trần",
+    "slug": "tran",
+    "terms": [
+      "Trần"
+    ],
+    "unaccented_terms": [
+      "tran"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-25",
+      "DOC-04"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0004",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0004",
+    "title": "Lê sơ",
+    "slug": "le-so",
+    "terms": [
+      "Lê sơ"
+    ],
+    "unaccented_terms": [
+      "le so"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-23"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0005",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0005",
+    "title": "Mạc",
+    "slug": "mac",
+    "terms": [
+      "Mạc"
+    ],
+    "unaccented_terms": [
+      "mac"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-24"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0006",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0006",
+    "title": "Lê Trung hưng",
+    "slug": "le-trung-hung",
+    "terms": [
+      "Lê Trung hưng"
+    ],
+    "unaccented_terms": [
+      "le trung hung"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "REL-DOC-23",
+      "REL-DOC-24"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0007",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0007",
+    "title": "Nguyễn",
+    "slug": "nguyen",
+    "terms": [
+      "Nguyễn"
+    ],
+    "unaccented_terms": [
+      "nguyen"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0008",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0008",
+    "title": "Hồ",
+    "slug": "ho",
+    "terms": [
+      "Hồ"
+    ],
+    "unaccented_terms": [
+      "ho"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01"
+    ]
+  },
+  {
+    "id": "SEARCH-PER-0009",
+    "entity_type": "CATEGORY",
+    "entity_id": "PER-0009",
+    "title": "Đinh–Tiền Lê",
+    "slug": "dinh-tien-le",
+    "terms": [
+      "Đinh–Tiền Lê"
+    ],
+    "unaccented_terms": [
+      "dinh–tien le"
+    ],
+    "period_ids": [],
+    "source_ids": [
+      "DOC-01",
+      "DOC-02",
+      "REL-DOC-24"
+    ]
+  },
+  {
+    "id": "SEARCH-RT-ZONE",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-ZONE",
+    "title": "Khu khảo cổ",
+    "slug": "khu-khao-co",
+    "terms": [
+      "Khu khảo cổ"
+    ],
+    "unaccented_terms": [
+      "khu khao co"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-SITE",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-SITE",
+    "title": "Địa điểm khảo cổ",
+    "slug": "dia-diem-khao-co",
+    "terms": [
+      "Địa điểm khảo cổ"
+    ],
+    "unaccented_terms": [
+      "dia diem khao co"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-ENTRANCE",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-ENTRANCE",
+    "title": "Lối vào",
+    "slug": "loi-vao",
+    "terms": [
+      "Lối vào"
+    ],
+    "unaccented_terms": [
+      "loi vao"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-FOUNDATION",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-FOUNDATION",
+    "title": "Dấu tích nền móng",
+    "slug": "dau-tich-nen-mong",
+    "terms": [
+      "Dấu tích nền móng"
+    ],
+    "unaccented_terms": [
+      "dau tich nen mong"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-WELL",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-WELL",
+    "title": "Giếng cổ",
+    "slug": "gieng-co",
+    "terms": [
+      "Giếng cổ"
+    ],
+    "unaccented_terms": [
+      "gieng co"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-HYDRAULIC",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-HYDRAULIC",
+    "title": "Dấu tích thủy hệ",
+    "slug": "dau-tich-thuy-he",
+    "terms": [
+      "Dấu tích thủy hệ"
+    ],
+    "unaccented_terms": [
+      "dau tich thuy he"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-DISPLAY",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-DISPLAY",
+    "title": "Không gian trưng bày",
+    "slug": "khong-gian-trung-bay",
+    "terms": [
+      "Không gian trưng bày"
+    ],
+    "unaccented_terms": [
+      "khong gian trung bay"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-RT-BURIED",
+    "entity_type": "CATEGORY",
+    "entity_id": "RT-BURIED",
+    "title": "Dấu tích bảo tồn lấp",
+    "slug": "dau-tich-bao-ton-lap",
+    "terms": [
+      "Dấu tích bảo tồn lấp"
+    ],
+    "unaccented_terms": [
+      "dau tich bao ton lap"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-ROOF",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-ROOF",
+    "title": "Trang trí mái",
+    "slug": "trang-tri-mai",
+    "terms": [
+      "Trang trí mái"
+    ],
+    "unaccented_terms": [
+      "trang tri mai"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-TILE",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-TILE",
+    "title": "Ngói",
+    "slug": "ngoi",
+    "terms": [
+      "Ngói"
+    ],
+    "unaccented_terms": [
+      "ngoi"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-BRICK",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-BRICK",
+    "title": "Gạch",
+    "slug": "gach",
+    "terms": [
+      "Gạch"
+    ],
+    "unaccented_terms": [
+      "gach"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-CERAMIC",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-CERAMIC",
+    "title": "Đồ gốm sứ",
+    "slug": "do-gom-su",
+    "terms": [
+      "Đồ gốm sứ"
+    ],
+    "unaccented_terms": [
+      "do gom su"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-METAL",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-METAL",
+    "title": "Đồ kim loại",
+    "slug": "do-kim-loai",
+    "terms": [
+      "Đồ kim loại"
+    ],
+    "unaccented_terms": [
+      "do kim loai"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-STONE",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-STONE",
+    "title": "Cấu kiện đá",
+    "slug": "cau-kien-da",
+    "terms": [
+      "Cấu kiện đá"
+    ],
+    "unaccented_terms": [
+      "cau kien da"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-AT-MOLD",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-AT-MOLD",
+    "title": "Khuôn gốm",
+    "slug": "khuon-gom",
+    "terms": [
+      "Khuôn gốm"
+    ],
+    "unaccented_terms": [
+      "khuon gom"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-TERRACOTTA",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-TERRACOTTA",
+    "title": "Đất nung",
+    "slug": "dat-nung",
+    "terms": [
+      "Đất nung"
+    ],
+    "unaccented_terms": [
+      "dat nung"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-PORCELAIN",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-PORCELAIN",
+    "title": "Sứ",
+    "slug": "su",
+    "terms": [
+      "Sứ"
+    ],
+    "unaccented_terms": [
+      "su"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-CERAMIC",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-CERAMIC",
+    "title": "Gốm",
+    "slug": "gom",
+    "terms": [
+      "Gốm"
+    ],
+    "unaccented_terms": [
+      "gom"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-METAL",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-METAL",
+    "title": "Kim loại",
+    "slug": "kim-loai",
+    "terms": [
+      "Kim loại"
+    ],
+    "unaccented_terms": [
+      "kim loai"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-GOLD",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-GOLD",
+    "title": "Vàng",
+    "slug": "vang",
+    "terms": [
+      "Vàng"
+    ],
+    "unaccented_terms": [
+      "vang"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-CAT-MAT-STONE",
+    "entity_type": "CATEGORY",
+    "entity_id": "CAT-MAT-STONE",
+    "title": "Đá",
+    "slug": "da",
+    "terms": [
+      "Đá"
+    ],
+    "unaccented_terms": [
+      "da"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0001",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0001",
+    "title": "Tổng quan di sản",
+    "slug": "tong-quan-di-san",
+    "terms": [
+      "Tổng quan di sản"
+    ],
+    "unaccented_terms": [
+      "tong quan di san"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0002",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0002",
+    "title": "Lịch sử",
+    "slug": "lich-su",
+    "terms": [
+      "Lịch sử"
+    ],
+    "unaccented_terms": [
+      "lich su"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0003",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0003",
+    "title": "Khảo cổ",
+    "slug": "khao-co",
+    "terms": [
+      "Khảo cổ"
+    ],
+    "unaccented_terms": [
+      "khao co"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0004",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0004",
+    "title": "Kiến trúc",
+    "slug": "kien-truc",
+    "terms": [
+      "Kiến trúc"
+    ],
+    "unaccented_terms": [
+      "kien truc"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0005",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0005",
+    "title": "Hiện vật",
+    "slug": "hien-vat",
+    "terms": [
+      "Hiện vật"
+    ],
+    "unaccented_terms": [
+      "hien vat"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0006",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0006",
+    "title": "Bảo tồn",
+    "slug": "bao-ton",
+    "terms": [
+      "Bảo tồn"
+    ],
+    "unaccented_terms": [
+      "bao ton"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TOP-0007",
+    "entity_type": "CATEGORY",
+    "entity_id": "TOP-0007",
+    "title": "Hướng dẫn tìm hiểu",
+    "slug": "huong-dan-tim-hieu",
+    "terms": [
+      "Hướng dẫn tìm hiểu"
+    ],
+    "unaccented_terms": [
+      "huong dan tim hieu"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0001",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0001",
+    "title": "Địa tầng",
+    "slug": "dia-tang",
+    "terms": [
+      "Địa tầng"
+    ],
+    "unaccented_terms": [
+      "dia tang"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0002",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0002",
+    "title": "Kiến trúc cung đình",
+    "slug": "kien-truc-cung-dinh",
+    "terms": [
+      "Kiến trúc cung đình"
+    ],
+    "unaccented_terms": [
+      "kien truc cung dinh"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0003",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0003",
+    "title": "Gốm sứ",
+    "slug": "gom-su",
+    "terms": [
+      "Gốm sứ"
+    ],
+    "unaccented_terms": [
+      "gom su"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0004",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0004",
+    "title": "Giếng cổ",
+    "slug": "gieng-co",
+    "terms": [
+      "Giếng cổ"
+    ],
+    "unaccented_terms": [
+      "gieng co"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0005",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0005",
+    "title": "UNESCO",
+    "slug": "unesco",
+    "terms": [
+      "UNESCO"
+    ],
+    "unaccented_terms": [
+      "unesco"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0006",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0006",
+    "title": "Khai quật",
+    "slug": "khai-quat",
+    "terms": [
+      "Khai quật"
+    ],
+    "unaccented_terms": [
+      "khai quat"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0007",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0007",
+    "title": "Nghệ thuật trang trí",
+    "slug": "nghe-thuat-trang-tri",
+    "terms": [
+      "Nghệ thuật trang trí"
+    ],
+    "unaccented_terms": [
+      "nghe thuat trang tri"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  },
+  {
+    "id": "SEARCH-TAG-0008",
+    "entity_type": "CATEGORY",
+    "entity_id": "TAG-0008",
+    "title": "Bảo vật quốc gia",
+    "slug": "bao-vat-quoc-gia",
+    "terms": [
+      "Bảo vật quốc gia"
+    ],
+    "unaccented_terms": [
+      "bao vat quoc gia"
+    ],
+    "period_ids": [],
+    "source_ids": []
+  }
+]

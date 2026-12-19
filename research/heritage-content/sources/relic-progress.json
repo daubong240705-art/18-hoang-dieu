@@ -1,0 +1,48 @@
+{
+  "site_profile": {
+    "target": 1,
+    "discovered": 1,
+    "collected": 1,
+    "verified": 1,
+    "publishable": 1,
+    "missing_images": 1,
+    "missing_sources": 0,
+    "status": "PARTIAL",
+    "next": "Bổ sung liên kết tài nguyên đúng quyền sử dụng."
+  },
+  "relics": {
+    "target": "10–20",
+    "discovered": 18,
+    "collected": 18,
+    "verified": 16,
+    "publishable": 14,
+    "missing_images": 18,
+    "missing_sources": 0,
+    "status": "PARTIAL",
+    "next": "Đồng bộ ảnh/hiện vật/bài viết với nhóm liên quan; xác nhận các điểm ứng viên và tình trạng tiếp cận."
+  },
+  "historical_periods": {
+    "target": "theo dữ liệu xác minh",
+    "discovered": 9,
+    "collected": 9,
+    "verified": 8,
+    "publishable": 8,
+    "missing_images": 9,
+    "missing_sources": 0,
+    "status": "PARTIAL",
+    "next": "Xác minh chi tiết lớp Đinh–Tiền Lê, các thời kỳ Hồ, Mạc, Nguyễn theo hồ sơ chuyên ngành."
+  },
+  "map_markers": {
+    "target": "8 ứng viên",
+    "discovered": 8,
+    "collected": 8,
+    "verified": 0,
+    "publishable": 0,
+    "missing_images": 0,
+    "missing_sources": 0,
+    "status": "PARTIAL",
+    "next": "Đo thực địa và đối chiếu cổng, điểm đứng xem; 10 POI chưa có marker."
+  },
+  "source_count": 25,
+  "updated_at": "2026-12-19"
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TAG-0001",
+    "name": "Địa tầng",
+    "slug": "dia-tang",
+    "type": "TAG",
+    "description": "Danh mục tra cứu địa tầng.",
+    "sort_order": 0,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0002",
+    "name": "Kiến trúc cung đình",
+    "slug": "kien-truc-cung-dinh",
+    "type": "TAG",
+    "description": "Danh mục tra cứu kiến trúc cung đình.",
+    "sort_order": 1,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0003",
+    "name": "Gốm sứ",
+    "slug": "gom-su",
+    "type": "TAG",
+    "description": "Danh mục tra cứu gốm sứ.",
+    "sort_order": 2,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0004",
+    "name": "Giếng cổ",
+    "slug": "gieng-co",
+    "type": "TAG",
+    "description": "Danh mục tra cứu giếng cổ.",
+    "sort_order": 3,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0005",
+    "name": "UNESCO",
+    "slug": "unesco",
+    "type": "TAG",
+    "description": "Danh mục tra cứu unesco.",
+    "sort_order": 4,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0006",
+    "name": "Khai quật",
+    "slug": "khai-quat",
+    "type": "TAG",
+    "description": "Danh mục tra cứu khai quật.",
+    "sort_order": 5,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0007",
+    "name": "Nghệ thuật trang trí",
+    "slug": "nghe-thuat-trang-tri",
+    "type": "TAG",
+    "description": "Danh mục tra cứu nghệ thuật trang trí.",
+    "sort_order": 6,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  },
+  {
+    "id": "TAG-0008",
+    "name": "Bảo vật quốc gia",
+    "slug": "bao-vat-quoc-gia",
+    "type": "TAG",
+    "description": "Danh mục tra cứu bảo vật quốc gia.",
+    "sort_order": 7,
+    "active": true,
+    "start_year": null,
+    "end_year": null,
+    "source_note": null
+  }
+]

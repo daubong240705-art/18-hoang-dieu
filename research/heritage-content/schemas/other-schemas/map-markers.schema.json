@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Marker 2D",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "relic_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "east_m": {
+      "type": "number"
+    },
+    "north_m": {
+      "type": "number"
+    },
+    "type": {
+      "enum": [
+        "POINT",
+        "ZONE"
+      ]
+    },
+    "visible": {
+      "type": "boolean"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z][A-Z0-9-]+$"
+      },
+      "uniqueItems": true
+    },
+    "confidence": {
+      "enum": [
+        "VERIFIED",
+        "CORROBORATED",
+        "ESTIMATED",
+        "UNKNOWN"
+      ]
+    },
+    "x": {
+      "type": "null"
+    },
+    "y": {
+      "type": "null"
+    },
+    "z": {
+      "type": "null"
+    },
+    "mesh": {
+      "type": "null"
+    },
+    "camera": {
+      "type": "null"
+    },
+    "mapping_3d_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "relic_id",
+    "east_m",
+    "north_m",
+    "type",
+    "visible",
+    "source_ids",
+    "confidence",
+    "x",
+    "y",
+    "z",
+    "mesh",
+    "camera",
+    "mapping_3d_note"
+  ]
+}

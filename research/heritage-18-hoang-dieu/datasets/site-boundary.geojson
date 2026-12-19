@@ -1,0 +1,176 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-way-1559808651",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8392573,
+              21.03643
+            ],
+            [
+              105.8392779,
+              21.0365613
+            ],
+            [
+              105.8392836,
+              21.0365986
+            ],
+            [
+              105.8395362,
+              21.0383689
+            ],
+            [
+              105.8387693,
+              21.0384927
+            ],
+            [
+              105.838514,
+              21.0385339
+            ],
+            [
+              105.8384759,
+              21.0385401
+            ],
+            [
+              105.8375865,
+              21.0386841
+            ],
+            [
+              105.8371278,
+              21.0387575
+            ],
+            [
+              105.8370638,
+              21.0384446
+            ],
+            [
+              105.8370535,
+              21.0383938
+            ],
+            [
+              105.8369231,
+              21.0377766
+            ],
+            [
+              105.8370619,
+              21.0377506
+            ],
+            [
+              105.8376062,
+              21.0376488
+            ],
+            [
+              105.8379196,
+              21.0375901
+            ],
+            [
+              105.8379308,
+              21.0375451
+            ],
+            [
+              105.8381318,
+              21.0375094
+            ],
+            [
+              105.8379955,
+              21.0368134
+            ],
+            [
+              105.8379842,
+              21.0367561
+            ],
+            [
+              105.8379333,
+              21.036496
+            ],
+            [
+              105.8378955,
+              21.0364745
+            ],
+            [
+              105.8382945,
+              21.0364039
+            ],
+            [
+              105.8383257,
+              21.0363985
+            ],
+            [
+              105.8384137,
+              21.0363833
+            ],
+            [
+              105.8386715,
+              21.0364517
+            ],
+            [
+              105.8391693,
+              21.036367
+            ],
+            [
+              105.8392444,
+              21.036356
+            ],
+            [
+              105.8392573,
+              21.03643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-1559808651",
+        "name": "Khu khảo cổ học 18 Hoàng Diệu",
+        "category": "Terrain",
+        "source_id": "GEO-01",
+        "osm_id": 1559808651,
+        "osm_type": "way",
+        "osm_version": 2,
+        "osm_timestamp": "2026-11-21T20:14:46Z",
+        "tags": {
+          "addr:city": "Hà Nội",
+          "addr:district": "Phường Ba Đình",
+          "addr:housenumber": "18",
+          "addr:province": "Thành phố Hà Nội",
+          "addr:street": "Đường Hoàng Diệu",
+          "archaeological_site": "fortification",
+          "description": "Sẽ quy hoạch thành không gian xanh",
+          "designation": "Hanoi",
+          "historic:civilization": "vietnamese",
+          "leisure": "park",
+          "name": "Khu khảo cổ học 18 Hoàng Diệu",
+          "name:de": "Archäologische Stätte von Thang Long",
+          "name:en": "Archeological site of Thang Long Imperial Citadel",
+          "name:es": "Ciudadela Imperial de Thang Long",
+          "name:zh": "升龙皇城考古学依稀",
+          "name:zh-Hant": "昇龍皇城"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 44835.8,
+        "perimeter_m": 983.1,
+        "axes_bbox_m": [
+          271.2,
+          264.6
+        ],
+        "oriented_bbox_m": [
+          264.4,
+          236.4
+        ],
+        "long_axis_bearing_grid_deg": 99.5
+      }
+    }
+  ]
+}

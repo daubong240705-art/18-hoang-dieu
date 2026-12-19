@@ -1,0 +1,2800 @@
+[
+  {
+    "id": "HV-0001",
+    "code": "HV-0001",
+    "name": "Lá đề chim phượng Hoàng thành Thăng Long",
+    "slug": "la-de-chim-phuong-hoang-thanh-thang-long",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thế kỷ XI",
+    "dimensionsText": "Thân cao 77 cm, rộng tối đa 74 cm, dày khoảng 5–8 cm.",
+    "locationText": "Hố A20, Khu A, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố A20, Khu A, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Trang trí mái hình lá bồ đề với một đôi chim phượng, được tìm thấy tại hố A20 và công nhận là Bảo vật quốc gia năm 2021.",
+    "bodyHtml": "<p>Thân hiện vật dạng lá đề, có hoa văn đôi phượng ở hai mặt. Phần dưới uốn cong để ghép với ngói ở đỉnh mái; một số mảnh bệ bị khuyết và đã được phục nguyên. Hiện vật xuất lộ trong địa tầng có những dấu tích kiến trúc thời Lý – Trần.</p>",
+    "significanceHtml": "<p>Sự kết hợp của lá bồ đề và hình phượng cho thấy ảnh hưởng của tư tưởng Phật giáo trong trang trí kiến trúc cung đình. Hình khối giúp nghiên cứu cách hoàn thiện bộ mái thời Lý.</p>",
+    "description": "Trang trí mái hình lá bồ đề với một đôi chim phượng, được tìm thấy tại hố A20 và công nhận là Bảo vật quốc gia năm 2021. Thân hiện vật dạng lá đề, có hoa văn đôi phượng ở hai mặt. Phần dưới uốn cong để ghép với ngói ở đỉnh mái; một số mảnh bệ bị khuyết và đã được phục nguyên. Hiện vật xuất lộ trong địa tầng có những dấu tích kiến trúc thời Lý – Trần.",
+    "inscription": null,
+    "usage": "Trang trí nóc mái",
+    "relic_ids": [
+      "DT-0003"
+    ],
+    "article_ids": [
+      "ART-0006"
+    ],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu lá đề chim phượng hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XI. Thân hiện vật dạng lá đề, có hoa văn đôi phượng ở hai mặt. Phần dưới uốn cong để ghép với ngói ở đỉnh mái; một số mảnh bệ bị khuyết và đã được phục nguyên. Hiện vật xuất lộ trong địa tầng có những dấu tích kiến trúc thời Lý – Trần. Sự kết hợp của lá bồ đề và hình phượng cho thấy ảnh hưởng của tư tưởng Phật giáo trong trang trí kiến trúc cung đình. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Lá đề chim phượng Hoàng thành Thăng Long | 18 Hoàng Diệu",
+    "seoDescription": "Trang trí mái hình lá bồ đề với một đôi chim phượng, được tìm thấy tại hố A20 và công nhận là Bảo vật quốc gia năm 2021.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Lá đề chim phượng – Bảo vật quốc gia ở Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2024",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/la-de-chim-phuong-bao-vat-quoc-gia-o-hoang-thanh-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Nguyên Khánh",
+        "title": "Bảo vật quốc gia lá đề chim phượng ở Hoàng thành Thăng Long",
+        "publisher": "Báo Tiền Phong",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoahoctro.tienphong.vn/bao-vat-quoc-gia-la-de-chim-phuong-o-hoang-thanh-thang-long-post1509140.tpo",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Cục Di sản văn hóa",
+        "title": "Thủ tướng Chính phủ ký Quyết định công nhận bảo vật quốc gia, đợt 10",
+        "publisher": "Cục Di sản văn hóa",
+        "year": "2021",
+        "pages": null,
+        "url": "https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-10-3435",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Lá đề chim phượng Hoàng thành Thăng Long – trưng bày trực tuyến",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": null,
+        "pages": null,
+        "url": "https://trungbayonline.hoangthanhthanglong.vn/BaoVatQuocGia/detailLaDeChimPhuong",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-01",
+      "SRC-HV-16",
+      "SRC-HV-17",
+      "SRC-HV-18"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "A20-2918",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0002",
+    "code": "HV-0002",
+    "name": "Bát sứ thấu quang A9-2714",
+    "slug": "bat-su-thau-quang-a9-2714",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-PORCELAIN"
+    ],
+    "datingText": "Thế kỷ XV–XVI (Lê sơ; công nhận bảo vật ghi thế kỷ XV)",
+    "dimensionsText": null,
+    "locationText": "Hố A9, lớp đổ lấp dòng chảy cổ giữa khu A và B, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố A9, lớp đổ lấp dòng chảy cổ giữa khu A và B, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Chiếc bát sứ trắng xương mỏng, in hình rồng và chữ Quan; một trong hai bát ngự dụng được công nhận Bảo vật quốc gia năm 2021.",
+    "bodyHtml": "<p>Bát thanh nhẹ và có độ thấu quang. Hai rồng năm móng uốn quanh thành trong, chữ Quan đặt ở trung tâm. Các họa tiết được tạo bằng khuôn trước khi phủ men.</p>",
+    "significanceHtml": "<p>Kỹ thuật chế tác đòi hỏi kiểm soát tốt nguyên liệu và quá trình nung. Minh văn và hình rồng là căn cứ nhận diện sản phẩm gắn với triều đình Lê sơ.</p>",
+    "description": "Chiếc bát sứ trắng xương mỏng, in hình rồng và chữ Quan; một trong hai bát ngự dụng được công nhận Bảo vật quốc gia năm 2021. Bát thanh nhẹ và có độ thấu quang. Hai rồng năm móng uốn quanh thành trong, chữ Quan đặt ở trung tâm. Các họa tiết được tạo bằng khuôn trước khi phủ men.",
+    "inscription": "官 (Quan)",
+    "usage": "Đồ sứ ngự dụng",
+    "relic_ids": [
+      "DT-0003",
+      "DT-0017"
+    ],
+    "article_ids": [
+      "ART-0007"
+    ],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu bát sứ thấu quang a9-2714. Tư liệu ghi niên đại: Thế kỷ XV–XVI (Lê sơ; công nhận bảo vật ghi thế kỷ XV). Hai rồng năm móng uốn quanh thành trong, chữ Quan đặt ở trung tâm. Các họa tiết được tạo bằng khuôn trước khi phủ men. Kỹ thuật chế tác đòi hỏi kiểm soát tốt nguyên liệu và quá trình nung. Minh văn và hình rồng là căn cứ nhận diện sản phẩm gắn với triều đình Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Bát sứ thấu quang A9-2714 | 18 Hoàng Diệu",
+    "seoDescription": "Chiếc bát sứ trắng xương mỏng, in hình rồng và chữ Quan; một trong hai bát ngự dụng được công nhận Bảo vật quốc gia năm 2021.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Bát sứ thấu quang Hoàng cung Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2021",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/bat-su-thau-quang-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Cục Di sản văn hóa",
+        "title": "Thủ tướng Chính phủ ký Quyết định công nhận bảo vật quốc gia, đợt 10",
+        "publisher": "Cục Di sản văn hóa",
+        "year": "2021",
+        "pages": null,
+        "url": "https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-10-3435",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "A9-2714 / BĐ02.A9.L5",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-PORCELAIN"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0003",
+    "code": "HV-0003",
+    "name": "Bát sứ thấu quang A22-3071",
+    "slug": "bat-su-thau-quang-a22-3071",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-PORCELAIN"
+    ],
+    "datingText": "Thế kỷ XV (Lê sơ)",
+    "dimensionsText": "Miệng 12,5 cm; cao 6,5 cm; đáy 6,35 cm; 114 g",
+    "locationText": "Hố A22, khu A, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố A22, khu A, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Chiếc bát ngự dụng men trắng, hoa văn rồng và chữ Quan; mã tiêu bản A22-3071 phân biệt với bát A9-2714.",
+    "bodyHtml": "<p>Bát có đường kính miệng 12,5 cm, cao 6,5 cm; thành sứ nhẹ, mỏng và xuyên sáng. Hoa văn được in trong cốt trước khi tráng men. Nó là chiếc thứ hai trong cặp bảo vật được công nhận năm 2021.</p>",
+    "significanceHtml": "<p>Tiêu bản cho thấy tay nghề của thợ gốm cung đình trong việc duy trì tỷ lệ cân đối và hoa văn sắc nét trên chất sứ mỏng.</p>",
+    "description": "Chiếc bát ngự dụng men trắng, hoa văn rồng và chữ Quan; mã tiêu bản A22-3071 phân biệt với bát A9-2714. Bát có đường kính miệng 12,5 cm, cao 6,5 cm; thành sứ nhẹ, mỏng và xuyên sáng. Hoa văn được in trong cốt trước khi tráng men. Nó là chiếc thứ hai trong cặp bảo vật được công nhận năm 2021.",
+    "inscription": "官 (Quan)",
+    "usage": "Đồ sứ ngự dụng",
+    "relic_ids": [
+      "DT-0003"
+    ],
+    "article_ids": [
+      "ART-0007"
+    ],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu bát sứ thấu quang a22-3071. Tư liệu ghi niên đại: Thế kỷ XV (Lê sơ). Bát có đường kính miệng 12,5 cm, cao 6,5 cm; thành sứ nhẹ, mỏng và xuyên sáng. Hoa văn được in trong cốt trước khi tráng men. Nó là chiếc thứ hai trong cặp bảo vật được công nhận năm 2021. Tiêu bản cho thấy tay nghề của thợ gốm cung đình trong việc duy trì tỷ lệ cân đối và hoa văn sắc nét trên chất sứ mỏng. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Bát sứ thấu quang A22-3071 | 18 Hoàng Diệu",
+    "seoDescription": "Chiếc bát ngự dụng men trắng, hoa văn rồng và chữ Quan; mã tiêu bản A22-3071 phân biệt với bát A9-2714.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Bát sứ thấu quang Hoàng cung Thăng Long",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2021",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/bat-su-thau-quang-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Cục Di sản văn hóa",
+        "title": "Thủ tướng Chính phủ ký Quyết định công nhận bảo vật quốc gia, đợt 10",
+        "publisher": "Cục Di sản văn hóa",
+        "year": "2021",
+        "pages": null,
+        "url": "https://dsvh.gov.vn/thu-tuong-chinh-phu-ky-quyet-dinh-cong-nhan-bao-vat-quoc-gia-dot-10-3435",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-02",
+      "SRC-HV-17"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "A22-3071 / BĐ02.A22.L9",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-PORCELAIN"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0004",
+    "code": "HV-0004",
+    "name": "Đầu rồng thời Trần C7-5201",
+    "slug": "dau-rong-thoi-tran-c7-5201",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Trần",
+    "dimensionsText": "Cao 60 cm",
+    "locationText": "Hố C7, nền sân phía tây kiến trúc bát giác, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố C7, nền sân phía tây kiến trúc bát giác, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Khối tượng đầu rồng cao khoảng 60 cm, được khai quật tại hố C7 và công nhận là Bảo vật quốc gia năm 2023.",
+    "bodyHtml": "<p>Đầu rồng được tạc dạng khối ba chiều với má lớn, miệng mở và mào uốn lượn. Vị trí phát lộ thuộc lớp cải tạo sân cạnh kiến trúc bát giác.</p>",
+    "significanceHtml": "<p>Địa tầng và đặc điểm tạo hình góp phần nghiên cứu việc tu bổ kiến trúc qua thời Lý và Trần. Hiện vật là tư liệu về bộ mái có quy mô lớn.</p>",
+    "description": "Khối tượng đầu rồng cao khoảng 60 cm, được khai quật tại hố C7 và công nhận là Bảo vật quốc gia năm 2023. Đầu rồng được tạc dạng khối ba chiều với má lớn, miệng mở và mào uốn lượn. Vị trí phát lộ thuộc lớp cải tạo sân cạnh kiến trúc bát giác.",
+    "inscription": null,
+    "usage": "Trang trí mái, con kìm",
+    "relic_ids": [
+      "DT-0009"
+    ],
+    "article_ids": [
+      "ART-0006"
+    ],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu đầu rồng thời trần c7-5201. Tư liệu ghi niên đại: Thời Trần. Đầu rồng được tạc dạng khối ba chiều với má lớn, miệng mở và mào uốn lượn. Vị trí phát lộ thuộc lớp cải tạo sân cạnh kiến trúc bát giác. Địa tầng và đặc điểm tạo hình góp phần nghiên cứu việc tu bổ kiến trúc qua thời Lý và Trần. Hiện vật là tư liệu về bộ mái có quy mô lớn. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Đầu rồng thời Trần C7-5201 | 18 Hoàng Diệu",
+    "seoDescription": "Khối tượng đầu rồng cao khoảng 60 cm, được khai quật tại hố C7 và công nhận là Bảo vật quốc gia năm 2023.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Đầu Rồng thời Trần – đỉnh cao nghệ thuật điêu khắc cung đình",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2026",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/dau-rong-thoi-tran-dinh-cao-nghe-thuat-dieu-khac-cung-dinh/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Báo Quân đội nhân dân",
+        "title": "Hà Nội ngàn năm vang vọng: Tặng phẩm quốc gia “Đầu rồng Thăng Long”",
+        "publisher": "Báo Quân đội nhân dân",
+        "year": "2023",
+        "pages": null,
+        "url": "https://www.qdnd.vn/van-hoa/doi-song/ha-noi-ngan-nam-vang-vong-tang-pham-quoc-gia-dau-rong-thang-long-733073",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trinh Nguyễn",
+        "title": "Bảo vật quốc gia: Đầu rồng thời Trần ở Hoàng thành Thăng Long",
+        "publisher": "Báo Thanh Niên",
+        "year": "2023",
+        "pages": null,
+        "url": "https://thanhnien.vn/bao-vat-quoc-gia-dau-rong-thoi-tran-o-hoang-thanh-thang-long-185230215132822417.htm",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-03",
+      "SRC-HV-13",
+      "SRC-HV-14"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "C7-5201",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0005",
+    "code": "HV-0005",
+    "name": "Đao cẩn tam khí Hoàng thành Thăng Long",
+    "slug": "dao-can-tam-khi-hoang-thanh-thang-long",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-METAL",
+    "periods": [
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-METAL"
+    ],
+    "datingText": "Thế kỷ XIV",
+    "dimensionsText": null,
+    "locationText": "Hố A10, khu A, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố A10, khu A, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Thanh đao kim loại thời Trần có kỹ thuật trang trí công phu, phát hiện ở hố A10 và được công nhận là Bảo vật quốc gia năm 2024.",
+    "bodyHtml": "<p>Đây là một hiện vật đơn chiếc với hình thức và kết cấu được ghi nhận có sự khác biệt so với các vũ khí từng được khảo sát trong không gian Hoàng thành. Hoa văn cẩn tạo nên giá trị thủ công độc đáo.</p>",
+    "significanceHtml": "<p>Theo hồ sơ của Cục Di sản văn hóa, mức độ cầu kỳ của thanh đao gợi khả năng người sở hữu từng có địa vị cao. Chưa có chứng cứ về danh tính người sở hữu.</p>",
+    "description": "Thanh đao kim loại thời Trần có kỹ thuật trang trí công phu, phát hiện ở hố A10 và được công nhận là Bảo vật quốc gia năm 2024. Đây là một hiện vật đơn chiếc với hình thức và kết cấu được ghi nhận có sự khác biệt so với các vũ khí từng được khảo sát trong không gian Hoàng thành. Hoa văn cẩn tạo nên giá trị thủ công độc đáo.",
+    "inscription": null,
+    "usage": "Binh khí",
+    "relic_ids": [
+      "DT-0003"
+    ],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu đao cẩn tam khí hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XIV. Đây là một hiện vật đơn chiếc với hình thức và kết cấu được ghi nhận có sự khác biệt so với các vũ khí từng được khảo sát trong không gian Hoàng thành. Hoa văn cẩn tạo nên giá trị thủ công độc đáo. Theo hồ sơ của Cục Di sản văn hóa, mức độ cầu kỳ của thanh đao gợi khả năng người sở hữu từng có địa vị cao. Chưa có chứng cứ về danh tính người sở hữu. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Đao cẩn tam khí Hoàng thành Thăng Long | 18 Hoàng Diệu",
+    "seoDescription": "Thanh đao kim loại thời Trần có kỹ thuật trang trí công phu, phát hiện ở hố A10 và được công nhận là Bảo vật quốc gia năm 2024.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Cục Di sản văn hóa",
+        "title": "Đao cẩn tam khí, Hoàng thành Thăng Long",
+        "publisher": "Cục Di sản văn hóa",
+        "year": null,
+        "pages": null,
+        "url": "https://dsvh.gov.vn/dao-can-tam-khi-hoang-thanh-thang-long-22175",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-04"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-METAL",
+    "periodIds": [
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-METAL"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0006",
+    "code": "HV-0006",
+    "name": "Lá đề lệch trang trí chim phượng đất nung thời Lý",
+    "slug": "la-de-lech-trang-tri-chim-phuong-dat-nung-thoi-ly",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Nửa đầu thế kỷ XI",
+    "dimensionsText": null,
+    "locationText": "Khu khảo cổ 18 Hoàng Diệu, tầng đất tôn lấp kiến trúc thời Lý",
+    "discoveryLocation": "Khu khảo cổ 18 Hoàng Diệu, tầng đất tôn lấp kiến trúc thời Lý",
+    "origin": null,
+    "summary": "Lá đề lệch bằng đất nung có hình chim phượng, tiêu bản thời Lý được công nhận Bảo vật quốc gia năm 2024.",
+    "bodyHtml": "<p>Hiện vật được tạo thủ công, những chi tiết hình chim phượng được thể hiện bằng đường nét khắc chìm. Nó xuất lộ trong một lớp đất phủ lên dấu tích kiến trúc thời Lý.</p>",
+    "significanceHtml": "<p>Đây là một trong những mẫu lá đề lệch có niên đại sớm, góp phần nhận diện trang trí kiến trúc và sự hòa quyện biểu tượng Phật giáo với biểu tượng hoàng gia.</p>",
+    "description": "Lá đề lệch bằng đất nung có hình chim phượng, tiêu bản thời Lý được công nhận Bảo vật quốc gia năm 2024. Hiện vật được tạo thủ công, những chi tiết hình chim phượng được thể hiện bằng đường nét khắc chìm. Nó xuất lộ trong một lớp đất phủ lên dấu tích kiến trúc thời Lý.",
+    "inscription": null,
+    "usage": "Trang trí mái",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu lá đề lệch trang trí chim phượng đất nung thời lý. Tư liệu ghi niên đại: Nửa đầu thế kỷ XI. Hiện vật được tạo thủ công, những chi tiết hình chim phượng được thể hiện bằng đường nét khắc chìm. Nó xuất lộ trong một lớp đất phủ lên dấu tích kiến trúc thời Lý. Đây là một trong những mẫu lá đề lệch có niên đại sớm, góp phần nhận diện trang trí kiến trúc và sự hòa quyện biểu tượng Phật giáo với biểu tượng hoàng gia. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Lá đề lệch trang trí chim phượng đất nung thời Lý | 18 Hoàng Diệu",
+    "seoDescription": "Lá đề lệch bằng đất nung có hình chim phượng, tiêu bản thời Lý được công nhận Bảo vật quốc gia năm 2024.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Cục Di sản văn hóa",
+        "title": "Lá đề trang trí chim Phượng đất nung thời Lý, Hoàng thành Thăng Long",
+        "publisher": "Cục Di sản văn hóa",
+        "year": null,
+        "pages": null,
+        "url": "https://dsvh.gov.vn/la-de-trang-tri-chim-phuong-dat-nung-thoi-ly-hoang-thanh-thang-long-22206",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-05"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0007",
+    "code": "HV-0007",
+    "name": "Sưu tập bát đĩa hoa lam ngự dụng thời Lê sơ",
+    "slug": "suu-tap-bat-dia-hoa-lam-ngu-dung-thoi-le-so",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "datingText": "Thế kỷ XV–XVI",
+    "dimensionsText": null,
+    "locationText": "Khai quật năm 2002 tại 18 Hoàng Diệu",
+    "discoveryLocation": "Khai quật năm 2002 tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Bảy hiện vật gồm hai bát, năm đĩa hoa lam trang trí rồng năm móng, được công nhận là một sưu tập Bảo vật quốc gia năm 2023.",
+    "bodyHtml": "<p>Các đồ đựng có hình rồng năm móng vẽ bằng màu lam. Những hình khắc họa chuyển động của rồng được bố trí trên bề mặt gốm theo quy luật trang trí riêng của đồ ngự dụng.</p>",
+    "significanceHtml": "<p>Bộ hiện vật cung cấp dữ liệu về thẩm mỹ của triều đình thời Lê sơ và kỹ thuật sản xuất đồ men lam cao cấp.</p>",
+    "description": "Bảy hiện vật gồm hai bát, năm đĩa hoa lam trang trí rồng năm móng, được công nhận là một sưu tập Bảo vật quốc gia năm 2023. Các đồ đựng có hình rồng năm móng vẽ bằng màu lam. Những hình khắc họa chuyển động của rồng được bố trí trên bề mặt gốm theo quy luật trang trí riêng của đồ ngự dụng.",
+    "inscription": null,
+    "usage": "Đồ dùng ngự dụng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu sưu tập bát đĩa hoa lam ngự dụng thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV–XVI. Các đồ đựng có hình rồng năm móng vẽ bằng màu lam. Những hình khắc họa chuyển động của rồng được bố trí trên bề mặt gốm theo quy luật trang trí riêng của đồ ngự dụng. Bộ hiện vật cung cấp dữ liệu về thẩm mỹ của triều đình thời Lê sơ và kỹ thuật sản xuất đồ men lam cao cấp. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Sưu tập bát đĩa hoa lam ngự dụng thời Lê sơ | 18 Hoàng Diệu",
+    "seoDescription": "Bảy hiện vật gồm hai bát, năm đĩa hoa lam trang trí rồng năm móng, được công nhận là một sưu tập Bảo vật quốc gia năm 2023.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Ngọc Trà; Thu Hằng",
+        "title": "Ngắm họa tiết rồng 5 móng trên bộ bát đĩa hoa lam ngự dụng thời Lê sơ",
+        "publisher": "VietnamPlus/Thông tấn xã Việt Nam",
+        "year": "2023",
+        "pages": null,
+        "url": "https://www.vietnamplus.vn/ngam-hoa-tiet-rong-5-mong-tren-bo-bat-dia-hoa-lam-ngu-dung-thoi-le-so-post864514.vnp",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-06"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "COLLECTION",
+      "source_identity": null,
+      "collection_count": 7,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0008",
+    "code": "HV-0008",
+    "name": "Bình ngự dụng thời Lê sơ",
+    "slug": "binh-ngu-dung-thoi-le-so",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "datingText": "Thế kỷ XV",
+    "dimensionsText": null,
+    "locationText": "Hố E4, khai quật năm 2008 tại khu E thuộc địa điểm khảo cổ 18 Hoàng Diệu; ngoài sơ đồ A–D",
+    "discoveryLocation": "Hố E4, khai quật năm 2008 tại khu E thuộc địa điểm khảo cổ 18 Hoàng Diệu; ngoài sơ đồ A–D",
+    "origin": null,
+    "summary": "Bình gốm men trắng tạo hình rồng, được phục hồi từ các mảnh khai quật tại hố E4 và công nhận là Bảo vật quốc gia năm 2024.",
+    "bodyHtml": "<p>Phần vòi và quai gợi hình một con rồng, các bộ phận được chế tác rồi ghép kết. Chiếc bình từng vỡ thành nhiều mảnh; hiện vật đã được phục hồi để nhận diện cấu trúc và hoa văn.</p>",
+    "significanceHtml": "<p>Tiêu bản cho thấy sự phong phú về hình dáng đồ gốm dùng trong hoàng cung thời Lê sơ. Công dụng đựng rượu trong yến tiệc là cách diễn giải được công bố trong nghiên cứu.</p>",
+    "description": "Bình gốm men trắng tạo hình rồng, được phục hồi từ các mảnh khai quật tại hố E4 và công nhận là Bảo vật quốc gia năm 2024. Phần vòi và quai gợi hình một con rồng, các bộ phận được chế tác rồi ghép kết. Chiếc bình từng vỡ thành nhiều mảnh; hiện vật đã được phục hồi để nhận diện cấu trúc và hoa văn.",
+    "inscription": null,
+    "usage": "Bình đựng, có thể dùng đựng rượu theo nghiên cứu",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu bình ngự dụng thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV. Phần vòi và quai gợi hình một con rồng, các bộ phận được chế tác rồi ghép kết. Chiếc bình từng vỡ thành nhiều mảnh; hiện vật đã được phục hồi để nhận diện cấu trúc và hoa văn. Tiêu bản cho thấy sự phong phú về hình dáng đồ gốm dùng trong hoàng cung thời Lê sơ. Công dụng đựng rượu trong yến tiệc là cách diễn giải được công bố trong nghiên cứu. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Bình ngự dụng thời Lê sơ | 18 Hoàng Diệu",
+    "seoDescription": "Bình gốm men trắng tạo hình rồng, được phục hồi từ các mảnh khai quật tại hố E4 và công nhận là Bảo vật quốc gia năm 2024.",
+    "references": [
+      {
+        "kind": "JOURNAL",
+        "authors": "Tạp chí Văn hóa Nghệ thuật",
+        "title": "Bình rượu ngự dụng gốm men trắng thời Lê sơ",
+        "publisher": "Tạp chí Văn hóa Nghệ thuật",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vanhoanghethuat.vn/binh-ruou-ngu-dung-gom-men-trang-thoi-le-so-77761957.html",
+        "accessedAt": "2026-12-19",
+        "note": "Nguồn ghi cụ thể hố E4 khi khai quật năm 2008; khu E thuộc lịch sử khảo cổ, ngoài phạm vi sơ đồ tham quan A–D."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bộ Văn hóa, Thể thao và Du lịch",
+        "title": "Chiêm ngưỡng 3 bảo vật quốc gia có tuổi đời gần 1000 năm tại Hoàng thành Thăng Long",
+        "publisher": "Bộ Văn hóa, Thể thao và Du lịch",
+        "year": "2025",
+        "pages": null,
+        "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Fchiem-nguong-3-bao-vat-quoc-gia-co-tuoi-doi-gan-1000-nam-tai-hoang-thanh-thang-long-20250104214110492.htm",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-07",
+      "SRC-HV-12"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0009",
+    "code": "HV-0009",
+    "name": "Nhóm gạch in chữ Giang Tây quân",
+    "slug": "nhom-gach-in-chu-giang-tay-quan",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Đại La, thế kỷ VII–IX",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa Đại La tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa Đại La tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Những viên gạch mang chữ Giang Tây quân trên mặt gạch được ghi nhận trong lớp khảo cổ tiền Thăng Long.",
+    "bodyHtml": "<p>Minh văn in nổi đặt trong một khung chữ nhật. Nhóm gạch thuộc hệ vật liệu có thể được sử dụng trong các công trình xây dựng trước khi kinh đô Thăng Long hình thành.</p>",
+    "significanceHtml": "<p>Minh văn là tư liệu quan trọng để nghiên cứu lực lượng tham gia xây dựng thành lũy và quan hệ với thời thuộc Đường.</p>",
+    "description": "Những viên gạch mang chữ Giang Tây quân trên mặt gạch được ghi nhận trong lớp khảo cổ tiền Thăng Long. Minh văn in nổi đặt trong một khung chữ nhật. Nhóm gạch thuộc hệ vật liệu có thể được sử dụng trong các công trình xây dựng trước khi kinh đô Thăng Long hình thành.",
+    "inscription": "Giang Tây quân",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [
+      "ART-0002",
+      "ART-0008"
+    ],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm gạch in chữ giang tây quân. Tư liệu ghi niên đại: Thời Đại La, thế kỷ VII–IX. Minh văn in nổi đặt trong một khung chữ nhật. Nhóm gạch thuộc hệ vật liệu có thể được sử dụng trong các công trình xây dựng trước khi kinh đô Thăng Long hình thành. Minh văn là tư liệu quan trọng để nghiên cứu lực lượng tham gia xây dựng thành lũy và quan hệ với thời thuộc Đường. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm gạch in chữ Giang Tây quân | 18 Hoàng Diệu",
+    "seoDescription": "Những viên gạch mang chữ Giang Tây quân trên mặt gạch được ghi nhận trong lớp khảo cổ tiền Thăng Long.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "JOURNAL",
+        "authors": "Bùi Thị Thu Phương",
+        "title": "Vật liệu kiến trúc thời kỳ tiền Thăng Long ở Hoàng thành Thăng Long – Hà Nội qua kết quả khai quật khảo cổ",
+        "publisher": "Tạp chí Di sản văn hóa, số 2 (55)",
+        "year": "2016",
+        "pages": "31–34",
+        "url": "https://dsvh.gov.vn/Upload/files/5508_Vat%20lieu%20kien%20truc%20thoi%20ky%20tien%20Thang%20Long.pdf",
+        "accessedAt": "2026-12-19",
+        "note": "Bài chuyên ngành, trang 31–34. Nhận diện loại hình, chưa cung cấp số hiệu từng tiêu bản."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0010",
+    "code": "HV-0010",
+    "name": "Mảnh lá vàng trang trí rồng thời Lý",
+    "slug": "manh-la-vang-trang-tri-rong-thoi-ly",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-METAL",
+    "periods": [
+      "PER-0002"
+    ],
+    "materials": [
+      "CAT-MAT-GOLD"
+    ],
+    "datingText": "Thời Lý",
+    "dimensionsText": null,
+    "locationText": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "discoveryLocation": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Mảnh vàng trang trí hình rồng ghi nhận trong dấu tích kiến trúc ở hố D4–D6.",
+    "bodyHtml": "<p>Nguồn giới thiệu chính thức ghi nhận mảnh lá vàng có đề tài hình rồng trong khu kiến trúc nhiều gian phát lộ ở khu D. Thông tin số đo và hình dáng đầy đủ chưa được công bố trong nguồn này.</p>",
+    "significanceHtml": "<p>Việc phát hiện tại một mặt bằng kiến trúc cung cấp căn cứ nghiên cứu vật liệu và nghệ thuật trang trí cao cấp thời Lý.</p>",
+    "description": "Mảnh vàng trang trí hình rồng ghi nhận trong dấu tích kiến trúc ở hố D4–D6. Nguồn giới thiệu chính thức ghi nhận mảnh lá vàng có đề tài hình rồng trong khu kiến trúc nhiều gian phát lộ ở khu D. Thông tin số đo và hình dáng đầy đủ chưa được công bố trong nguồn này.",
+    "inscription": null,
+    "usage": null,
+    "relic_ids": [
+      "DT-0008",
+      "DT-0014"
+    ],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mảnh lá vàng trang trí rồng thời lý. Tư liệu ghi niên đại: Thời Lý. Nguồn giới thiệu chính thức ghi nhận mảnh lá vàng có đề tài hình rồng trong khu kiến trúc nhiều gian phát lộ ở khu D. Thông tin số đo và hình dáng đầy đủ chưa được công bố trong nguồn này. Việc phát hiện tại một mặt bằng kiến trúc cung cấp căn cứ nghiên cứu vật liệu và nghệ thuật trang trí cao cấp thời Lý. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mảnh lá vàng trang trí rồng thời Lý | 18 Hoàng Diệu",
+    "seoDescription": "Mảnh vàng trang trí hình rồng ghi nhận trong dấu tích kiến trúc ở hố D4–D6.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "usage": "Chưa xác định công dụng cụ thể từ nguồn.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-METAL",
+    "periodIds": [
+      "PER-0002"
+    ],
+    "materialIds": [
+      "CAT-MAT-GOLD"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0011",
+    "code": "HV-0011",
+    "name": "Mảnh ngói in chữ Hoàng Môn thự dận giám tạo",
+    "slug": "manh-ngoi-in-chu-hoang-mon-thu-dan-giam-tao",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-TILE",
+    "periods": [
+      "PER-0003"
+    ],
+    "materials": [],
+    "datingText": "Thời Trần",
+    "dimensionsText": null,
+    "locationText": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "discoveryLocation": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Nhóm mảnh ngói có minh văn liên quan Hoàng Môn thự được phát hiện trong mặt bằng kiến trúc khu D.",
+    "bodyHtml": "<p>Dòng chữ trên ngói được ghi nhận tại vị trí nền móng kiến trúc thời Lý – Trần. Đây là dữ liệu văn tự gắn với địa tầng khảo cổ; hiện chưa có số hiệu hay số lượng mảnh được cung cấp trong trang giới thiệu.</p>",
+    "significanceHtml": "<p>Minh văn hỗ trợ nghiên cứu tên gọi và hoạt động sản xuất, xây dựng các công trình trong khu vực hoàng cung thời Trần.</p>",
+    "description": "Nhóm mảnh ngói có minh văn liên quan Hoàng Môn thự được phát hiện trong mặt bằng kiến trúc khu D. Dòng chữ trên ngói được ghi nhận tại vị trí nền móng kiến trúc thời Lý – Trần. Đây là dữ liệu văn tự gắn với địa tầng khảo cổ; hiện chưa có số hiệu hay số lượng mảnh được cung cấp trong trang giới thiệu.",
+    "inscription": "Hoàng Môn thự dận giám tạo",
+    "usage": "Ngói kiến trúc",
+    "relic_ids": [
+      "DT-0008",
+      "DT-0014"
+    ],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mảnh ngói in chữ hoàng môn thự dận giám tạo. Tư liệu ghi niên đại: Thời Trần. Dòng chữ trên ngói được ghi nhận tại vị trí nền móng kiến trúc thời Lý – Trần. Đây là dữ liệu văn tự gắn với địa tầng khảo cổ; hiện chưa có số hiệu hay số lượng mảnh được cung cấp trong trang giới thiệu. Minh văn hỗ trợ nghiên cứu tên gọi và hoạt động sản xuất, xây dựng các công trình trong khu vực hoàng cung thời Trần. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mảnh ngói in chữ Hoàng Môn thự dận giám tạo | 18 Hoàng Diệu",
+    "seoDescription": "Nhóm mảnh ngói có minh văn liên quan Hoàng Môn thự được phát hiện trong mặt bằng kiến trúc khu D.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-TILE",
+    "periodIds": [
+      "PER-0003"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0012",
+    "code": "HV-0012",
+    "name": "Mảnh ngói in chữ Kim Quang điện",
+    "slug": "manh-ngoi-in-chu-kim-quang-dien",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-TILE",
+    "periods": [],
+    "materials": [],
+    "datingText": "Thời Lê (nguồn không chỉ rõ Lê sơ hay Lê Trung hưng)",
+    "dimensionsText": null,
+    "locationText": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "discoveryLocation": "Kiến trúc hố D4–D6, khu D, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Nhóm mảnh ngói mang tên Kim Quang điện được phát hiện trong mặt bằng khảo cổ khu D.",
+    "bodyHtml": "<p>Nhiều thời kỳ kiến trúc chồng lên nhau tại khu D. Các mảnh ngói có minh văn Kim Quang điện là một trong những di vật giúp nghiên cứu chức năng không gian của kiến trúc xưa.</p>",
+    "significanceHtml": "<p>Tên gọi được lưu lại trong chính vật liệu khảo cổ giúp kết nối nghiên cứu kiến trúc với những ghi chép lịch sử. Chưa có cơ sở xác nhận mặt bằng hoàn chỉnh của cung điện.</p>",
+    "description": "Nhóm mảnh ngói mang tên Kim Quang điện được phát hiện trong mặt bằng khảo cổ khu D. Nhiều thời kỳ kiến trúc chồng lên nhau tại khu D. Các mảnh ngói có minh văn Kim Quang điện là một trong những di vật giúp nghiên cứu chức năng không gian của kiến trúc xưa.",
+    "inscription": "Kim Quang điện",
+    "usage": "Ngói kiến trúc",
+    "relic_ids": [
+      "DT-0008",
+      "DT-0014"
+    ],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mảnh ngói in chữ kim quang điện. Tư liệu ghi niên đại: Thời Lê (nguồn không chỉ rõ Lê sơ hay Lê Trung hưng). Nhiều thời kỳ kiến trúc chồng lên nhau tại khu D. Các mảnh ngói có minh văn Kim Quang điện là một trong những di vật giúp nghiên cứu chức năng không gian của kiến trúc xưa. Tên gọi được lưu lại trong chính vật liệu khảo cổ giúp kết nối nghiên cứu kiến trúc với những ghi chép lịch sử. Chưa có cơ sở xác nhận mặt bằng hoàn chỉnh của cung điện. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mảnh ngói in chữ Kim Quang điện | 18 Hoàng Diệu",
+    "seoDescription": "Nhóm mảnh ngói mang tên Kim Quang điện được phát hiện trong mặt bằng khảo cổ khu D.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "periods": "Nguồn chỉ xác nhận hiện vật, chưa xác định riêng niên đại.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-TILE",
+    "periodIds": [],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0013",
+    "code": "HV-0013",
+    "name": "Sưu tập đầu phượng thời Lý Hoàng thành Thăng Long",
+    "slug": "suu-tap-dau-phuong-thoi-ly-hoang-thanh-thang-long",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thế kỷ XI–XII",
+    "dimensionsText": null,
+    "locationText": "Khai quật tại 18 Hoàng Diệu",
+    "discoveryLocation": "Khai quật tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Sưu tập năm khối tượng đầu phượng thời Lý được công nhận Bảo vật quốc gia trong đợt 13 năm 2024.",
+    "bodyHtml": "<p>Các tượng tạo khối đầu chim phượng với mỏ dài, mắt nổi và những dải bờm mềm mại. Nhiều kích thước khác nhau cho thấy sự đa dạng của bộ phận trang trí kiến trúc.</p>",
+    "significanceHtml": "<p>Đây là bằng chứng về trình độ tạo hình và mỹ thuật kiến trúc thời Lý, đồng thời giúp hình dung đề tài trang trí của bộ mái cổ.</p>",
+    "description": "Sưu tập năm khối tượng đầu phượng thời Lý được công nhận Bảo vật quốc gia trong đợt 13 năm 2024. Các tượng tạo khối đầu chim phượng với mỏ dài, mắt nổi và những dải bờm mềm mại. Nhiều kích thước khác nhau cho thấy sự đa dạng của bộ phận trang trí kiến trúc.",
+    "inscription": null,
+    "usage": "Trang trí kiến trúc",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu sưu tập đầu phượng thời lý hoàng thành thăng long. Tư liệu ghi niên đại: Thế kỷ XI–XII. Các tượng tạo khối đầu chim phượng với mỏ dài, mắt nổi và những dải bờm mềm mại. Nhiều kích thước khác nhau cho thấy sự đa dạng của bộ phận trang trí kiến trúc. Đây là bằng chứng về trình độ tạo hình và mỹ thuật kiến trúc thời Lý, đồng thời giúp hình dung đề tài trang trí của bộ mái cổ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Sưu tập đầu phượng thời Lý Hoàng thành Thăng Long | 18 Hoàng Diệu",
+    "seoDescription": "Sưu tập năm khối tượng đầu phượng thời Lý được công nhận Bảo vật quốc gia trong đợt 13 năm 2024.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bộ Văn hóa, Thể thao và Du lịch",
+        "title": "Chiêm ngưỡng 3 bảo vật quốc gia có tuổi đời gần 1000 năm tại Hoàng thành Thăng Long",
+        "publisher": "Bộ Văn hóa, Thể thao và Du lịch",
+        "year": "2025",
+        "pages": null,
+        "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Fchiem-nguong-3-bao-vat-quoc-gia-co-tuoi-doi-gan-1000-nam-tai-hoang-thanh-thang-long-20250104214110492.htm",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-12"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "COLLECTION",
+      "source_identity": null,
+      "collection_count": 5,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0014",
+    "code": "HV-0014",
+    "name": "Sưu tập gốm Trường Lạc thời Lê sơ",
+    "slug": "suu-tap-gom-truong-lac-thoi-le-so",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "datingText": "Thế kỷ XV–XVI",
+    "dimensionsText": null,
+    "locationText": "Khai quật tại 18 Hoàng Diệu",
+    "discoveryLocation": "Khai quật tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Bộ sưu tập 36 hiện vật gốm có minh văn Trường Lạc, Trường Lạc khố và Trường Lạc cung.",
+    "bodyHtml": "<p>Các đồ dùng thuộc loại chén, bát và đĩa. Chữ được viết ở các vị trí khác nhau, một số dưới men trước khi nung, số khác được thêm sau khi nung. Bộ sưu tập được công nhận là Bảo vật quốc gia đợt 13.</p>",
+    "significanceHtml": "<p>Các chữ ghi trên đồ gốm cho phép khảo sát việc quản lý và sử dụng đồ dùng trong không gian cung đình thời Lê sơ.</p>",
+    "description": "Bộ sưu tập 36 hiện vật gốm có minh văn Trường Lạc, Trường Lạc khố và Trường Lạc cung. Các đồ dùng thuộc loại chén, bát và đĩa. Chữ được viết ở các vị trí khác nhau, một số dưới men trước khi nung, số khác được thêm sau khi nung. Bộ sưu tập được công nhận là Bảo vật quốc gia đợt 13.",
+    "inscription": "Trường Lạc; Trường Lạc khố; Trường Lạc cung",
+    "usage": "Đồ dùng cung đình",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu sưu tập gốm trường lạc thời lê sơ. Tư liệu ghi niên đại: Thế kỷ XV–XVI. Các đồ dùng thuộc loại chén, bát và đĩa. Chữ được viết ở các vị trí khác nhau, một số dưới men trước khi nung, số khác được thêm sau khi nung. Bộ sưu tập được công nhận là Bảo vật quốc gia đợt 13. Các chữ ghi trên đồ gốm cho phép khảo sát việc quản lý và sử dụng đồ dùng trong không gian cung đình thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Sưu tập gốm Trường Lạc thời Lê sơ | 18 Hoàng Diệu",
+    "seoDescription": "Bộ sưu tập 36 hiện vật gốm có minh văn Trường Lạc, Trường Lạc khố và Trường Lạc cung.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bộ Văn hóa, Thể thao và Du lịch",
+        "title": "Chiêm ngưỡng 3 bảo vật quốc gia có tuổi đời gần 1000 năm tại Hoàng thành Thăng Long",
+        "publisher": "Bộ Văn hóa, Thể thao và Du lịch",
+        "year": "2025",
+        "pages": null,
+        "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Fchiem-nguong-3-bao-vat-quoc-gia-co-tuoi-doi-gan-1000-nam-tai-hoang-thanh-thang-long-20250104214110492.htm",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-12"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "COLLECTION",
+      "source_identity": null,
+      "collection_count": 36,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0015",
+    "code": "HV-0015",
+    "name": "Viên gạch khắc chữ Chăm",
+    "slug": "vien-gach-khac-chu-cham",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Viên gạch được ghi hình và chú thích tại 18 Hoàng Diệu, có dòng chữ Chăm ở cả hai mặt.",
+    "bodyHtml": "<p>Theo bài nghiên cứu tại Bảo tàng Lịch sử quốc gia, chữ được tạo khi viên gạch còn chưa khô, trước khi nung. Vì vậy dấu vết văn tự có liên quan trực tiếp với khâu sản xuất vật liệu.</p>",
+    "significanceHtml": "<p>Hiện vật là một tư liệu quan trọng để khảo sát khả năng đóng góp của thợ Chăm vào hoạt động xây dựng và mỹ thuật tại kinh thành.</p>",
+    "description": "Viên gạch được ghi hình và chú thích tại 18 Hoàng Diệu, có dòng chữ Chăm ở cả hai mặt. Theo bài nghiên cứu tại Bảo tàng Lịch sử quốc gia, chữ được tạo khi viên gạch còn chưa khô, trước khi nung. Vì vậy dấu vết văn tự có liên quan trực tiếp với khâu sản xuất vật liệu.",
+    "inscription": "Chữ Chăm; chưa có bản phiên âm được đối chiếu",
+    "usage": "Vật liệu kiến trúc",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu viên gạch khắc chữ chăm. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Theo bài nghiên cứu tại Bảo tàng Lịch sử quốc gia, chữ được tạo khi viên gạch còn chưa khô, trước khi nung. Vì vậy dấu vết văn tự có liên quan trực tiếp với khâu sản xuất vật liệu. Hiện vật là một tư liệu quan trọng để khảo sát khả năng đóng góp của thợ Chăm vào hoạt động xây dựng và mỹ thuật tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Viên gạch khắc chữ Chăm | 18 Hoàng Diệu",
+    "seoDescription": "Viên gạch được ghi hình và chú thích tại 18 Hoàng Diệu, có dòng chữ Chăm ở cả hai mặt.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Dấu ấn văn hóa Chămpa ở Kinh thành Thăng Long",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2018",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3099/68854/dau-an-van-hoa-champa-o-kinh-thanh-thang-long.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chú thích hình chỉ đích danh địa điểm 18 Hoàng Diệu. Các giả thuyết giao lưu văn hóa cần diễn đạt có điều kiện."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0016",
+    "code": "HV-0016",
+    "name": "Mô hình tháp gốm men trắng có hình vũ nữ",
+    "slug": "mo-hinh-thap-gom-men-trang-co-hinh-vu-nu",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-CERAMIC",
+    "periods": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "datingText": "Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Tiêu bản mô hình tháp gốm men trắng trang trí vũ nữ được chú thích trong nghiên cứu về dấu ấn văn hóa Chămpa.",
+    "bodyHtml": "<p>Hình vũ nữ được thể hiện trên mô hình kiến trúc bằng gốm men trắng. Bài nghiên cứu dùng hình tượng này khi đặt nghệ thuật Thăng Long trong đối sánh với nghệ thuật Chăm.</p>",
+    "significanceHtml": "<p>Hiện vật góp phần tìm hiểu sự giao lưu trong tạo hình và trang trí. Các nhận định về nguồn ảnh hưởng cụ thể cần được kiểm chứng thêm từ tư liệu chuyên ngành.</p>",
+    "description": "Tiêu bản mô hình tháp gốm men trắng trang trí vũ nữ được chú thích trong nghiên cứu về dấu ấn văn hóa Chămpa. Hình vũ nữ được thể hiện trên mô hình kiến trúc bằng gốm men trắng. Bài nghiên cứu dùng hình tượng này khi đặt nghệ thuật Thăng Long trong đối sánh với nghệ thuật Chăm.",
+    "inscription": null,
+    "usage": null,
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mô hình tháp gốm men trắng có hình vũ nữ. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Hình vũ nữ được thể hiện trên mô hình kiến trúc bằng gốm men trắng. Bài nghiên cứu dùng hình tượng này khi đặt nghệ thuật Thăng Long trong đối sánh với nghệ thuật Chăm. Hiện vật góp phần tìm hiểu sự giao lưu trong tạo hình và trang trí. Các nhận định về nguồn ảnh hưởng cụ thể cần được kiểm chứng thêm từ tư liệu chuyên ngành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mô hình tháp gốm men trắng có hình vũ nữ | 18 Hoàng Diệu",
+    "seoDescription": "Tiêu bản mô hình tháp gốm men trắng trang trí vũ nữ được chú thích trong nghiên cứu về dấu ấn văn hóa Chămpa.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Dấu ấn văn hóa Chămpa ở Kinh thành Thăng Long",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2018",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3099/68854/dau-an-van-hoa-champa-o-kinh-thanh-thang-long.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chú thích hình chỉ đích danh địa điểm 18 Hoàng Diệu. Các giả thuyết giao lưu văn hóa cần diễn đạt có điều kiện."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "usage": "Chưa xác định công dụng cụ thể từ nguồn.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-CERAMIC",
+    "periodIds": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-CERAMIC"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0017",
+    "code": "HV-0017",
+    "name": "Cấu kiện đá trang trí hoa dây",
+    "slug": "cau-kien-da-trang-tri-hoa-day",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-STONE",
+    "periods": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-STONE"
+    ],
+    "datingText": "Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Cấu kiện đá có họa tiết hoa dây được ghi nhận bằng ảnh chú thích riêng tại 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Chi tiết chạm khắc thực vật trên bề mặt đá là tư liệu nghiên cứu trang trí kiến trúc. Nguồn đối chiếu hình ảnh với hoa dây trên kiến trúc Chăm, nhưng không cung cấp số hiệu tiêu bản.</p>",
+    "significanceHtml": "<p>So sánh các đề tài hoa văn cho phép tìm hiểu giao lưu thẩm mỹ và kỹ thuật điêu khắc trong không gian kinh thành.</p>",
+    "description": "Cấu kiện đá có họa tiết hoa dây được ghi nhận bằng ảnh chú thích riêng tại 18 Hoàng Diệu. Chi tiết chạm khắc thực vật trên bề mặt đá là tư liệu nghiên cứu trang trí kiến trúc. Nguồn đối chiếu hình ảnh với hoa dây trên kiến trúc Chăm, nhưng không cung cấp số hiệu tiêu bản.",
+    "inscription": null,
+    "usage": "Cấu kiện kiến trúc",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu cấu kiện đá trang trí hoa dây. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Chi tiết chạm khắc thực vật trên bề mặt đá là tư liệu nghiên cứu trang trí kiến trúc. Nguồn đối chiếu hình ảnh với hoa dây trên kiến trúc Chăm, nhưng không cung cấp số hiệu tiêu bản. So sánh các đề tài hoa văn cho phép tìm hiểu giao lưu thẩm mỹ và kỹ thuật điêu khắc trong không gian kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Cấu kiện đá trang trí hoa dây | 18 Hoàng Diệu",
+    "seoDescription": "Cấu kiện đá có họa tiết hoa dây được ghi nhận bằng ảnh chú thích riêng tại 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Dấu ấn văn hóa Chămpa ở Kinh thành Thăng Long",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2018",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3099/68854/dau-an-van-hoa-champa-o-kinh-thanh-thang-long.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chú thích hình chỉ đích danh địa điểm 18 Hoàng Diệu. Các giả thuyết giao lưu văn hóa cần diễn đạt có điều kiện."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-STONE",
+    "periodIds": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-STONE"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0018",
+    "code": "HV-0018",
+    "name": "Lá đề lệch trang trí rồng",
+    "slug": "la-de-lech-trang-tri-rong",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materials": [],
+    "datingText": "Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Tiêu bản lá đề lệch có hình rồng được ghi hình riêng tại khu khảo cổ 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Hoa văn rồng nằm trong hình dáng lá đề lệch. Bài nghiên cứu xem đây là một kiểu trang trí có thể đặt trong đối sánh nghệ thuật khu vực.</p>",
+    "significanceHtml": "<p>Hiện vật góp phần phân biệt các dạng trang trí mái và tìm hiểu cách thể hiện hình rồng trong nghệ thuật Đại Việt.</p>",
+    "description": "Tiêu bản lá đề lệch có hình rồng được ghi hình riêng tại khu khảo cổ 18 Hoàng Diệu. Hoa văn rồng nằm trong hình dáng lá đề lệch. Bài nghiên cứu xem đây là một kiểu trang trí có thể đặt trong đối sánh nghệ thuật khu vực.",
+    "inscription": null,
+    "usage": "Trang trí kiến trúc",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu lá đề lệch trang trí rồng. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Hoa văn rồng nằm trong hình dáng lá đề lệch. Bài nghiên cứu xem đây là một kiểu trang trí có thể đặt trong đối sánh nghệ thuật khu vực. Hiện vật góp phần phân biệt các dạng trang trí mái và tìm hiểu cách thể hiện hình rồng trong nghệ thuật Đại Việt. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Lá đề lệch trang trí rồng | 18 Hoàng Diệu",
+    "seoDescription": "Tiêu bản lá đề lệch có hình rồng được ghi hình riêng tại khu khảo cổ 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Dấu ấn văn hóa Chămpa ở Kinh thành Thăng Long",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2018",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3099/68854/dau-an-van-hoa-champa-o-kinh-thanh-thang-long.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chú thích hình chỉ đích danh địa điểm 18 Hoàng Diệu. Các giả thuyết giao lưu văn hóa cần diễn đạt có điều kiện."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0019",
+    "code": "HV-0019",
+    "name": "Mặt hổ phù đất nung",
+    "slug": "mat-ho-phu-dat-nung",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Hiện vật đất nung hình mặt hổ phù được chú thích riêng trong bài khảo cứu về nghệ thuật tạo hình tại Thăng Long.",
+    "bodyHtml": "<p>Khuôn mặt được cách điệu thành hoa văn kiến trúc. Bài nghiên cứu dùng hình hiện vật để đối chiếu với biểu tượng Kala trong nghệ thuật Chămpa.</p>",
+    "significanceHtml": "<p>Sự hiện diện của kiểu tạo hình linh thú cung cấp thêm căn cứ khảo sát mỹ thuật cung đình và sự giao lưu văn hóa.</p>",
+    "description": "Hiện vật đất nung hình mặt hổ phù được chú thích riêng trong bài khảo cứu về nghệ thuật tạo hình tại Thăng Long. Khuôn mặt được cách điệu thành hoa văn kiến trúc. Bài nghiên cứu dùng hình hiện vật để đối chiếu với biểu tượng Kala trong nghệ thuật Chămpa.",
+    "inscription": null,
+    "usage": "Trang trí kiến trúc",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mặt hổ phù đất nung. Tư liệu ghi niên đại: Giai đoạn Lý – Trần theo ngữ cảnh nghiên cứu. Khuôn mặt được cách điệu thành hoa văn kiến trúc. Bài nghiên cứu dùng hình hiện vật để đối chiếu với biểu tượng Kala trong nghệ thuật Chămpa. Sự hiện diện của kiểu tạo hình linh thú cung cấp thêm căn cứ khảo sát mỹ thuật cung đình và sự giao lưu văn hóa. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mặt hổ phù đất nung | 18 Hoàng Diệu",
+    "seoDescription": "Hiện vật đất nung hình mặt hổ phù được chú thích riêng trong bài khảo cứu về nghệ thuật tạo hình tại Thăng Long.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Dấu ấn văn hóa Chămpa ở Kinh thành Thăng Long",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2018",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3099/68854/dau-an-van-hoa-champa-o-kinh-thanh-thang-long.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chú thích hình chỉ đích danh địa điểm 18 Hoàng Diệu. Các giả thuyết giao lưu văn hóa cần diễn đạt có điều kiện."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-10"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0020",
+    "code": "HV-0020",
+    "name": "Mảnh đầu rồng thời Lý tại hố A11",
+    "slug": "manh-dau-rong-thoi-ly-tai-ho-a11",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-ROOF",
+    "periods": [
+      "PER-0002"
+    ],
+    "materials": [],
+    "datingText": "Thời Lý",
+    "dimensionsText": "Chiều cao phục nguyên 110 cm (không phải số đo phần gốc còn lại)",
+    "locationText": "Hố A11, khu A, 18 Hoàng Diệu",
+    "discoveryLocation": "Hố A11, khu A, 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Mảnh đầu rồng cỡ lớn ở hố A11 còn phần mào; chiều cao tượng được phục nguyên khoảng 110 cm.",
+    "bodyHtml": "<p>Tiêu bản là tư liệu về kiểu đầu rồng kiến trúc có quy mô lớn. Phần còn lại hiện biết là mào, do đó chiều cao được công bố thuộc hình thể phục nguyên.</p>",
+    "significanceHtml": "<p>Đối chiếu tiêu bản này với các đầu rồng thời Trần hỗ trợ nghiên cứu sự tiếp nối của truyền thống trang trí mái.</p>",
+    "description": "Mảnh đầu rồng cỡ lớn ở hố A11 còn phần mào; chiều cao tượng được phục nguyên khoảng 110 cm. Tiêu bản là tư liệu về kiểu đầu rồng kiến trúc có quy mô lớn. Phần còn lại hiện biết là mào, do đó chiều cao được công bố thuộc hình thể phục nguyên.",
+    "inscription": null,
+    "usage": "Trang trí kiến trúc",
+    "relic_ids": [
+      "DT-0003"
+    ],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu mảnh đầu rồng thời lý tại hố a11. Tư liệu ghi niên đại: Thời Lý. Tiêu bản là tư liệu về kiểu đầu rồng kiến trúc có quy mô lớn. Phần còn lại hiện biết là mào, do đó chiều cao được công bố thuộc hình thể phục nguyên. Đối chiếu tiêu bản này với các đầu rồng thời Trần hỗ trợ nghiên cứu sự tiếp nối của truyền thống trang trí mái. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Mảnh đầu rồng thời Lý tại hố A11 | 18 Hoàng Diệu",
+    "seoDescription": "Mảnh đầu rồng cỡ lớn ở hố A11 còn phần mào; chiều cao tượng được phục nguyên khoảng 110 cm.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trinh Nguyễn",
+        "title": "Bảo vật quốc gia: Đầu rồng thời Trần ở Hoàng thành Thăng Long",
+        "publisher": "Báo Thanh Niên",
+        "year": "2023",
+        "pages": null,
+        "url": "https://thanhnien.vn/bao-vat-quoc-gia-dau-rong-thoi-tran-o-hoang-thanh-thang-long-185230215132822417.htm",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-14"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-ROOF",
+    "periodIds": [
+      "PER-0002"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0021",
+    "code": "HV-0021",
+    "name": "Nhóm đầu ngói ống hình mặt linh thú thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-hinh-mat-linh-thu-thoi-dai-la",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-TILE",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thế kỷ VII–IX",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Đầu ngói ống trang trí linh thú thuộc hệ thống vật liệu kiến trúc được khai quật ở địa tầng Đại La.",
+    "bodyHtml": "<p>Trang trí nằm trên mặt đầu ngói, tạo điểm nhấn cho bề ngoài công trình lợp ngói. Loại hình này được ghi nhận trong nghiên cứu chuyên ngành về vật liệu kiến trúc tiền Thăng Long.</p>",
+    "significanceHtml": "<p>Sự xuất hiện của loại vật liệu chuyên biệt cho thấy trong giai đoạn trước thế kỷ XI đã có kỹ thuật xây dựng và trang trí mái đáng chú ý.</p>",
+    "description": "Đầu ngói ống trang trí linh thú thuộc hệ thống vật liệu kiến trúc được khai quật ở địa tầng Đại La. Trang trí nằm trên mặt đầu ngói, tạo điểm nhấn cho bề ngoài công trình lợp ngói. Loại hình này được ghi nhận trong nghiên cứu chuyên ngành về vật liệu kiến trúc tiền Thăng Long.",
+    "inscription": null,
+    "usage": "Lợp và trang trí diềm mái",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống hình mặt linh thú thời đại la. Tư liệu ghi niên đại: Thế kỷ VII–IX. Trang trí nằm trên mặt đầu ngói, tạo điểm nhấn cho bề ngoài công trình lợp ngói. Loại hình này được ghi nhận trong nghiên cứu chuyên ngành về vật liệu kiến trúc tiền Thăng Long. Sự xuất hiện của loại vật liệu chuyên biệt cho thấy trong giai đoạn trước thế kỷ XI đã có kỹ thuật xây dựng và trang trí mái đáng chú ý. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm đầu ngói ống hình mặt linh thú thời Đại La | 18 Hoàng Diệu",
+    "seoDescription": "Đầu ngói ống trang trí linh thú thuộc hệ thống vật liệu kiến trúc được khai quật ở địa tầng Đại La.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      },
+      {
+        "kind": "JOURNAL",
+        "authors": "Bùi Thị Thu Phương",
+        "title": "Vật liệu kiến trúc thời kỳ tiền Thăng Long ở Hoàng thành Thăng Long – Hà Nội qua kết quả khai quật khảo cổ",
+        "publisher": "Tạp chí Di sản văn hóa, số 2 (55)",
+        "year": "2016",
+        "pages": "31–34",
+        "url": "https://dsvh.gov.vn/Upload/files/5508_Vat%20lieu%20kien%20truc%20thoi%20ky%20tien%20Thang%20Long.pdf",
+        "accessedAt": "2026-12-19",
+        "note": "Bài chuyên ngành, trang 31–34. Nhận diện loại hình, chưa cung cấp số hiệu từng tiêu bản."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08",
+      "SRC-HV-09"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-TILE",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0022",
+    "code": "HV-0022",
+    "name": "Nhóm đầu ngói ống trang trí mặt hề thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-trang-tri-mat-he-thoi-dai-la",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-TILE",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [],
+    "datingText": "Thế kỷ VII–IX",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa Đại La tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa Đại La tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Loại đầu ngói ống trang trí mặt hề được ghi trong danh mục di vật thuộc lớp kiến trúc tiền Thăng Long.",
+    "bodyHtml": "<p>Bộ phận đầu ngói mang đồ án gương mặt cách điệu. Hiện chưa có số hiệu riêng hoặc hồ sơ đo vẽ của từng tiêu bản từ nguồn truy cập.</p>",
+    "significanceHtml": "<p>Đồ án cho thấy tính đa dạng trong nghệ thuật trang trí mái trước khi hình thành kinh đô Thăng Long.</p>",
+    "description": "Loại đầu ngói ống trang trí mặt hề được ghi trong danh mục di vật thuộc lớp kiến trúc tiền Thăng Long. Bộ phận đầu ngói mang đồ án gương mặt cách điệu. Hiện chưa có số hiệu riêng hoặc hồ sơ đo vẽ của từng tiêu bản từ nguồn truy cập.",
+    "inscription": null,
+    "usage": "Ngói lợp trang trí",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống trang trí mặt hề thời đại la. Tư liệu ghi niên đại: Thế kỷ VII–IX. Bộ phận đầu ngói mang đồ án gương mặt cách điệu. Hiện chưa có số hiệu riêng hoặc hồ sơ đo vẽ của từng tiêu bản từ nguồn truy cập. Đồ án cho thấy tính đa dạng trong nghệ thuật trang trí mái trước khi hình thành kinh đô Thăng Long. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm đầu ngói ống trang trí mặt hề thời Đại La | 18 Hoàng Diệu",
+    "seoDescription": "Loại đầu ngói ống trang trí mặt hề được ghi trong danh mục di vật thuộc lớp kiến trúc tiền Thăng Long.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Dùng để xác minh sự kiện, tự biên soạn nội dung; không sao chép ảnh hoặc toàn văn."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-08"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-TILE",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0023",
+    "code": "HV-0023",
+    "name": "Nhóm đầu ngói ống hoa sen thời Đại La",
+    "slug": "nhom-dau-ngoi-ong-hoa-sen-thoi-dai-la",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-TILE",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Đại La",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Loại đầu ngói ống trang trí hoa sen được ghi nhận trong lớp vật liệu kiến trúc trước thời Lý.",
+    "bodyHtml": "<p>Đầu ngói có họa tiết thực vật. Cùng với các loại hình mặt linh thú và vật liệu xây dựng khác, nó góp phần nhận diện kiến trúc đã từng tồn tại ở khu di tích.</p>",
+    "significanceHtml": "<p>Sự hiện diện của hoa sen trong vật liệu xây dựng là căn cứ khảo sát thẩm mỹ tiền Thăng Long và sự tiếp nối ở các giai đoạn sau.</p>",
+    "description": "Loại đầu ngói ống trang trí hoa sen được ghi nhận trong lớp vật liệu kiến trúc trước thời Lý. Đầu ngói có họa tiết thực vật. Cùng với các loại hình mặt linh thú và vật liệu xây dựng khác, nó góp phần nhận diện kiến trúc đã từng tồn tại ở khu di tích.",
+    "inscription": null,
+    "usage": "Lợp và trang trí mái",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm đầu ngói ống hoa sen thời đại la. Tư liệu ghi niên đại: Thời Đại La. Cùng với các loại hình mặt linh thú và vật liệu xây dựng khác, nó góp phần nhận diện kiến trúc đã từng tồn tại ở khu di tích. Sự hiện diện của hoa sen trong vật liệu xây dựng là căn cứ khảo sát thẩm mỹ tiền Thăng Long và sự tiếp nối ở các giai đoạn sau. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm đầu ngói ống hoa sen thời Đại La | 18 Hoàng Diệu",
+    "seoDescription": "Loại đầu ngói ống trang trí hoa sen được ghi nhận trong lớp vật liệu kiến trúc trước thời Lý.",
+    "references": [
+      {
+        "kind": "JOURNAL",
+        "authors": "Bùi Thị Thu Phương",
+        "title": "Vật liệu kiến trúc thời kỳ tiền Thăng Long ở Hoàng thành Thăng Long – Hà Nội qua kết quả khai quật khảo cổ",
+        "publisher": "Tạp chí Di sản văn hóa, số 2 (55)",
+        "year": "2016",
+        "pages": "31–34",
+        "url": "https://dsvh.gov.vn/Upload/files/5508_Vat%20lieu%20kien%20truc%20thoi%20ky%20tien%20Thang%20Long.pdf",
+        "accessedAt": "2026-12-19",
+        "note": "Bài chuyên ngành, trang 31–34. Nhận diện loại hình, chưa cung cấp số hiệu từng tiêu bản."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-TILE",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0024",
+    "code": "HV-0024",
+    "name": "Nhóm gạch lát hình cá sấu trong sóng nước thời Đại La",
+    "slug": "nhom-gach-lat-hinh-ca-sau-trong-song-nuoc-thoi-dai-la",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Đại La",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Gạch vuông có hình cá sấu giữa sóng nước, được ghi nhận trong khảo cứu vật liệu kiến trúc Đại La.",
+    "bodyHtml": "<p>Phần trang trí diễn tả cá sấu đang bơi, nổi lên giữa những lớp sóng. Hoa văn nằm trên một mặt viên gạch vuông.</p>",
+    "significanceHtml": "<p>Loại gạch này là tư liệu nghiên cứu nghệ thuật trang trí bề mặt các công trình kiến trúc trước thời Lý và ảnh hưởng văn hóa khu vực.</p>",
+    "description": "Gạch vuông có hình cá sấu giữa sóng nước, được ghi nhận trong khảo cứu vật liệu kiến trúc Đại La. Phần trang trí diễn tả cá sấu đang bơi, nổi lên giữa những lớp sóng. Hoa văn nằm trên một mặt viên gạch vuông.",
+    "inscription": null,
+    "usage": "Lát nền",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm gạch lát hình cá sấu trong sóng nước thời đại la. Tư liệu ghi niên đại: Thời Đại La. Phần trang trí diễn tả cá sấu đang bơi, nổi lên giữa những lớp sóng. Hoa văn nằm trên một mặt viên gạch vuông. Loại gạch này là tư liệu nghiên cứu nghệ thuật trang trí bề mặt các công trình kiến trúc trước thời Lý và ảnh hưởng văn hóa khu vực. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm gạch lát hình cá sấu trong sóng nước thời Đại La | 18 Hoàng Diệu",
+    "seoDescription": "Gạch vuông có hình cá sấu giữa sóng nước, được ghi nhận trong khảo cứu vật liệu kiến trúc Đại La.",
+    "references": [
+      {
+        "kind": "JOURNAL",
+        "authors": "Bùi Thị Thu Phương",
+        "title": "Vật liệu kiến trúc thời kỳ tiền Thăng Long ở Hoàng thành Thăng Long – Hà Nội qua kết quả khai quật khảo cổ",
+        "publisher": "Tạp chí Di sản văn hóa, số 2 (55)",
+        "year": "2016",
+        "pages": "31–34",
+        "url": "https://dsvh.gov.vn/Upload/files/5508_Vat%20lieu%20kien%20truc%20thoi%20ky%20tien%20Thang%20Long.pdf",
+        "accessedAt": "2026-12-19",
+        "note": "Bài chuyên ngành, trang 31–34. Nhận diện loại hình, chưa cung cấp số hiệu từng tiêu bản."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0025",
+    "code": "HV-0025",
+    "name": "Nhóm gạch lát hoa sen thời Đại La",
+    "slug": "nhom-gach-lat-hoa-sen-thoi-dai-la",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0001"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Đại La",
+    "dimensionsText": null,
+    "locationText": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "discoveryLocation": "Tầng văn hóa tiền Thăng Long tại 18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Gạch lát vuông trang trí bông sen nhìn trực diện, được xác nhận trong hệ vật liệu kiến trúc Đại La.",
+    "bodyHtml": "<p>Bông sen được tạo nổi với cánh dày, kết hợp các đường viền hình học. Đây là một dạng hoa văn trên gạch lát nền tại lớp khảo cổ tiền Thăng Long.</p>",
+    "significanceHtml": "<p>Hiện vật phản ánh sự chú trọng mỹ thuật trên vật liệu dùng ở kiến trúc và bổ sung dữ liệu so sánh với các thời kỳ về sau.</p>",
+    "description": "Gạch lát vuông trang trí bông sen nhìn trực diện, được xác nhận trong hệ vật liệu kiến trúc Đại La. Bông sen được tạo nổi với cánh dày, kết hợp các đường viền hình học. Đây là một dạng hoa văn trên gạch lát nền tại lớp khảo cổ tiền Thăng Long.",
+    "inscription": null,
+    "usage": "Lát nền",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm gạch lát hoa sen thời đại la. Tư liệu ghi niên đại: Thời Đại La. Bông sen được tạo nổi với cánh dày, kết hợp các đường viền hình học. Đây là một dạng hoa văn trên gạch lát nền tại lớp khảo cổ tiền Thăng Long. Hiện vật phản ánh sự chú trọng mỹ thuật trên vật liệu dùng ở kiến trúc và bổ sung dữ liệu so sánh với các thời kỳ về sau. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm gạch lát hoa sen thời Đại La | 18 Hoàng Diệu",
+    "seoDescription": "Gạch lát vuông trang trí bông sen nhìn trực diện, được xác nhận trong hệ vật liệu kiến trúc Đại La.",
+    "references": [
+      {
+        "kind": "JOURNAL",
+        "authors": "Bùi Thị Thu Phương",
+        "title": "Vật liệu kiến trúc thời kỳ tiền Thăng Long ở Hoàng thành Thăng Long – Hà Nội qua kết quả khai quật khảo cổ",
+        "publisher": "Tạp chí Di sản văn hóa, số 2 (55)",
+        "year": "2016",
+        "pages": "31–34",
+        "url": "https://dsvh.gov.vn/Upload/files/5508_Vat%20lieu%20kien%20truc%20thoi%20ky%20tien%20Thang%20Long.pdf",
+        "accessedAt": "2026-12-19",
+        "note": "Bài chuyên ngành, trang 31–34. Nhận diện loại hình, chưa cung cấp số hiệu từng tiêu bản."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-09"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0001"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0026",
+    "code": "HV-0026",
+    "name": "Gạch in chữ Tráng phong quân",
+    "slug": "gach-in-chu-trang-phong-quan",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Lê sơ",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Viên gạch in tên Tráng phong quân có chú thích ảnh tại 18 Hoàng Diệu trong nghiên cứu gạch chữ Hán thời Lê sơ.",
+    "bodyHtml": "<p>Minh văn được in trên vật liệu gạch. Hình 3 của bài chuyên ngành cho biết rõ địa điểm phát hiện của tiêu bản.</p>",
+    "significanceHtml": "<p>Tên đơn vị quân đội lưu lại trên vật liệu là nguồn tư liệu khảo cổ về cách tổ chức nhân lực xây dựng thời Lê sơ.</p>",
+    "description": "Viên gạch in tên Tráng phong quân có chú thích ảnh tại 18 Hoàng Diệu trong nghiên cứu gạch chữ Hán thời Lê sơ. Minh văn được in trên vật liệu gạch. Hình 3 của bài chuyên ngành cho biết rõ địa điểm phát hiện của tiêu bản.",
+    "inscription": "壮鋒軍 (Tráng phong quân)",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu gạch in chữ tráng phong quân. Tư liệu ghi niên đại: Thời Lê sơ. Hình 3 của bài chuyên ngành cho biết rõ địa điểm phát hiện của tiêu bản. Tên đơn vị quân đội lưu lại trên vật liệu là nguồn tư liệu khảo cổ về cách tổ chức nhân lực xây dựng thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Gạch in chữ Tráng phong quân | 18 Hoàng Diệu",
+    "seoDescription": "Viên gạch in tên Tráng phong quân có chú thích ảnh tại 18 Hoàng Diệu trong nghiên cứu gạch chữ Hán thời Lê sơ.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Gạch chữ Hán thời Lê sơ ở Kinh đô Thăng Long",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/gach-chu-han-thoi-le-so-o-kinh-do-thang-long-563090",
+        "accessedAt": "2026-12-19",
+        "note": "Bài nghiên cứu chỉ rõ chú thích hình 3, 6 và phần gạch mang phiên hiệu đội quân, đơn vị biên chế ở 18 Hoàng Diệu."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "Tiêu bản ảnh hình 3",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0027",
+    "code": "HV-0027",
+    "name": "Gạch in chữ Dương Vũ quân",
+    "slug": "gach-in-chu-duong-vu-quan",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Lê sơ",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Viên gạch mang chữ Dương Vũ quân, được công bố bằng ảnh minh họa xác định địa điểm 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Minh văn trên gạch gắn với phiên hiệu quân đội thuộc vệ Bình Sơn. Tư liệu khảo cứu phân loại gạch này cùng nhóm gạch quân đội ngoại đạo.</p>",
+    "significanceHtml": "<p>Hiện vật có giá trị khi nghiên cứu sự tham gia của các đơn vị quân đội và nguồn cung ứng vật liệu phục vụ xây dựng.</p>",
+    "description": "Viên gạch mang chữ Dương Vũ quân, được công bố bằng ảnh minh họa xác định địa điểm 18 Hoàng Diệu. Minh văn trên gạch gắn với phiên hiệu quân đội thuộc vệ Bình Sơn. Tư liệu khảo cứu phân loại gạch này cùng nhóm gạch quân đội ngoại đạo.",
+    "inscription": "揚武軍 (Dương Vũ quân)",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu gạch in chữ dương vũ quân. Tư liệu ghi niên đại: Thời Lê sơ. Minh văn trên gạch gắn với phiên hiệu quân đội thuộc vệ Bình Sơn. Tư liệu khảo cứu phân loại gạch này cùng nhóm gạch quân đội ngoại đạo. Hiện vật có giá trị khi nghiên cứu sự tham gia của các đơn vị quân đội và nguồn cung ứng vật liệu phục vụ xây dựng. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Gạch in chữ Dương Vũ quân | 18 Hoàng Diệu",
+    "seoDescription": "Viên gạch mang chữ Dương Vũ quân, được công bố bằng ảnh minh họa xác định địa điểm 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Gạch chữ Hán thời Lê sơ ở Kinh đô Thăng Long",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/gach-chu-han-thoi-le-so-o-kinh-do-thang-long-563090",
+        "accessedAt": "2026-12-19",
+        "note": "Bài nghiên cứu chỉ rõ chú thích hình 3, 6 và phần gạch mang phiên hiệu đội quân, đơn vị biên chế ở 18 Hoàng Diệu."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": "Tiêu bản ảnh hình 6",
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0028",
+    "code": "HV-0028",
+    "name": "Gạch khắc chữ Thiết Cương ngũ ngũ",
+    "slug": "gach-khac-chu-thiet-cuong-ngu-ngu",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Lê sơ",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Viên gạch khắc chữ Thiết Cương ngũ ngũ, minh văn liên quan biên chế đơn vị quân đội thời Lê sơ.",
+    "bodyHtml": "<p>Chữ được khắc trực tiếp bằng tay trên gạch. Theo nghiên cứu chuyên ngành, minh văn thể hiện một cấp biên chế nhỏ trong quân đội.</p>",
+    "significanceHtml": "<p>Dấu tích văn tự bổ sung thông tin cụ thể về cách tổ chức và huy động nhân lực trong xã hội thời Lê sơ.</p>",
+    "description": "Viên gạch khắc chữ Thiết Cương ngũ ngũ, minh văn liên quan biên chế đơn vị quân đội thời Lê sơ. Chữ được khắc trực tiếp bằng tay trên gạch. Theo nghiên cứu chuyên ngành, minh văn thể hiện một cấp biên chế nhỏ trong quân đội.",
+    "inscription": "鉄剛五伍 (Thiết Cương ngũ ngũ)",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu gạch khắc chữ thiết cương ngũ ngũ. Tư liệu ghi niên đại: Thời Lê sơ. Chữ được khắc trực tiếp bằng tay trên gạch. Theo nghiên cứu chuyên ngành, minh văn thể hiện một cấp biên chế nhỏ trong quân đội. Dấu tích văn tự bổ sung thông tin cụ thể về cách tổ chức và huy động nhân lực trong xã hội thời Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Gạch khắc chữ Thiết Cương ngũ ngũ | 18 Hoàng Diệu",
+    "seoDescription": "Viên gạch khắc chữ Thiết Cương ngũ ngũ, minh văn liên quan biên chế đơn vị quân đội thời Lê sơ.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Gạch chữ Hán thời Lê sơ ở Kinh đô Thăng Long",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/gach-chu-han-thoi-le-so-o-kinh-do-thang-long-563090",
+        "accessedAt": "2026-12-19",
+        "note": "Bài nghiên cứu chỉ rõ chú thích hình 3, 6 và phần gạch mang phiên hiệu đội quân, đơn vị biên chế ở 18 Hoàng Diệu."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "OBJECT",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": null,
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0029",
+    "code": "HV-0029",
+    "name": "Nhóm gạch in chữ Sùng Uy quân",
+    "slug": "nhom-gach-in-chu-sung-uy-quan",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Lê sơ",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Gạch mang tên Sùng Uy quân thuộc nhóm hiện vật chữ Hán của các đơn vị quân đội ngoại đạo được ghi nhận tại 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Tên ghi trên gạch được bài chuyên ngành giải thích liên quan tới đơn vị thuộc vệ Lưu Thủ, đô ty Thanh Hóa. Số hiệu tiêu bản và kích cỡ cụ thể chưa được công bố ở đoạn mô tả.</p>",
+    "significanceHtml": "<p>Minh văn góp phần phục dựng các mối liên hệ giữa lực lượng xây dựng tại kinh thành và đơn vị quân sự địa phương.</p>",
+    "description": "Gạch mang tên Sùng Uy quân thuộc nhóm hiện vật chữ Hán của các đơn vị quân đội ngoại đạo được ghi nhận tại 18 Hoàng Diệu. Tên ghi trên gạch được bài chuyên ngành giải thích liên quan tới đơn vị thuộc vệ Lưu Thủ, đô ty Thanh Hóa. Số hiệu tiêu bản và kích cỡ cụ thể chưa được công bố ở đoạn mô tả.",
+    "inscription": "崇威軍 (Sùng Uy quân)",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm gạch in chữ sùng uy quân. Tư liệu ghi niên đại: Thời Lê sơ. Tên ghi trên gạch được bài chuyên ngành giải thích liên quan tới đơn vị thuộc vệ Lưu Thủ, đô ty Thanh Hóa. Số hiệu tiêu bản và kích cỡ cụ thể chưa được công bố ở đoạn mô tả. Minh văn góp phần phục dựng các mối liên hệ giữa lực lượng xây dựng tại kinh thành và đơn vị quân sự địa phương. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm gạch in chữ Sùng Uy quân | 18 Hoàng Diệu",
+    "seoDescription": "Gạch mang tên Sùng Uy quân thuộc nhóm hiện vật chữ Hán của các đơn vị quân đội ngoại đạo được ghi nhận tại 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Gạch chữ Hán thời Lê sơ ở Kinh đô Thăng Long",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/gach-chu-han-thoi-le-so-o-kinh-do-thang-long-563090",
+        "accessedAt": "2026-12-19",
+        "note": "Bài nghiên cứu chỉ rõ chú thích hình 3, 6 và phần gạch mang phiên hiệu đội quân, đơn vị biên chế ở 18 Hoàng Diệu."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0030",
+    "code": "HV-0030",
+    "name": "Nhóm gạch in chữ Hùng Tiệp",
+    "slug": "nhom-gach-in-chu-hung-tiep",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-BRICK",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "datingText": "Thời Lê sơ",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Gạch có minh văn Hùng Tiệp được xác nhận trong nhóm gạch quân đội ngoại đạo phát hiện tại 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Theo bài nghiên cứu, minh văn có liên quan đơn vị thuộc vệ Tĩnh Tây tại đô ty Tuyên Quang. Nguồn chưa xác định số hiệu kiểm kê của viên gạch cụ thể.</p>",
+    "significanceHtml": "<p>Thông tin này bổ sung dữ liệu về tổ chức quân đội và sự cung ứng vật liệu kiến trúc trong giai đoạn Lê sơ.</p>",
+    "description": "Gạch có minh văn Hùng Tiệp được xác nhận trong nhóm gạch quân đội ngoại đạo phát hiện tại 18 Hoàng Diệu. Theo bài nghiên cứu, minh văn có liên quan đơn vị thuộc vệ Tĩnh Tây tại đô ty Tuyên Quang. Nguồn chưa xác định số hiệu kiểm kê của viên gạch cụ thể.",
+    "inscription": "雄捷 (Hùng Tiệp)",
+    "usage": "Vật liệu xây dựng",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm gạch in chữ hùng tiệp. Tư liệu ghi niên đại: Thời Lê sơ. Theo bài nghiên cứu, minh văn có liên quan đơn vị thuộc vệ Tĩnh Tây tại đô ty Tuyên Quang. Nguồn chưa xác định số hiệu kiểm kê của viên gạch cụ thể. Thông tin này bổ sung dữ liệu về tổ chức quân đội và sự cung ứng vật liệu kiến trúc trong giai đoạn Lê sơ. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm gạch in chữ Hùng Tiệp | 18 Hoàng Diệu",
+    "seoDescription": "Gạch có minh văn Hùng Tiệp được xác nhận trong nhóm gạch quân đội ngoại đạo phát hiện tại 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Gạch chữ Hán thời Lê sơ ở Kinh đô Thăng Long",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/bai-nghien-cuu-khxh/gach-chu-han-thoi-le-so-o-kinh-do-thang-long-563090",
+        "accessedAt": "2026-12-19",
+        "note": "Bài nghiên cứu chỉ rõ chú thích hình 3, 6 và phần gạch mang phiên hiệu đội quân, đơn vị biên chế ở 18 Hoàng Diệu."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-11"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-BRICK",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [
+      "CAT-MAT-TERRACOTTA"
+    ],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0031",
+    "code": "HV-0031",
+    "name": "Nhóm mảnh khuôn in hoa văn gốm hình rồng",
+    "slug": "nhom-manh-khuon-in-hoa-van-gom-hinh-rong",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-MOLD",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [],
+    "datingText": "Thời Lê sơ theo đối chiếu dòng gốm văn in",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Mảnh khuôn in hình rồng được nghiên cứu như một dấu tích của quá trình sản xuất gốm men trắng văn in tại kinh thành.",
+    "bodyHtml": "<p>Các mảnh khuôn mang họa tiết rồng xuất hiện cùng nhóm đồ gốm men trắng văn in. Đây là loại vật liệu khảo cổ liên quan trực tiếp đến công đoạn tạo hoa văn.</p>",
+    "significanceHtml": "<p>Nhóm mảnh khuôn giúp tìm hiểu quá trình chế tác đồ gốm cung đình, đồng thời là bằng chứng về hoạt động sản xuất tại kinh thành.</p>",
+    "description": "Mảnh khuôn in hình rồng được nghiên cứu như một dấu tích của quá trình sản xuất gốm men trắng văn in tại kinh thành. Các mảnh khuôn mang họa tiết rồng xuất hiện cùng nhóm đồ gốm men trắng văn in. Đây là loại vật liệu khảo cổ liên quan trực tiếp đến công đoạn tạo hoa văn.",
+    "inscription": null,
+    "usage": "Tạo hoa văn trên cốt gốm",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm mảnh khuôn in hoa văn gốm hình rồng. Tư liệu ghi niên đại: Thời Lê sơ theo đối chiếu dòng gốm văn in. Các mảnh khuôn mang họa tiết rồng xuất hiện cùng nhóm đồ gốm men trắng văn in. Đây là loại vật liệu khảo cổ liên quan trực tiếp đến công đoạn tạo hoa văn. Nhóm mảnh khuôn giúp tìm hiểu quá trình chế tác đồ gốm cung đình, đồng thời là bằng chứng về hoạt động sản xuất tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm mảnh khuôn in hoa văn gốm hình rồng | 18 Hoàng Diệu",
+    "seoDescription": "Mảnh khuôn in hình rồng được nghiên cứu như một dấu tích của quá trình sản xuất gốm men trắng văn in tại kinh thành.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Đồ gốm văn in tàu cổ Cù Lao Chàm lưu giữ tại Bảo tàng Lịch sử quốc gia",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2021",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3101/72576/djo-gom-van-in-tau-co-cu-lao-cham-luu-giu-tai-bao-tang-lich-su-quoc-gia.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chỉใช้ đoạn đối chiếu riêng hiện vật 18 Hoàng Diệu; không đưa hiện vật tàu Cù Lao Chàm vào dự án."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-15"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-MOLD",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  },
+  {
+    "id": "HV-0032",
+    "code": "HV-0032",
+    "name": "Nhóm mảnh khuôn in hoa văn sóng nước",
+    "slug": "nhom-manh-khuon-in-hoa-van-song-nuoc",
+    "nameEn": null,
+    "altNames": [],
+    "type": "CAT-AT-MOLD",
+    "periods": [
+      "PER-0004"
+    ],
+    "materials": [],
+    "datingText": "Thời Lê sơ theo đối chiếu dòng gốm văn in",
+    "dimensionsText": null,
+    "locationText": "18 Hoàng Diệu",
+    "discoveryLocation": "18 Hoàng Diệu",
+    "origin": null,
+    "summary": "Những mảnh khuôn in họa tiết sóng nước được ghi nhận trong khảo cứu về dòng gốm men trắng văn in tại 18 Hoàng Diệu.",
+    "bodyHtml": "<p>Khuôn là dụng cụ để tạo các họa tiết trên cốt gốm trước công đoạn tráng men. Nguồn chuyên ngành nhận diện hình sóng nước bên cạnh các mảnh khuôn hình rồng.</p>",
+    "significanceHtml": "<p>Dấu vết dụng cụ sản xuất giúp nghiên cứu kỹ thuật tạo hoa văn và sự tổ chức nghề thủ công tại kinh thành.</p>",
+    "description": "Những mảnh khuôn in họa tiết sóng nước được ghi nhận trong khảo cứu về dòng gốm men trắng văn in tại 18 Hoàng Diệu. Khuôn là dụng cụ để tạo các họa tiết trên cốt gốm trước công đoạn tráng men. Nguồn chuyên ngành nhận diện hình sóng nước bên cạnh các mảnh khuôn hình rồng.",
+    "inscription": null,
+    "usage": "Tạo hoa văn trên cốt gốm",
+    "relic_ids": [],
+    "article_ids": [],
+    "cover": null,
+    "gallery": [],
+    "media_ids": [],
+    "audio": null,
+    "audioTranscript": "Mời bạn cùng tìm hiểu nhóm mảnh khuôn in hoa văn sóng nước. Tư liệu ghi niên đại: Thời Lê sơ theo đối chiếu dòng gốm văn in. Khuôn là dụng cụ để tạo các họa tiết trên cốt gốm trước công đoạn tráng men. Nguồn chuyên ngành nhận diện hình sóng nước bên cạnh các mảnh khuôn hình rồng. Dấu vết dụng cụ sản xuất giúp nghiên cứu kỹ thuật tạo hoa văn và sự tổ chức nghề thủ công tại kinh thành. Hãy chú ý những chi tiết tạo hình và vật liệu khi xem hiện vật. Bạn có thể đối chiếu niên đại, nguồn phát hiện và tài liệu tham khảo ở trang chi tiết.",
+    "seoTitle": "Nhóm mảnh khuôn in hoa văn sóng nước | 18 Hoàng Diệu",
+    "seoDescription": "Những mảnh khuôn in họa tiết sóng nước được ghi nhận trong khảo cứu về dòng gốm men trắng văn in tại 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử quốc gia",
+        "title": "Đồ gốm văn in tàu cổ Cù Lao Chàm lưu giữ tại Bảo tàng Lịch sử quốc gia",
+        "publisher": "Bảo tàng Lịch sử quốc gia",
+        "year": "2021",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3101/72576/djo-gom-van-in-tau-co-cu-lao-cham-luu-giu-tai-bao-tang-lich-su-quoc-gia.html",
+        "accessedAt": "2026-12-19",
+        "note": "Chỉใช้ đoạn đối chiếu riêng hiện vật 18 Hoàng Diệu; không đưa hiện vật tàu Cù Lao Chàm vào dự án."
+      }
+    ],
+    "source_ids": [
+      "SRC-HV-15"
+    ],
+    "language": "vi",
+    "status": "DRAFT",
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "rights": "REUSABLE",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "metadata": {
+      "record_scope": "TYPE_GROUP",
+      "source_identity": null,
+      "collection_count": null,
+      "missing_fields": {
+        "cover": "Chưa có tệp ảnh đúng đối tượng có căn cứ quyền tái sử dụng.",
+        "audio": "Chưa có file audio được phép sử dụng.",
+        "dimensionsText": "Nguồn truy cập chưa cung cấp số đo đủ tin cậy cho tiêu bản này.",
+        "materials": "Chưa xác định được chất liệu chính xác từ mô tả nguồn.",
+        "relic_ids": "Không có căn cứ liên kết với một POI cụ thể trong sơ đồ.",
+        "source_identity": "Chưa công bố định danh kiểm kê/tiêu bản; mã HV do dự án cấp.",
+        "nameEn": "Chưa có tên tiếng Anh đã đối chiếu.",
+        "inscription": "Nguồn không ghi nhận minh văn riêng.",
+        "origin": "Chưa xác định cơ sở sản xuất."
+      },
+      "scope_note": "Nhóm loại hình đã được xác nhận tại 18 Hoàng Diệu, chưa định danh từng cá thể.",
+      "initial_audio_transcript": null
+    },
+    "coverMediaId": null,
+    "typeId": "CAT-AT-MOLD",
+    "periodIds": [
+      "PER-0004"
+    ],
+    "materialIds": [],
+    "audioMediaId": null
+  }
+]

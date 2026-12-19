@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "osm-way-696389287",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8380875,
+              21.0366882
+            ],
+            [
+              105.8380218,
+              21.0366379
+            ],
+            [
+              105.8380135,
+              21.036559
+            ],
+            [
+              105.8380674,
+              21.0364977
+            ],
+            [
+              105.838152,
+              21.0364899
+            ],
+            [
+              105.8382177,
+              21.0365402
+            ],
+            [
+              105.838226,
+              21.0366191
+            ],
+            [
+              105.8381721,
+              21.0366805
+            ],
+            [
+              105.8380875,
+              21.0366882
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "osm-way-696389287",
+        "name": "Di tích nhà bát giác",
+        "category": "Archaeological Remains",
+        "source_id": "GEO-01",
+        "osm_id": 696389287,
+        "osm_type": "way",
+        "osm_version": 10,
+        "osm_timestamp": "2026-05-08T19:19:45Z",
+        "tags": {
+          "archaeological_site": "shelter",
+          "historic": "archaeological_site",
+          "historic:civilization": "vietnamese",
+          "name": "Di tích nhà bát giác",
+          "ruins": "yes"
+        },
+        "existence_confidence": "CORROBORATED",
+        "geometry_confidence": "ESTIMATED",
+        "geometry_basis": "OSM mapped geometry; survey accuracy unknown",
+        "height_m": null,
+        "height_confidence": "UNKNOWN",
+        "public_access": "UNKNOWN",
+        "license": "ODbL-1.0",
+        "area_m2": 374.3,
+        "perimeter_m": 70.4,
+        "axes_bbox_m": [
+          22.0,
+          21.9
+        ],
+        "oriented_bbox_m": [
+          21.3,
+          21.2
+        ],
+        "long_axis_bearing_grid_deg": 95.3
+      }
+    }
+  ]
+}

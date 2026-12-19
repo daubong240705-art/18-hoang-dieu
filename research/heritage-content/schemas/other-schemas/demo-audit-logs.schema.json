@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nhật ký demo",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "is_mock": {
+      "const": true
+    },
+    "data_type": {
+      "const": "SYNTHETIC"
+    },
+    "actor_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "id",
+    "is_mock",
+    "data_type",
+    "actor_id",
+    "action",
+    "target_id",
+    "at"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source_id": "GEO-01",
+  "osm_way": 1559808651,
+  "osm_version": 2,
+  "area_m2": 44835.8,
+  "perimeter_m": 983.1,
+  "bounds_wgs84_lonlat": [
+    105.8369231,
+    21.036356,
+    105.8395362,
+    21.0387575
+  ],
+  "width_east_m": 271.2,
+  "length_north_m": 264.6,
+  "origin": {
+    "method": "UTM polygon area centroid",
+    "crs": "EPSG:32648",
+    "easting_m": 587113.5473902894,
+    "northing_m": 2326544.6181093706,
+    "longitude": 105.8383921414358,
+    "latitude": 21.037662039327994,
+    "vertical_reference": null,
+    "grid_convergence_deg": 0.3009863462191327
+  },
+  "bounds_local_xy_m": [
+    -152.72,
+    -144.09,
+    118.47,
+    120.56
+  ],
+  "geometry_confidence": "ESTIMATED",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "feature_count": 89,
+  "building_footprint_count": 13,
+  "counts_by_category": {
+    "Archaeological Remains": 1,
+    "Architecture": 15,
+    "Decorative Objects": 6,
+    "Fences and Railings": 9,
+    "Roof Structures": 2,
+    "Signage": 2,
+    "Vegetation": 20,
+    "Walkways": 34
+  },
+  "dsm": {
+    "sample_count": 47,
+    "minimum_m": 4.720455169677734,
+    "maximum_m": 17.455379486083984,
+    "median_m": 11.731237411499023,
+    "resolution_deg": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "source_crs": "EPSG:4326",
+    "vertical_datum": "EGM2008 orthometric heights (Copernicus product metadata)",
+    "meaning": "DSM includes vegetation, roofs and infrastructure; not a site DTM",
+    "confidence": "ESTIMATED",
+    "source_id": "GEO-02",
+    "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+  },
+  "walkway_total_centerline_m": 1873.4,
+  "raised_path_count": 9,
+  "raised_path_total_centerline_m": 403.0
+}

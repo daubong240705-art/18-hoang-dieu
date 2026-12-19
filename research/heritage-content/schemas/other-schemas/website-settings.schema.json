@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thiết lập website",
+  "type": "object",
+  "properties": {
+    "siteName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "defaultLanguage": {
+      "const": "vi"
+    },
+    "timezone": {
+      "const": "Asia/Ho_Chi_Minh"
+    },
+    "reviewRequired": {
+      "type": "boolean"
+    },
+    "publicBaseUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https?://"
+    },
+    "ai": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "siteName",
+    "defaultLanguage",
+    "timezone",
+    "reviewRequired",
+    "publicBaseUrl",
+    "ai",
+    "seo"
+  ]
+}

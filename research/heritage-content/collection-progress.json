@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-19",
+  "phase": "DELIVERED_PARTIAL",
+  "audit": {
+    "status": "DONE",
+    "next": null
+  },
+  "groups": {
+    "site": {
+      "target": 1,
+      "discovered": 1,
+      "collected": 1,
+      "verified": 1,
+      "publishable": 1,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Bổ sung ảnh tổng quan và kiểm tra bản dịch; hiện có ảnh đại diện và gallery."
+    },
+    "relics": {
+      "target": "10–20",
+      "discovered": 18,
+      "collected": 18,
+      "verified": 16,
+      "publishable": 14,
+      "missing_image": 17,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Thiếu ảnh riêng cho từng điểm; 4 bản ghi nháp cần xác nhận thêm; đo thực địa."
+    },
+    "artifacts": {
+      "target": "30–50",
+      "discovered": 32,
+      "collected": 32,
+      "verified": 32,
+      "publishable": 32,
+      "missing_image": 32,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Thiếu ảnh đúng tiêu bản có quyền sử dụng, kích thước và định danh kiểm kê ở nhiều bản ghi."
+    },
+    "periods": {
+      "target": "Theo chứng cứ",
+      "discovered": 9,
+      "collected": 9,
+      "verified": 8,
+      "publishable": 8,
+      "missing_image": 9,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Đối chiếu lớp Đinh–Tiền Lê và bổ sung ảnh theo thời kỳ."
+    },
+    "timeline": {
+      "target": "15–25",
+      "discovered": 20,
+      "collected": 20,
+      "verified": 20,
+      "publishable": 20,
+      "missing_image": 20,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Bổ sung ảnh được cấp phép cho các mốc."
+    },
+    "articles": {
+      "target": "12–20",
+      "discovered": 12,
+      "collected": 12,
+      "verified": 12,
+      "publishable": 12,
+      "missing_image": 5,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Bổ sung ảnh đúng chủ đề cho bài chưa có ảnh."
+    },
+    "media": {
+      "target": "15–30 tổng quan, 30–80 di tích, 60–150 hiện vật",
+      "discovered": 54,
+      "collected": 54,
+      "verified": 11,
+      "publishable": 11,
+      "missing_image": 43,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Còn 43 mục metadata chưa có tệp; 1 ảnh có giấy phép cần tải/kiểm tra, các ảnh khác cần quyền hoặc xác minh. Ảnh Commons còn bị giới hạn tải 429."
+    },
+    "visitor": {
+      "target": "Mục xác minh được",
+      "discovered": 20,
+      "collected": 20,
+      "verified": 9,
+      "publishable": 9,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Cần xác nhận trực tiếp 11 mục: giờ, vé, lối vào, tiện ích, tiếp cận và quy định riêng."
+    },
+    "faq": {
+      "target": "40–60",
+      "discovered": 47,
+      "collected": 47,
+      "verified": 40,
+      "publishable": 31,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "16 FAQ giữ nháp vì thiếu căn cứ hiện hành hoặc thuộc thiết kế/demo."
+    },
+    "map": {
+      "target": "8 anchor đã có",
+      "discovered": 8,
+      "collected": 8,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "8 tọa độ ứng viên giữ ẩn, 10 POI chưa có marker. Cần xác nhận vị trí thực địa."
+    },
+    "homepage": {
+      "target": "3–5 banner",
+      "discovered": 4,
+      "collected": 4,
+      "verified": 4,
+      "publishable": 4,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "narration": {
+      "target": "Mỗi đối tượng đủ căn cứ",
+      "discovered": 46,
+      "collected": 46,
+      "verified": 46,
+      "publishable": 46,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Cần thu âm hợp lệ hoặc giọng tiếng Việt phù hợp. Hiện 0 file audio."
+    },
+    "qr": {
+      "target": "1 mã/đối tượng",
+      "discovered": 50,
+      "collected": 50,
+      "verified": 50,
+      "publishable": 46,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Chờ BASE_URL để tạo file PNG."
+    },
+    "knowledge": {
+      "target": "Từ CMS và tài liệu phù hợp",
+      "discovered": 111,
+      "collected": 111,
+      "verified": 111,
+      "publishable": 111,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Nguồn CMS chỉ kích hoạt chỉ mục khi nội dung thực tế PUBLISHED; chưa ingest/embedding."
+    },
+    "ai_evaluation": {
+      "target": "60–100",
+      "discovered": 75,
+      "collected": 75,
+      "verified": 75,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Bộ kỳ vọng kiểm thử cục bộ; chưa chạy qua chatbot thật vì chưa cấu hình model."
+    },
+    "demo": {
+      "target": "20–30 phản hồi, 20–30 chat, 30–90 ngày, 50–100 audit",
+      "discovered": 3723,
+      "collected": 3723,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Đã có đủ nhóm dữ liệu vận hành; thiếu audio_play do chưa có tệp âm thanh."
+    },
+    "validation": {
+      "target": "32 schema, toàn bộ quan hệ và tệp",
+      "discovered": 32,
+      "collected": 32,
+      "verified": 32,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null,
+      "checks": {
+        "duplicate": 111,
+        "schema": 5210,
+        "file": 779,
+        "foreign": 11125,
+        "map": 44,
+        "qr": 192,
+        "relation": 34,
+        "rights": 894,
+        "package": 4,
+        "privacy": 2
+      },
+      "errors": 0
+    },
+    "sources": {
+      "target": "Nguồn theo đối tượng",
+      "discovered": 86,
+      "collected": 86,
+      "verified": 85,
+      "publishable": 12,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "categories": {
+      "target": "6 loại danh mục",
+      "discovered": 45,
+      "collected": 45,
+      "verified": 44,
+      "publishable": 44,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Một danh mục thời kỳ còn ước lượng, chỉ dùng nháp."
+    },
+    "search": {
+      "target": "Mỗi thực thể và danh mục",
+      "discovered": 107,
+      "collected": 107,
+      "verified": 107,
+      "publishable": 102,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": "Chỉ mục công khai lọc các đối tượng đủ điều kiện; 107 mục trong demo."
+    },
+    "demo_admins": {
+      "target": "2 vai trò",
+      "discovered": 3,
+      "collected": 3,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "demo_feedbacks": {
+      "target": "20–30",
+      "discovered": 24,
+      "collected": 24,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "demo_ai_sessions": {
+      "target": "20–30",
+      "discovered": 24,
+      "collected": 24,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "demo_analytics": {
+      "target": "60 ngày",
+      "discovered": 3598,
+      "collected": 3598,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "PARTIAL",
+      "next": "Chưa giả lập audio_play khi chưa có tệp audio."
+    },
+    "demo_audit": {
+      "target": "50–100",
+      "discovered": 72,
+      "collected": 72,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    },
+    "demo_roles": {
+      "target": "2 vai trò",
+      "discovered": 2,
+      "collected": 2,
+      "verified": 0,
+      "publishable": 0,
+      "missing_image": 0,
+      "missing_source": 0,
+      "status": "DONE",
+      "next": null
+    }
+  },
+  "checkpoints": [
+    "sources/relic-progress.json",
+    "sources/article-visit-progress.json",
+    "reports/validation-results.json"
+  ],
+  "next": "Bộ bàn giao đã kiểm định PASS. Lượt sau chỉ bổ sung ảnh đúng tiêu bản/quyền và MED-0011, xác minh thực địa và tham quan, ghi âm, BASE_URL, model; cập nhật checkpoint từng nhóm trước khi chạy package_delivery.py, validate.py, build_reports.py."
+}

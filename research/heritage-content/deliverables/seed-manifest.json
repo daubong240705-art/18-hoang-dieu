@@ -1,0 +1,144 @@
+{
+  "version": "1.0",
+  "date": "2026-12-19",
+  "uuid_namespace": "76c25574-1c86-58a0-a041-c122ed6acd54",
+  "id_map": "deliverables/id-map.json",
+  "seed_payloads": "deliverables/seed-payloads.json",
+  "demo_dataset": "deliverables/demo-dataset.json",
+  "publishable_dataset": "deliverables/publishable-dataset.json",
+  "admin_password_env": [
+    "DEMO_ADMIN_PASSWORD",
+    "DEMO_EDITOR_PASSWORD"
+  ],
+  "sequence_rules": {
+    "relic_code_seq": 18,
+    "artifact_max_code": 32
+  },
+  "groups": [
+    {
+      "step": 1,
+      "datasets": [
+        "categories",
+        "historical-periods",
+        "tags"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 2,
+      "datasets": [
+        "media-assets"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 3,
+      "datasets": [
+        "relics"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 4,
+      "datasets": [
+        "artifacts"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 5,
+      "datasets": [
+        "relic_artifacts"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 6,
+      "datasets": [
+        "articles",
+        "timeline-events",
+        "media-relations"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 7,
+      "datasets": [
+        "map-config",
+        "map-markers",
+        "spatial-content-mapping"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 8,
+      "datasets": [
+        "qr-codes"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 9,
+      "datasets": [
+        "homepage",
+        "banners",
+        "website-settings",
+        "visitor-information"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 10,
+      "datasets": [
+        "knowledge-documents",
+        "faqs",
+        "narration-scripts"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    },
+    {
+      "step": 11,
+      "datasets": [
+        "demo-admins",
+        "demo-roles",
+        "demo-feedbacks",
+        "demo-analytics-events",
+        "demo-audit-logs",
+        "demo-ai-sessions"
+      ],
+      "mode": "UPSERT_BY_STABLE_UUID_OR_BUSINESS_CODE"
+    }
+  ],
+  "counts": {
+    "ai-evaluation-dataset": 75,
+    "articles": 12,
+    "artifacts": 32,
+    "audio-manifest": 46,
+    "banners": 4,
+    "categories": 45,
+    "faqs": 47,
+    "historical-periods": 9,
+    "homepage": 1,
+    "knowledge-documents": 111,
+    "map-config": 1,
+    "map-markers": 8,
+    "media-assets": 54,
+    "media-relations": 27,
+    "narration-scripts": 46,
+    "qr-codes": 50,
+    "relics": 18,
+    "search-dictionary": 107,
+    "site-profile": 1,
+    "spatial-content-mapping": 18,
+    "tags": 8,
+    "timeline-events": 20,
+    "visitor-information": 20,
+    "website-settings": 1,
+    "demo-admins": 3,
+    "demo-roles": 2,
+    "demo-feedbacks": 24,
+    "demo-analytics-events": 3598,
+    "demo-audit-logs": 72,
+    "demo-ai-sessions": 24
+  }
+}

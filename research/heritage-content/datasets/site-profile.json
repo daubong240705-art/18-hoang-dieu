@@ -1,0 +1,219 @@
+{
+  "id": "SITE-0001",
+  "name": "Khu di tích khảo cổ học 18 Hoàng Diệu",
+  "name_en": "18 Hoang Dieu Archaeological Site",
+  "slug": "18-hoang-dieu",
+  "address": "18 phố Hoàng Diệu, phường Ba Đình, Hà Nội, Việt Nam",
+  "geography": "Phía tây phố Hoàng Diệu, phía bên kia phần Thành cổ. Ranh GIS dùng cho sơ đồ chỉ là ranh đại diện OSM.",
+  "geographic": {
+    "longitude": 105.8383921414358,
+    "latitude": 21.037662039327994,
+    "confidence": "ESTIMATED",
+    "note": "Tâm ranh OSM chiếu UTM, không phải điểm vào tham quan."
+  },
+  "card_description": "Dấu ấn kinh đô qua nhiều tầng văn hóa dưới lòng đất Hà Nội.",
+  "summary": "Khám phá khu khảo cổ 18 Hoàng Diệu, nơi các dấu tích và di vật từ nhiều thời kỳ lịch sử được bảo lưu dưới những lớp đất nối tiếp.",
+  "introduction": "Cuộc khai quật từ tháng 12/2002 khởi đầu quá trình nhận diện một quần thể kiến trúc và hiện vật đặc biệt ở 18 Hoàng Diệu. Các khu A, B, C và D ghi nhận nhiều giai đoạn xây dựng; những nền móng cột, chân tảng, dấu tích giếng, cống nước và đồ trang trí kiến trúc giúp nghiên cứu sự phát triển của kinh đô. Khu khảo cổ là thành phần của Khu trung tâm Hoàng thành Thăng Long, được UNESCO ghi danh di sản thế giới năm 2010. Các dấu tích dưới lòng đất là nguồn chứng cứ cho việc tìm hiểu di sản, với những phần đã và đang được bảo tồn. Phạm vi tiếp cận trong thực tế phụ thuộc điều kiện mở cửa do cơ quan quản lý xác nhận.",
+  "introduction_en": "Large-scale excavations beginning in December 2002 exposed traces of buildings and artefacts at 18 Hoang Dieu. The four excavation zones, A to D, contain archaeological evidence of successive periods, including foundations, stone column bases, wells and drainage features. The archaeological site is part of the Central Sector of the Imperial Citadel of Thang Long, inscribed on the World Heritage List in 2010. Access to individual areas depends on current conservation and visitor arrangements.",
+  "historical_value": "Chứng tích quá trình sử dụng và biến đổi địa điểm qua nhiều thời kỳ lịch sử.",
+  "cultural_value": "Dữ liệu vật chất về đời sống và nghệ thuật cung đình.",
+  "architectural_value": "Dấu nền, kết cấu kê cột và hệ thống công trình thủy cung cấp dữ liệu nghiên cứu không gian kiến trúc.",
+  "management": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+  "official_website": "https://hoangthanhthanglong.vn/",
+  "highlights": [
+    "Bốn phân khu khảo cổ A–D",
+    "Tầng văn hóa Đại La và các triều đại Việt Nam",
+    "Nền móng, chân tảng và nhiều loại vật liệu kiến trúc",
+    "Các dấu tích giếng và thủy hệ",
+    "Một bộ phận của di sản thế giới được ghi danh năm 2010"
+  ],
+  "key_relic_ids": [
+    "DT-0003",
+    "DT-0004",
+    "DT-0005",
+    "DT-0006",
+    "DT-0010",
+    "DT-0013"
+  ],
+  "historic_period_ids": [
+    "PER-0001",
+    "PER-0002",
+    "PER-0003",
+    "PER-0004",
+    "PER-0005",
+    "PER-0006",
+    "PER-0007",
+    "PER-0008",
+    "PER-0009"
+  ],
+  "area_observations": [
+    {
+      "area_m2": 45383.1,
+      "meaning": "Diện tích bàn giao 19/05/2009",
+      "source_id": "DOC-06"
+    },
+    {
+      "area_m2": 19000,
+      "meaning": "Diện tích khai quật 12/2002–3/2004",
+      "source_id": "DOC-17"
+    },
+    {
+      "area_m2": 44835.8,
+      "meaning": "Diện tích tính theo polygon OSM, 18/12/2026",
+      "source_id": "GEO-01"
+    }
+  ],
+  "cover": "MED-0001",
+  "gallery": [
+    {
+      "mediaId": "MED-0008",
+      "caption": "Khung mái che cùng nền móng gạch và các ô chân cột, góc chụp năm 2018; chưa xác định chính xác khu A hay B."
+    },
+    {
+      "mediaId": "MED-0010",
+      "caption": "Những ô móng cột, lớp đất và rãnh tại khu khảo cổ, dưới mái che năm 2018."
+    },
+    {
+      "mediaId": "MED-0053",
+      "caption": "Tường gạch và các chân tảng đá bày ngoài trời, nhà Quốc hội ở phía sau. Chưa xác định tầng niên đại của từng hiện vật."
+    },
+    {
+      "mediaId": "MED-0054",
+      "caption": "Toàn cảnh nền gạch và dấu tích khảo cổ dưới mái che năm 2010; ảnh tư liệu lịch sử."
+    },
+    {
+      "mediaId": "MED-0007",
+      "caption": "Mái che và lối đi trên cao bên các nền móng ở khu khảo cổ, ảnh năm 2011; chưa xác định hố cụ thể."
+    },
+    {
+      "mediaId": "MED-0009",
+      "caption": "Các ô vuông lấp sỏi, nền gạch và hàng cột trắng trong khu mái che 18 Hoàng Diệu năm 2018; chưa định danh hố hay từng cấu kiện."
+    },
+    {
+      "mediaId": "MED-0031",
+      "caption": "Tủ trưng bày lá đề và các cấu kiện trang trí kiến trúc tại khu khảo cổ, ảnh tháng 10/2020 theo hồ sơ Commons; chưa đối chiếu mã kiểm kê từng tiêu bản."
+    }
+  ],
+  "media_ids": [
+    "MED-0001",
+    "MED-0008",
+    "MED-0010",
+    "MED-0053",
+    "MED-0054",
+    "MED-0007",
+    "MED-0009",
+    "MED-0031"
+  ],
+  "source_ids": [
+    "DOC-01",
+    "DOC-02",
+    "DOC-03",
+    "DOC-04",
+    "DOC-06",
+    "DOC-17",
+    "GEO-01",
+    "REL-DOC-21"
+  ],
+  "references": [
+    {
+      "kind": "WEBSITE",
+      "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+      "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "year": "2023",
+      "pages": null,
+      "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+      "accessedAt": "2026-12-18",
+      "note": "Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "Thang Long – Hanoi Heritage Conservation Centre",
+      "title": "18 Hoang Dieu archaeological monuments",
+      "publisher": "Thang Long – Hanoi Heritage Conservation Centre",
+      "year": "2013",
+      "pages": null,
+      "url": "https://hoangthanhthanglong.vn/en/18-hoang-dieu-archaeological-monuments/",
+      "accessedAt": "2026-12-18",
+      "note": "Bản tiếng Anh cùng tổ chức, không độc lập; Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "title": "Khu di tích khảo cổ học Hoàng thành Thăng Long",
+      "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "year": "2013",
+      "pages": null,
+      "url": "https://hoangthanhthanglong.vn/khu-di-tich-khao-co-hoc-hoang-thanh-thang-long/",
+      "accessedAt": "2026-12-18",
+      "note": "Công bố lịch sử, quy hoạch; không xác nhận toàn bộ tuyến hiện tại. Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "UNESCO/ICOMOS",
+      "title": "Joint UNESCO/ICOMOS Advisory Mission July 2023, pp. 26–29",
+      "publisher": "UNESCO/ICOMOS",
+      "year": "2023",
+      "pages": "26–29",
+      "url": "https://whc.unesco.org/document/206229#page=26",
+      "accessedAt": "2026-12-18",
+      "note": "Quan sát ngắn ban đêm; xem trang PDF 26–29, hình giếng trang 27; Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "Bảo tàng Lịch sử Quốc gia",
+      "title": "Khu di tích 18 Hoàng Diệu đã được giao cho Hà Nội",
+      "publisher": "Bảo tàng Lịch sử Quốc gia",
+      "year": "2009",
+      "pages": null,
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/5528/khu-di-tich-18-hoang-dieu-dja-duoc-giao-cho-ha-noi.html",
+      "accessedAt": "2026-12-18",
+      "note": "Diện tích lịch sử, không dùng để ép polygon OSM. Xem tại nguồn, xin phép trước khi sao chép hoặc tích hợp tài sản."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+      "publisher": "Trung tâm Bảo tồn Di sản Thăng Long – Hà Nội",
+      "year": "2014",
+      "pages": null,
+      "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+      "accessedAt": "2026-12-18",
+      "note": "Diện tích khai quật theo giai đoạn, khác diện tích khu đất."
+    },
+    {
+      "kind": "OTHER",
+      "authors": "OpenStreetMap contributors",
+      "title": "OSM way 1559808651 v2 và snapshot bbox",
+      "publisher": "OpenStreetMap contributors",
+      "year": "2026",
+      "pages": null,
+      "url": "https://www.openstreetmap.org/way/1559808651",
+      "accessedAt": "2026-12-18",
+      "note": "Hình học do cộng đồng cập nhật; không phải ranh pháp lý; giữ nguyên bản, lọc phạm vi ở processed. © OpenStreetMap contributors."
+    },
+    {
+      "kind": "WEBSITE",
+      "authors": "UNESCO World Heritage Centre",
+      "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+      "publisher": "UNESCO World Heritage Centre",
+      "year": null,
+      "pages": null,
+      "url": "https://whc.unesco.org/en/list/1328/",
+      "accessedAt": "2026-12-19",
+      "note": "Hồ sơ di sản thế giới số 1328; diện tích ghi danh áp dụng toàn bộ khu trung tâm."
+    }
+  ],
+  "data_type": "DERIVED",
+  "confidence": "CORROBORATED",
+  "status": "DRAFT",
+  "publication_eligible": true,
+  "language": "vi",
+  "created_at": "2026-12-19",
+  "updated_at": "2026-12-19",
+  "metadata": {
+    "rights": "REUSABLE"
+  },
+  "rights": "REUSABLE",
+  "coverMediaId": "MED-0001"
+}

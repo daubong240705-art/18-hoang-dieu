@@ -1,0 +1,1176 @@
+[
+  {
+    "id": "ART-0001",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007",
+      "AVS-0008",
+      "AVS-0027"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0001"
+    ],
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004",
+      "DT-0008",
+      "DT-0009"
+    ],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0005",
+      "PER-0006",
+      "PER-0007",
+      "PER-0009"
+    ],
+    "title": "Đọc lịch sử từ lòng đất 18 Hoàng Diệu",
+    "slug": "doc-lich-su-tu-long-dat-18-hoang-dieu",
+    "summary": "Từ một công trường khảo cổ, 18 Hoàng Diệu mở ra nhiều lớp ký ức về kinh đô Thăng Long, qua nền móng, giếng, gốm sứ và vật liệu kiến trúc.",
+    "topics": [
+      "TOP-0001",
+      "TOP-0003"
+    ],
+    "topic": "TOP-0001",
+    "tags": [
+      "TAG-0001",
+      "TAG-0005",
+      "TAG-0006"
+    ],
+    "cover": "MED-0001",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 1,
+    "seoTitle": "Đọc lịch sử từ lòng đất 18 Hoàng Diệu",
+    "seoDescription": "Từ một công trường khảo cổ, 18 Hoàng Diệu mở ra nhiều lớp ký ức về kinh đô Thăng Long, qua nền móng, giếng, gốm sứ và vật liệu kiến trúc.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328",
+        "accessedAt": "2026-12-19",
+        "note": "Các tiêu chí (ii), (iii), (vi), diện tích di sản 18,395 ha, năm ghi danh và ý nghĩa của 18 Hoàng Diệu trong quần thể."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Khu di tích trung tâm Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2020",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Bối cảnh dời đô, quan hệ khu khảo cổ và thành cổ, giao lưu qua gốm, tiền."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Khai quật 12/2002–3/2004 trên quy mô 19.000 m²; các lớp thời kỳ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Một địa điểm mang nhiều lớp thời gian</h2><p>Đứng trước một hố khảo cổ, bạn có thể chỉ thấy những hàng gạch, những lỗ móng và phần đất còn dang dở. Đối với người nghiên cứu, thứ tự và vị trí của chúng lại là dữ kiện quan trọng. Tại 18 Hoàng Diệu, lớp dấu tích của các thời kỳ kế tiếp nhau cho phép nhận diện một khu vực đã được sử dụng qua nhiều thế hệ.</p><h2>Vì sao khu khảo cổ thuộc di sản thế giới?</h2><p>Hãy hình dung kinh đô xưa qua hai loại tư liệu bổ sung nhau. Các công trình còn hiện diện trong khu Thành cổ giúp định hình không gian Hoàng thành, trong khi phía bên kia phố Hoàng Diệu là chứng cứ vật chất trong lòng đất. Cả hai hợp thành tài sản mà UNESCO ghi danh năm 2010.</p><h2>Nhìn gần để hiểu sâu</h2><p>Thay vì tìm một cung điện nguyên vẹn, hãy chú ý đến dấu cột, mặt nền và mảnh vật liệu. Chúng cho biết cách tổ chức kiến trúc, kỹ năng chế tác và sự thay đổi của không gian qua thời gian. Với mỗi điểm, nội dung số có thể nối điều đang quan sát với tư liệu tham khảo và các hiện vật liên quan.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/doc-lich-su-tu-long-dat-18-hoang-dieu.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0001",
+    "excerpt": "Từ một công trường khảo cổ, 18 Hoàng Diệu mở ra nhiều lớp ký ức về kinh đô Thăng Long, qua nền móng, giếng, gốm sứ và vật liệu kiến trúc.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0002",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0018",
+      "AVS-0027"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0013"
+    ],
+    "artifact_ids": [
+      "HV-0009"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0009"
+    ],
+    "title": "Đại La trước khi có kinh đô Thăng Long",
+    "slug": "dai-la-truoc-khi-co-kinh-do-thang-long",
+    "summary": "Những vật liệu màu xám, hệ thống giếng và cống cùng nền kiến trúc trong lớp đất sâu giúp nhận diện giai đoạn Đại La trước năm 1010.",
+    "topics": [
+      "TOP-0002",
+      "TOP-0003"
+    ],
+    "topic": "TOP-0002",
+    "tags": [
+      "TAG-0001",
+      "TAG-0004"
+    ],
+    "cover": null,
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 2,
+    "seoTitle": "Đại La trước khi có kinh đô Thăng Long",
+    "seoDescription": "Những vật liệu màu xám, hệ thống giếng và cống cùng nền kiến trúc trong lớp đất sâu giúp nhận diện giai đoạn Đại La trước năm 1010.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Tiền Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Lớp Đại La, cột gỗ, giếng, cống, gạch ghi Giang Tây quân, vật liệu mái."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Tìm quá khứ cho tương lai",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2012",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3127/9857/tim-qua-khu-cho-tuong-lai.html",
+        "accessedAt": "2026-12-19",
+        "note": "Các dòng chữ trên gạch, niên đại 1057, hiện vật giao lưu; nguồn tổng hợp khảo cổ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      }
+    ],
+    "missing_fields": {
+      "cover": "Chờ ảnh đúng đối tượng có quyền tái sử dụng."
+    },
+    "bodyHtml": "<h2>Một lớp dấu tích sớm</h2><p>Lịch sử tại địa điểm khảo cổ bắt đầu từ trước thời Lý. Ở tầng sâu, dấu kiến trúc bằng gỗ và các công trình dẫn nước cho thấy khu vực từng có hoạt động xây dựng. Gạch mang dấu chữ Giang Tây quân là một trong những vật chứng thường được dùng khi tìm hiểu lớp Đại La.</p><h2>Vật liệu như dấu mốc thời gian</h2><p>Một viên gạch có thể mang thông tin vượt xa công dụng xây tường hay lát nền. Màu, kết cấu, cách nung và dấu chữ đều giúp nhà nghiên cứu đối chiếu vật liệu với các nhóm khác. Tuy vậy, vật liệu có thể được dùng lại; vì thế, niên đại của một viên gạch và thời điểm hình thành lớp kiến trúc chứa nó cần được xem xét cùng nhau.</p><h2>Di sản được tiếp nối</h2><p>Khi khám phá lớp Đại La, ta hiểu rằng việc chọn Thăng Long làm kinh đô diễn ra trên nền tảng một địa điểm đã có lịch sử. Những chứng tích dưới các tầng thời Lý và về sau là bằng chứng trực tiếp cho chiều sâu ấy.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/dai-la-truoc-khi-co-kinh-do-thang-long.md",
+    "rights": "REUSABLE",
+    "coverMediaId": null,
+    "excerpt": "Những vật liệu màu xám, hệ thống giếng và cống cùng nền kiến trúc trong lớp đất sâu giúp nhận diện giai đoạn Đại La trước năm 1010.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0003",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0007",
+      "AVS-0008"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0003",
+      "DT-0004",
+      "DT-0010"
+    ],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0009"
+    ],
+    "title": "Năm 1010 và sự tiếp nối của một kinh đô",
+    "slug": "nam-1010-va-su-tiep-noi-cua-mot-kinh-do",
+    "summary": "Việc nhà Lý chuyển kinh đô về Đại La là bước ngoặt lịch sử; các dấu tích ở 18 Hoàng Diệu giúp nối sự kiện trong sử liệu với thực tế khảo cổ.",
+    "topics": [
+      "TOP-0002"
+    ],
+    "topic": "TOP-0002",
+    "tags": [
+      "TAG-0001",
+      "TAG-0002"
+    ],
+    "cover": null,
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 3,
+    "seoTitle": "Năm 1010 và sự tiếp nối của một kinh đô",
+    "seoDescription": "Việc nhà Lý chuyển kinh đô về Đại La là bước ngoặt lịch sử; các dấu tích ở 18 Hoàng Diệu giúp nối sự kiện trong sử liệu với thực tế khảo cổ.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328",
+        "accessedAt": "2026-12-19",
+        "note": "Các tiêu chí (ii), (iii), (vi), diện tích di sản 18,395 ha, năm ghi danh và ý nghĩa của 18 Hoàng Diệu trong quần thể."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Khu di tích trung tâm Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2020",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/khu-di-tich-trung-tam-hoang-thanh-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Bối cảnh dời đô, quan hệ khu khảo cổ và thành cổ, giao lưu qua gốm, tiền."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Khai quật 12/2002–3/2004 trên quy mô 19.000 m²; các lớp thời kỳ."
+      }
+    ],
+    "missing_fields": {
+      "cover": "Chờ ảnh đúng đối tượng có quyền tái sử dụng."
+    },
+    "bodyHtml": "<h2>Từ Đại La đến Thăng Long</h2><p>Năm 1010, vua Lý Công Uẩn quyết định chuyển kinh đô từ Hoa Lư về Đại La. Tên gọi Thăng Long gắn với bước chuyển này. Sự kiện giúp đặt những lớp kiến trúc thời Lý tại 18 Hoàng Diệu vào bối cảnh một kinh đô mới được xây dựng trên địa điểm có lịch sử trước đó.</p><h2>Câu chuyện được viết bằng dấu móng</h2><p>Sử sách ghi lại những quyết định lớn, trong khi khảo cổ cho phép xem quá trình xây dựng từ góc độ vật chất. Một nền kiến trúc có hàng móng đều đặn đặt ra những câu hỏi về quy mô, nhịp cột và cách sắp xếp mặt bằng. Các tầng cũ còn lại bên dưới cho thấy việc sử dụng không gian liên tục qua nhiều đời.</p><h2>Một giới hạn cần nhớ khi tham quan</h2><p>Ngày dời đô là mốc lịch sử của kinh thành. Từng hố khai quật chỉ có thể được định niên đại thông qua tài liệu và kết quả nghiên cứu tại chỗ. Vì thế, không nên dùng năm 1010 để gán ngày xây dựng cụ thể cho mọi nền móng mang đặc trưng thời Lý.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/nam-1010-va-su-tiep-noi-cua-mot-kinh-do.md",
+    "rights": "REUSABLE",
+    "coverMediaId": null,
+    "excerpt": "Việc nhà Lý chuyển kinh đô về Đại La là bước ngoặt lịch sử; các dấu tích ở 18 Hoàng Diệu giúp nối sự kiện trong sử liệu với thực tế khảo cổ.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0004",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0005",
+      "AVS-0029"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0009"
+    ],
+    "relic_ids": [
+      "DT-0003",
+      "DT-0004",
+      "DT-0005",
+      "DT-0010",
+      "DT-0011",
+      "DT-0014"
+    ],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "title": "Những hàng chân cột kể chuyện kiến trúc",
+    "slug": "nhung-hang-chan-cot-ke-chuyen-kien-truc",
+    "summary": "Từ móng sỏi và chân tảng đá, người xem có thể tìm hiểu cấu trúc nhà gỗ và cách các nhà khảo cổ đọc lại mặt bằng cung đình.",
+    "topics": [
+      "TOP-0004",
+      "TOP-0003"
+    ],
+    "topic": "TOP-0004",
+    "tags": [
+      "TAG-0002",
+      "TAG-0001"
+    ],
+    "cover": "MED-0009",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 4,
+    "seoTitle": "Những hàng chân cột kể chuyện kiến trúc",
+    "seoDescription": "Từ móng sỏi và chân tảng đá, người xem có thể tìm hiểu cấu trúc nhà gỗ và cách các nhà khảo cổ đọc lại mặt bằng cung đình.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Các khu khai quật, kiến trúc D4–D6, vật liệu có chữ và quy hoạch. Kế thừa DOC-01 khảo sát 18/12/2026, đối chiếu trích đoạn tìm kiếm."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bảo tồn và phát huy giá trị khu di tích Hoàng thành Thăng Long - Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2013",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/2004/68355/bao-ton-va-phat-huy-gia-tri-khu-di-tich-hoang-thanh-thang-long-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Khó khăn bảo tồn phế tích, tương tác lớp trước và lớp sau, hồ sơ diễn giải."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Dưới chân một ngôi nhà gỗ</h2><p>Công trình gỗ cổ thường để lại ít cấu kiện trên mặt đất hơn công trình đá. Tại 18 Hoàng Diệu, các vị trí đỡ cột và phần nền đã cho nhà khảo cổ gợi ý về sự phân bố các gian kiến trúc. Hãy tìm những điểm lặp lại theo hàng, xem sự đều đặn và hướng của hàng móng để nhận diện tổ chức không gian.</p><h2>Chân tảng và móng sỏi</h2><p>Chân tảng là bộ phận đỡ cột. Tầng Lý – Trần có cả dấu móng gia cố và chân tảng mang hình thức trang trí. Các dữ kiện này được đọc cùng với sân, lối nước và vật liệu xây dựng quanh chúng; chỉ nhìn một chân tảng riêng biệt thì chưa đủ để suy ra hình dáng toàn bộ tòa nhà.</p><h2>Từ bằng chứng đến diễn giải</h2><p>Các bản vẽ, sơ đồ và mô hình là công cụ giúp du khách tưởng tượng cấu trúc kiến trúc đã mất. Khi có phần phục dựng, cần xem đó là cách diễn giải dựa trên tư liệu, với độ chắc chắn phụ thuộc vào kết quả nghiên cứu từng công trình.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/nhung-hang-chan-cot-ke-chuyen-kien-truc.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0009",
+    "excerpt": "Từ móng sỏi và chân tảng đá, người xem có thể tìm hiểu cấu trúc nhà gỗ và cách các nhà khảo cổ đọc lại mặt bằng cung đình.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0005",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0005",
+      "AVS-0006",
+      "AVS-0027"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0032"
+    ],
+    "relic_ids": [
+      "DT-0006",
+      "DT-0013",
+      "DT-0015"
+    ],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0006"
+    ],
+    "title": "Nước trong không gian cung đình",
+    "slug": "nuoc-trong-khong-gian-cung-dinh",
+    "summary": "Giếng, cống và dấu tích thoát nước không chỉ phục vụ sinh hoạt mà còn phản ánh cách người xưa xử lý địa hình và tổ chức không gian xây dựng.",
+    "topics": [
+      "TOP-0004",
+      "TOP-0003"
+    ],
+    "topic": "TOP-0004",
+    "tags": [
+      "TAG-0004",
+      "TAG-0001"
+    ],
+    "cover": "MED-0032",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 5,
+    "seoTitle": "Nước trong không gian cung đình",
+    "seoDescription": "Giếng, cống và dấu tích thoát nước không chỉ phục vụ sinh hoạt mà còn phản ánh cách người xưa xử lý địa hình và tổ chức không gian xây dựng.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Tiền Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Lớp Đại La, cột gỗ, giếng, cống, gạch ghi Giang Tây quân, vật liệu mái."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Giếng đá, móng, gạch vồ, ngói men và đồ sứ ngự dụng; đối chiếu trang giới thiệu chính thức."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "ICOMOS",
+        "title": "ICOMOS Evaluation, Central Sector of the Imperial Citadel of Thang Long – Hanoi",
+        "publisher": "ICOMOS",
+        "year": "2010",
+        "pages": null,
+        "url": "https://whc.unesco.org/document/152382#page=2",
+        "accessedAt": "2026-12-19",
+        "note": "Hình chữ L, liên hệ trục Cấm thành, địa tầng và khai quật năm 2002; báo cáo thông qua ngày 17/3/2010 dù trang lưu trữ ghi mới hơn."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Từ nhu cầu hằng ngày</h2><p>Mọi trung tâm cư trú đều cần nước. Với khu kiến trúc quy mô lớn, việc cung cấp nước và dẫn nước dư có ý nghĩa đặc biệt. Nghiên cứu tại 18 Hoàng Diệu ghi nhận các giếng và dấu cống trong nhiều tầng khảo cổ, tạo cơ hội so sánh kỹ thuật qua thời gian.</p><h2>Quan sát một công trình nước</h2><p>Mỗi giếng có thể được nhận biết qua hình dạng thành, cách xếp vật liệu và quan hệ với mặt bằng xung quanh. Một cống lại cho thấy dấu hiệu về đường đi của nước. Khi đọc thông tin tại di tích, chú ý vật liệu nào đã được nhận diện và niên đại nào được tài liệu xác nhận.</p><h2>Kỹ thuật cũng là di sản</h2><p>Những công trình phục vụ đời sống thường ít gây ấn tượng thị giác như tượng trang trí, nhưng cùng góp phần giải thích cách một kinh đô vận hành. Vị trí của từng giếng hoặc từng đoạn cống chưa được đo xác nhận phải được giữ ở mức thông tin nội dung, vì bản đồ số cần phản ánh dữ liệu thực tế.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/nuoc-trong-khong-gian-cung-dinh.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0032",
+    "excerpt": "Giếng, cống và dấu tích thoát nước không chỉ phục vụ sinh hoạt mà còn phản ánh cách người xưa xử lý địa hình và tổ chức không gian xây dựng.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0006",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0005",
+      "AVS-0013",
+      "AVS-0014"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0031"
+    ],
+    "relic_ids": [],
+    "artifact_ids": [
+      "HV-0001",
+      "HV-0004"
+    ],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "title": "Trang trí mái cung điện qua lá đề và đầu rồng",
+    "slug": "trang-tri-mai-cung-dien-qua-la-de-va-dau-rong",
+    "summary": "Từ cấu kiện lá đề chim phượng thời Lý và tượng đầu rồng thời Trần, người xem có thể tìm hiểu nghệ thuật tạo hình của kiến trúc cung đình.",
+    "topics": [
+      "TOP-0004",
+      "TOP-0005"
+    ],
+    "topic": "TOP-0004",
+    "tags": [
+      "TAG-0002",
+      "TAG-0007",
+      "TAG-0008"
+    ],
+    "cover": "MED-0031",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 6,
+    "seoTitle": "Trang trí mái cung điện qua lá đề và đầu rồng",
+    "seoDescription": "Từ cấu kiện lá đề chim phượng thời Lý và tượng đầu rồng thời Trần, người xem có thể tìm hiểu nghệ thuật tạo hình của kiến trúc cung đình.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Lá đề chim phượng Hoàng thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": null,
+        "pages": null,
+        "url": "https://trungbayonline.hoangthanhthanglong.vn/BaoVatQuocGia/detailLaDeChimPhuong",
+        "accessedAt": "2026-12-19",
+        "note": "Lá đề thời Lý, cấu kiện mái; Quyết định 2198/QĐ-TTg ngày 25/12/2021."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Đầu Rồng thời Trần – đỉnh cao nghệ thuật điêu khắc cung đình",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2026",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/dau-rong-thoi-tran-dinh-cao-nghe-thuat-dieu-khac-cung-dinh/",
+        "accessedAt": "2026-12-19",
+        "note": "Giới thiệu tượng đầu rồng phát hiện tại khu khảo cổ, bảo vật quốc gia."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Khi mái nhà trở thành tác phẩm nghệ thuật</h2><p>Bên cạnh chức năng che mưa nắng, phần mái kiến trúc cung đình còn là nơi thợ thủ công thể hiện kỹ năng tạo hình. Những mảnh kiến trúc tìm thấy tại khu khảo cổ giúp nhận ra một phần nghệ thuật từng xuất hiện ở vị trí cao của công trình.</p><h2>Lá đề và hình chim phượng</h2><p>Lá đề chim phượng thời Lý được giới thiệu trong trưng bày bảo vật quốc gia. Hình thức của nó gắn với cấu kiện mái, với bề mặt được tạo hình công phu. Quan sát ảnh được xác định đúng hiện vật sẽ giúp người xem phân biệt dáng chung của cấu kiện với các chi tiết trang trí.</p><h2>Đầu rồng thời Trần</h2><p>Khối tượng đầu rồng tìm thấy tại 18 Hoàng Diệu cho thấy nghệ thuật điêu khắc thời Trần cũng có những sản phẩm nổi bật. Mỗi hiện vật cần được gắn với tên, niên đại và hồ sơ riêng. Sự tương đồng về mô típ rồng hay phượng không đủ để xác định một vật thuộc mái của công trình cụ thể nào.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/trang-tri-mai-cung-dien-qua-la-de-va-dau-rong.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0031",
+    "excerpt": "Từ cấu kiện lá đề chim phượng thời Lý và tượng đầu rồng thời Trần, người xem có thể tìm hiểu nghệ thuật tạo hình của kiến trúc cung đình.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0007",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0006",
+      "AVS-0012",
+      "AVS-0015"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [],
+    "artifact_ids": [
+      "HV-0002",
+      "HV-0003"
+    ],
+    "period_ids": [
+      "PER-0004"
+    ],
+    "title": "Gốm sứ ngự dụng thời Lê sơ",
+    "slug": "gom-su-ngu-dung-thoi-le-so",
+    "summary": "Hai chiếc bát sứ trắng thấu quang tìm thấy tại 18 Hoàng Diệu phản ánh trình độ kỹ thuật và thẩm mỹ của nghề gốm phục vụ hoàng cung.",
+    "topics": [
+      "TOP-0005"
+    ],
+    "topic": "TOP-0005",
+    "tags": [
+      "TAG-0003",
+      "TAG-0007",
+      "TAG-0008"
+    ],
+    "cover": null,
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 7,
+    "seoTitle": "Gốm sứ ngự dụng thời Lê sơ",
+    "seoDescription": "Hai chiếc bát sứ trắng thấu quang tìm thấy tại 18 Hoàng Diệu phản ánh trình độ kỹ thuật và thẩm mỹ của nghề gốm phục vụ hoàng cung.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Lê trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-le-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Giếng đá, móng, gạch vồ, ngói men và đồ sứ ngự dụng; đối chiếu trang giới thiệu chính thức."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Bát sứ thấu quang Hoàng cung Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2021",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/bat-su-thau-quang-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Hai bát men trắng Lê sơ; bát A9-2714, họa tiết rồng và chữ Quan."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Trưng bày “Báu vật Hoàng cung Thăng Long”",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2022",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/trung-bay-bau-vat-hoang-cung-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Trưng bày di vật từ khai quật 2002–2004, phương thức trình chiếu họa tiết."
+      }
+    ],
+    "missing_fields": {
+      "cover": "Chờ ảnh đúng đối tượng có quyền tái sử dụng."
+    },
+    "bodyHtml": "<h2>Từ đồ dùng tới chứng tích nghề thủ công</h2><p>Khảo cổ học giúp ta biết về những vật dụng từng xuất hiện trong đời sống cung đình. Hai bát sứ thấu quang thời Lê sơ là trường hợp đặc sắc. Việc chúng được phát hiện trong khảo sát khu 18 Hoàng Diệu mở thêm hướng tìm hiểu kỹ thuật tạo xương sứ, phủ men và thực hiện hoa văn.</p><h2>Đọc hoa văn trên một chiếc bát</h2><p>Khi xem tư liệu, hãy chú ý mối quan hệ giữa phần giữa lòng bát và phần trang trí xung quanh. Dấu chữ Quan và hình rồng là những chi tiết đáng lưu ý trong nhóm đồ sứ ngự dụng. Độ mỏng của thân bát cũng là yếu tố khiến họa tiết có thể được nhận ra dưới ánh sáng.</p><h2>Hai hiện vật, hai hồ sơ</h2><p>Mỗi chiếc bát có mã đăng ký hoặc ký hiệu hiện vật riêng. Trưng bày số cần giữ những định danh đó để người đọc có thể xem đúng hình ảnh và tư liệu về từng chiếc. Việc gắn nhãn chính xác quan trọng không kém chất lượng của ảnh, nhất là khi các hiện vật có kiểu dáng gần nhau.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/gom-su-ngu-dung-thoi-le-so.md",
+    "rights": "REUSABLE",
+    "coverMediaId": null,
+    "excerpt": "Hai chiếc bát sứ trắng thấu quang tìm thấy tại 18 Hoàng Diệu phản ánh trình độ kỹ thuật và thẩm mỹ của nghề gốm phục vụ hoàng cung.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0008",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0018",
+      "AVS-0019"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0004"
+    ],
+    "artifact_ids": [
+      "HV-0009"
+    ],
+    "period_ids": [
+      "PER-0001",
+      "PER-0002",
+      "PER-0003",
+      "PER-0004",
+      "PER-0006"
+    ],
+    "title": "Dòng chữ trên viên gạch",
+    "slug": "dong-chu-tren-vien-gach",
+    "summary": "Gạch có minh văn là một loại chứng cứ đặc biệt, giúp nhà nghiên cứu tìm hiểu thời điểm chế tác, địa danh và tổ chức sản xuất vật liệu.",
+    "topics": [
+      "TOP-0003",
+      "TOP-0005"
+    ],
+    "topic": "TOP-0003",
+    "tags": [
+      "TAG-0001",
+      "TAG-0006",
+      "TAG-0007"
+    ],
+    "cover": null,
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 8,
+    "seoTitle": "Dòng chữ trên viên gạch",
+    "seoDescription": "Gạch có minh văn là một loại chứng cứ đặc biệt, giúp nhà nghiên cứu tìm hiểu thời điểm chế tác, địa danh và tổ chức sản xuất vật liệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Tiền Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Lớp Đại La, cột gỗ, giếng, cống, gạch ghi Giang Tây quân, vật liệu mái."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Tìm quá khứ cho tương lai",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2012",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3127/9857/tim-qua-khu-cho-tuong-lai.html",
+        "accessedAt": "2026-12-19",
+        "note": "Các dòng chữ trên gạch, niên đại 1057, hiện vật giao lưu; nguồn tổng hợp khảo cổ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Đỗ Danh Huấn / Viện Sử học",
+        "title": "Viên gạch in chữ “Thu Vật huyện”, “Thu Vật hương” phát hiện tại khu di tích hoàng thành Thăng Long",
+        "publisher": "Đỗ Danh Huấn / Viện Sử học",
+        "year": "2009",
+        "pages": null,
+        "url": "https://hannom.vass.gov.vn/tong-muc-luc/32-vien-gach-in-chu-thu-vat-huyen-thu-vat-huong-phat-hien-tai-khu-di-tich-hoang-thanh-thang-long-506245",
+        "accessedAt": "2026-12-19",
+        "note": "Hiện vật BĐ 02. B18. L3, gạch vồ có chữ; định niên đại Hậu Lê bước đầu."
+      }
+    ],
+    "missing_fields": {
+      "cover": "Chờ ảnh đúng đối tượng có quyền tái sử dụng."
+    },
+    "bodyHtml": "<h2>Vì sao một viên gạch được lưu hồ sơ?</h2><p>Viên gạch có chữ cung cấp đồng thời hai nhóm thông tin. Chất liệu và hình thức thuộc về kỹ thuật xây dựng, còn dấu chữ có thể liên quan tên người, địa danh hoặc niên hiệu. Các nhà khảo cổ phải xem chữ cùng với vị trí phát hiện để hiểu đúng vai trò của hiện vật.</p><h2>Những ví dụ ở 18 Hoàng Diệu</h2><p>Tư liệu khảo cổ nhắc đến gạch có chữ Giang Tây quân ở lớp Đại La. Có gạch ghi năm chế tác thuộc thế kỷ XI; một trường hợp khác mang hai tên Thu Vật, được tìm thấy ở hố B18 và được người nghiên cứu xếp vào niên đại Hậu Lê ở mức nhận định ban đầu.</p><h2>Một cách xem hiện vật</h2><p>Trước khi suy luận từ dòng chữ, hãy kiểm tra hồ sơ xem chữ được in bằng khuôn, khắc hay viết, và vật được ghi nhận ở hố nào. Dấu chữ là dữ liệu hữu ích, nhưng không tự xác nhận tên của tòa nhà hoặc chủ nhân từng sử dụng nó.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/dong-chu-tren-vien-gach.md",
+    "rights": "REUSABLE",
+    "coverMediaId": null,
+    "excerpt": "Gạch có minh văn là một loại chứng cứ đặc biệt, giúp nhà nghiên cứu tìm hiểu thời điểm chế tác, địa danh và tổ chức sản xuất vật liệu.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0009",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0002",
+      "AVS-0005",
+      "AVS-0010",
+      "AVS-0029"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [],
+    "relic_ids": [
+      "DT-0003",
+      "DT-0004",
+      "DT-0005",
+      "DT-0010",
+      "DT-0011"
+    ],
+    "artifact_ids": [],
+    "period_ids": [
+      "PER-0002",
+      "PER-0003"
+    ],
+    "title": "Khu A, B và các dấu tích khai quật",
+    "slug": "khu-a-b-va-cac-dau-tich-khai-quat",
+    "summary": "Hai khu A và B là các phần quan trọng của khu khảo cổ; những hàng móng, mặt nền và vật liệu giúp nhận ra các kiến trúc qua nhiều thời kỳ.",
+    "topics": [
+      "TOP-0003",
+      "TOP-0004"
+    ],
+    "topic": "TOP-0003",
+    "tags": [
+      "TAG-0001",
+      "TAG-0002",
+      "TAG-0006"
+    ],
+    "cover": null,
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 9,
+    "seoTitle": "Khu A, B và các dấu tích khai quật",
+    "seoDescription": "Hai khu A và B là các phần quan trọng của khu khảo cổ; những hàng móng, mặt nền và vật liệu giúp nhận ra các kiến trúc qua nhiều thời kỳ.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Các khu khai quật, kiến trúc D4–D6, vật liệu có chữ và quy hoạch. Kế thừa DOC-01 khảo sát 18/12/2026, đối chiếu trích đoạn tìm kiếm."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bàn giao khu di tích Hoàng thành cho Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2011",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/9798/ban-giao-khu-di-tich-hoang-thanh-cho-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Tin đăng lại; bàn giao A và B ngày 28/12/2011."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bảo tồn và phát huy giá trị khu di tích Hoàng thành Thăng Long - Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2013",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/2004/68355/bao-ton-va-phat-huy-gia-tri-khu-di-tich-hoang-thanh-thang-long-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Khó khăn bảo tồn phế tích, tương tác lớp trước và lớp sau, hồ sơ diễn giải."
+      }
+    ],
+    "missing_fields": {
+      "cover": "Chờ ảnh đúng đối tượng có quyền tái sử dụng."
+    },
+    "bodyHtml": "<h2>Tên khu là cách tổ chức nghiên cứu</h2><p>Khu A và Khu B là những đơn vị được dùng khi tổ chức khảo cổ và quản lý tư liệu tại 18 Hoàng Diệu. Việc đặt tên khu giúp nhà nghiên cứu liên hệ các kết quả đo đạc, bản vẽ và mẫu vật của các hố khác nhau một cách có hệ thống.</p><h2>Quan sát sự chồng xếp</h2><p>Móng, nền gạch và các bộ phận liên quan đến kiến trúc Lý – Trần đã được nhận diện tại khu khảo cổ. Khi dấu móng xuất hiện gần nhau nhưng thuộc các lớp khác nhau, cần dùng mặt cắt địa tầng và hồ sơ khai quật để xác định thứ tự. Không gian nhìn từ trên cao có thể chứa nhiều giai đoạn xây dựng cùng một lúc.</p><h2>Một công việc tiếp diễn</h2><p>Việc bàn giao A và B để quản lý vào cuối năm 2011 là bước chuyển trong công tác bảo tồn. Hành trình nghiên cứu, diễn giải và bảo vệ dấu tích vẫn cần tiếp tục. Trạng thái mở cửa của từng hố trưng bày phải được tra cứu riêng trước khi tham quan thực địa.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/khu-a-b-va-cac-dau-tich-khai-quat.md",
+    "rights": "REUSABLE",
+    "coverMediaId": null,
+    "excerpt": "Hai khu A và B là các phần quan trọng của khu khảo cổ; những hàng móng, mặt nền và vật liệu giúp nhận ra các kiến trúc qua nhiều thời kỳ.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0010",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0001",
+      "AVS-0008",
+      "AVS-0009",
+      "AVS-0028"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0001"
+    ],
+    "relic_ids": [
+      "DT-0001"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Từ cuộc khai quật đến di sản thế giới",
+    "slug": "tu-cuoc-khai-quat-den-di-san-the-gioi",
+    "summary": "Các phát hiện ở 18 Hoàng Diệu trong những năm đầu thế kỷ XXI góp phần quan trọng vào hồ sơ ghi danh Khu Trung tâm Hoàng thành Thăng Long.",
+    "topics": [
+      "TOP-0002",
+      "TOP-0006"
+    ],
+    "topic": "TOP-0002",
+    "tags": [
+      "TAG-0005",
+      "TAG-0006"
+    ],
+    "cover": "MED-0001",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": true,
+    "featuredOrder": 10,
+    "seoTitle": "Từ cuộc khai quật đến di sản thế giới",
+    "seoDescription": "Các phát hiện ở 18 Hoàng Diệu trong những năm đầu thế kỷ XXI góp phần quan trọng vào hồ sơ ghi danh Khu Trung tâm Hoàng thành Thăng Long.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO World Heritage Centre",
+        "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi",
+        "publisher": "UNESCO World Heritage Centre",
+        "year": null,
+        "pages": null,
+        "url": "https://whc.unesco.org/en/list/1328",
+        "accessedAt": "2026-12-19",
+        "note": "Các tiêu chí (ii), (iii), (vi), diện tích di sản 18,395 ha, năm ghi danh và ý nghĩa của 18 Hoàng Diệu trong quần thể."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Thi thiết kế Khu di tích khảo cổ học 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/thi-thiet-ke-khu-di-tich-khao-co-hoc-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Khai quật 12/2002–3/2004 trên quy mô 19.000 m²; các lớp thời kỳ."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Khu di tích 18 Hoàng Diệu đã được giao cho Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2009",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/5528/khu-di-tich-18-hoang-dieu-dja-duoc-giao-cho-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Tin đăng lại; biên bản 19/5/2009 và ranh đất bàn giao, không phải ranh hiện hành."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Hành trình di sản",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2015",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/hanh-trinh-di-san/",
+        "accessedAt": "2026-12-19",
+        "note": "Lập hồ sơ đề cử và hoạt động chuyên gia từ năm 2006."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Mốc khảo cổ 2002–2004</h2><p>Đợt khai quật bắt đầu cuối năm 2002 đã mở rộng sự hiểu biết về khu vực trung tâm kinh đô. Đây là một công trường nghiên cứu quy mô lớn. Khảo cổ học đã tạo ra một hệ thống chứng cứ liên quan nhiều lớp cư trú và hoạt động xây dựng, để đặt cạnh sử liệu vốn đã biết.</p><h2>Từ thu thập đến bảo tồn</h2><p>Các phát hiện làm xuất hiện nhu cầu vừa tiếp tục nghiên cứu, vừa giữ lại chứng tích có giá trị. Công tác hồ sơ, bàn giao quản lý và quy hoạch bảo tồn đã trở thành những bước quan trọng để bảo vệ địa điểm. Năm 2009 ghi nhận mốc bàn giao khu đất cho thành phố Hà Nội.</p><h2>Năm 2010</h2><p>UNESCO ghi danh Khu Trung tâm Hoàng thành Thăng Long với ba tiêu chí về giá trị văn hóa. Khu khảo cổ là một thành phần quan trọng của tài sản này. Dịp kỷ niệm nghìn năm Thăng Long cũng đánh dấu việc giới thiệu khu khảo cổ rộng rãi hơn tới người dân.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/tu-cuoc-khai-quat-den-di-san-the-gioi.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0001",
+    "excerpt": "Các phát hiện ở 18 Hoàng Diệu trong những năm đầu thế kỷ XXI góp phần quan trọng vào hồ sơ ghi danh Khu Trung tâm Hoàng thành Thăng Long.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0011",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0016",
+      "AVS-0017",
+      "AVS-0020",
+      "AVS-0029"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0007"
+    ],
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004",
+      "DT-0012"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Giữ gìn một di tích khảo cổ đang sống",
+    "slug": "giu-gin-mot-di-tich-khao-co-dang-song",
+    "summary": "Bảo tồn 18 Hoàng Diệu đòi hỏi cân bằng giữa nghiên cứu, bảo vệ vật liệu và giúp công chúng tiếp cận những dấu tích nằm trong lòng đất.",
+    "topics": [
+      "TOP-0006",
+      "TOP-0007"
+    ],
+    "topic": "TOP-0006",
+    "tags": [
+      "TAG-0005",
+      "TAG-0001"
+    ],
+    "cover": "MED-0007",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 11,
+    "seoTitle": "Giữ gìn một di tích khảo cổ đang sống",
+    "seoDescription": "Bảo tồn 18 Hoàng Diệu đòi hỏi cân bằng giữa nghiên cứu, bảo vệ vật liệu và giúp công chúng tiếp cận những dấu tích nằm trong lòng đất.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO / ICOMOS",
+        "title": "Report of the joint WHC/ICOMOS Advisory Mission July 2023",
+        "publisher": "UNESCO / ICOMOS",
+        "year": "2023",
+        "pages": "26–29 (PDF)",
+        "url": "https://whc.unesco.org/document/206229#page=26",
+        "accessedAt": "2026-12-19",
+        "note": "Tr. PDF 26–29, khảo sát hai mái, sàn, giếng và thuyền được lấp bảo vệ; đối chiếu trực tiếp PDF và DOC-04."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "UNESCO / ICOMOS",
+        "title": "Report of the joint WHC/ICOMOS Advisory Mission July 2025",
+        "publisher": "UNESCO / ICOMOS",
+        "year": "2025",
+        "pages": "Mục 4.4",
+        "url": "https://whc.unesco.org/document/224054#page=52",
+        "accessedAt": "2026-12-19",
+        "note": "Mục 4.4, phương án bảo tàng ngoài trời; kết quả cuộc thi năm 2014, đề xuất đánh giá tác động."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "title": "Nghiệm thu cấp Bộ: Dự án chỉnh lý, nghiên cứu, đánh giá giá trị và lập hồ sơ khoa học khu di tích Hoàng Thành Thăng Long, năm 2021–2025",
+        "publisher": "Viện Hàn lâm Khoa học xã hội Việt Nam",
+        "year": "2026",
+        "pages": null,
+        "url": "https://vass.gov.vn/hoat-dong-don-vi-56218/nghiem-thu-cap-bo-du-an-chinh-ly-nghien-cuu-danh-gia-gia-tri-va-lap-ho-so-khoa-hoc-khu-di-tich-hoan-562300",
+        "accessedAt": "2026-12-19",
+        "note": "Phạm vi nhiệm vụ ABCD 2002–2004 và E 2008–2009, chỉnh lý và hồ sơ khoa học."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Bảo tàng Lịch sử Quốc gia",
+        "title": "Bảo tồn và phát huy giá trị khu di tích Hoàng thành Thăng Long - Hà Nội",
+        "publisher": "Bảo tàng Lịch sử Quốc gia",
+        "year": "2013",
+        "pages": null,
+        "url": "https://baotanglichsu.vn/vi/Articles/2004/68355/bao-ton-va-phat-huy-gia-tri-khu-di-tich-hoang-thanh-thang-long-ha-noi.html",
+        "accessedAt": "2026-12-19",
+        "note": "Khó khăn bảo tồn phế tích, tương tác lớp trước và lớp sau, hồ sơ diễn giải."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Bảo tồn tại chỗ</h2><p>Mỗi hố khảo cổ vừa là nơi chứa bằng chứng nghiên cứu vừa là đối tượng cần được bảo vệ trước tác động của môi trường. Khi đất, gạch và các cấu kiện cổ lộ ra, phương án trưng bày phải cân nhắc điều kiện bảo quản lâu dài. Có trường hợp vật được ghi nhận trong hồ sơ rồi bảo vệ dưới lớp đất thay vì giữ lộ thiên.</p><h2>Vai trò của mái che và tài liệu diễn giải</h2><p>Mái bảo vệ, sàn quan sát hay sơ đồ có thể hỗ trợ khách tìm hiểu mà hạn chế tác động vào di tích. Mỗi phương án xây dựng mới phải được xem xét cùng bối cảnh di sản. Báo cáo tư vấn năm 2025 của UNESCO và ICOMOS mô tả phương án bảo tàng tại khu khảo cổ, kèm khuyến nghị nghiên cứu tác động.</p><h2>Hiểu về một kế hoạch</h2><p>Bản vẽ dự án và hình phối cảnh mô tả ý tưởng tương lai ở thời điểm công bố. Để biết công trình nào thực sự được xây dựng và khu vực nào đang mở cửa, người tham quan cần xem thông tin cập nhật từ đơn vị quản lý.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/giu-gin-mot-di-tich-khao-co-dang-song.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0007",
+    "excerpt": "Bảo tồn 18 Hoàng Diệu đòi hỏi cân bằng giữa nghiên cứu, bảo vệ vật liệu và giúp công chúng tiếp cận những dấu tích nằm trong lòng đất.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  },
+  {
+    "id": "ART-0012",
+    "language": "vi",
+    "status": "DRAFT",
+    "source_ids": [
+      "AVS-0004",
+      "AVS-0005",
+      "AVS-0023",
+      "AVS-0030"
+    ],
+    "confidence": "VERIFIED",
+    "data_type": "DERIVED",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "publishable": true,
+    "media_ids": [
+      "MED-0001"
+    ],
+    "relic_ids": [
+      "DT-0001",
+      "DT-0003",
+      "DT-0004"
+    ],
+    "artifact_ids": [],
+    "period_ids": [],
+    "title": "Hướng dẫn đọc một hố khảo cổ",
+    "slug": "huong-dan-doc-mot-ho-khao-co",
+    "summary": "Một số câu hỏi đơn giản giúp khách tìm hiểu dấu tích, so sánh tư liệu và tận dụng sơ đồ số khi khám phá 18 Hoàng Diệu.",
+    "topics": [
+      "TOP-0007",
+      "TOP-0003"
+    ],
+    "topic": "TOP-0007",
+    "tags": [
+      "TAG-0001",
+      "TAG-0006"
+    ],
+    "cover": "MED-0001",
+    "gallery": [],
+    "images": [],
+    "author": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu",
+    "featured": false,
+    "featuredOrder": 12,
+    "seoTitle": "Hướng dẫn đọc một hố khảo cổ",
+    "seoDescription": "Một số câu hỏi đơn giản giúp khách tìm hiểu dấu tích, so sánh tư liệu và tận dụng sơ đồ số khi khám phá 18 Hoàng Diệu.",
+    "references": [
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa thời Tiền Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-thoi-tien-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Lớp Đại La, cột gỗ, giếng, cống, gạch ghi Giang Tây quân, vật liệu mái."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Tầng văn hóa Lý – Trần trong khu khảo cổ 18 Hoàng Diệu",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2023",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/tang-van-hoa-ly-tran-trong-khu-khao-co-18-hoang-dieu/",
+        "accessedAt": "2026-12-19",
+        "note": "Móng sỏi, chân tảng, nền, sân gạch, cống, giếng, vật trang trí mái và đồ dùng."
+      },
+      {
+        "kind": "WEBSITE",
+        "authors": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "title": "Nội quy tham quan Di sản Hoàng Thành Thăng Long",
+        "publisher": "Trung tâm Bảo tồn di sản Thăng Long – Hà Nội",
+        "year": "2013",
+        "pages": null,
+        "url": "https://hoangthanhthanglong.vn/mot-so-quy-dinh-danh-cho-khach-tham-quan-di-san-the-gioi-hoang-thanh-thang-long/",
+        "accessedAt": "2026-12-19",
+        "note": "Nội quy di sản chung, bảo vệ hiện vật, đi theo chỉ dẫn, quay phim cần đồng ý, không flycam."
+      },
+      {
+        "kind": "OTHER",
+        "authors": "Dự án 18 Hoàng Diệu",
+        "title": "04 – Web Du lịch; 13 – Quyết định của chủ dự án",
+        "publisher": "Dự án 18 Hoàng Diệu",
+        "year": "2026",
+        "pages": null,
+        "url": null,
+        "accessedAt": "2026-12-19",
+        "note": "Tài liệu dự án chỉ đọc; route, sơ đồ 2D, mã QR chưa chốt, chức năng dự kiến."
+      }
+    ],
+    "missing_fields": {},
+    "bodyHtml": "<h2>Bắt đầu bằng vị trí</h2><p>Tại một điểm giới thiệu, hãy xác định tên khu và loại dấu tích đang quan sát. Sơ đồ tương tác 2D của dự án dự kiến hỗ trợ mở nội dung theo từng điểm có vị trí xác định. Các điểm chưa xác định được vị trí vẫn có thể được đọc qua danh sách nội dung.</p><h2>Tiếp theo là thời kỳ và cấu tạo</h2><p>Tìm thông tin về niên đại, loại vật liệu và bộ phận kiến trúc. Đọc chú thích ảnh trước khi so sánh với dấu tích trước mặt. Nếu hướng dẫn số có ảnh minh họa hay mô hình diễn giải, cần phân biệt ảnh tư liệu, phần nguyên gốc và phần phục dựng.</p><h2>Xem với ý thức bảo vệ</h2><p>Giữ khoảng cách và tuân theo chỉ dẫn của khu di sản giúp bảo vệ phần khảo cổ. Khi có câu hỏi về một hiện vật hoặc điểm di tích, hãy đọc nguồn kèm theo. Nếu chưa có thông tin đủ chắc chắn, ghi nhận câu hỏi để hỏi người hướng dẫn hoặc tiếp tục tìm tư liệu.</p>",
+    "reading_minutes": 1,
+    "content_path": "processed/articles-content/huong-dan-doc-mot-ho-khao-co.md",
+    "rights": "REUSABLE",
+    "coverMediaId": "MED-0001",
+    "excerpt": "Một số câu hỏi đơn giản giúp khách tìm hiểu dấu tích, so sánh tư liệu và tận dụng sơ đồ số khi khám phá 18 Hoàng Diệu.",
+    "displayAuthor": "Nhóm biên soạn nội dung dự án 18 Hoàng Diệu"
+  }
+]

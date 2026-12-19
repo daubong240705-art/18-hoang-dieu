@@ -1,0 +1,30 @@
+{
+  "id": "MAP-CONFIG-01",
+  "base_media_id": "MAP-BASE-01",
+  "background_path": "processed/images/site/map-base.png",
+  "min_east_m": -162.72,
+  "min_north_m": -154.09,
+  "max_east_m": 128.47,
+  "max_north_m": 130.56,
+  "crs": "EPSG:32648",
+  "origin": {
+    "easting_m": 587113.5473902894,
+    "northing_m": 2326544.6181093706
+  },
+  "source_ids": [
+    "GEO-01"
+  ],
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "license_url": "https://www.openstreetmap.org/copyright",
+  "width": 1165,
+  "height": 1139,
+  "bytes": 226128,
+  "sha256": "9eecf4281a697b158df1962af96e11b49cc48e4210ade92352fdfc9a68b78ae2",
+  "note": "Nền giản lược từ hình học OSM; sử dụng cho demo sơ đồ 2D, không xác nhận lối đi đang mở.",
+  "source_data_paths": [
+    "raw/geospatial/osm-boundary-full.json",
+    "raw/geospatial/osm-bbox.json",
+    "raw/geospatial/spatial-objects.json"
+  ]
+}

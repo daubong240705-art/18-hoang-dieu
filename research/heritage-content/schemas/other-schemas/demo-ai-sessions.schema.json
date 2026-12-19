@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hội thoại demo",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "is_mock": {
+      "const": true
+    },
+    "data_type": {
+      "const": "SYNTHETIC"
+    },
+    "context_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "messages": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "is_mock",
+    "data_type",
+    "context_type",
+    "context_id",
+    "messages"
+  ]
+}

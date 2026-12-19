@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": {
+    "duplicate": 111,
+    "schema": 5210,
+    "file": 779,
+    "foreign": 11125,
+    "map": 44,
+    "qr": 192,
+    "relation": 34,
+    "rights": 894,
+    "package": 4,
+    "privacy": 2
+  },
+  "errors": [],
+  "warnings": [],
+  "schemas": 32,
+  "rag_chunks": 111,
+  "source_aliases": 131
+}
